@@ -5,7 +5,7 @@ Sitio estático en español para que la comunidad griega en Argentina conozca la
 ## Decisiones tomadas (Fase 0)
 
 - **Astro + TypeScript**, contenido en *content collections* con schema Zod.
-- **El mapa no usa JavaScript**: es un SVG inline donde cada región es un `<a>`. React queda reservado para los hotspots de los trajes (Fase 4).
+- **El mapa no usa JavaScript**: es un SVG inline donde cada región es un `<a>`. React se usa solo en los puntos de los trajes (`HotspotsIsla.tsx`), que se cargan cuando la foto entra en pantalla; sin JavaScript cada punto es un enlace a su prenda en la lista.
 - **Pestañas como rutas reales** (`/region/creta/` y `/region/creta/trajes/`), no como estado en el cliente.
 - **Mapa completo siempre visible**, también en el celular. Debajo va la lista de regiones en español y griego, que hace de leyenda.
 - **Asia Menor** abarca solo las zonas con tradición de danza griega: la costa egea (Esmirna, Aivalí) y Capadocia. Constantinopla y Tracia Oriental quedan fuera por ahora.
@@ -30,8 +30,8 @@ Para cambiar qué provincia pertenece a qué región se edita `regiones-map.ts` 
 0. Plan ✅
 1. Scaffold y mapa con las 13 regiones ✅
 2. Ficha de región y de danza: pestañas, listado, video con fachada, créditos ✅
-3. Contenido piloto: Ponto, Creta y Macedonia
-4. Trajes interactivos: hotspots y tutoriales
+3. Contenido piloto: Ponto, Creta y Macedonia ✅
+4. Trajes interactivos: hotspots y tutoriales ✅
 5. Glosario autogenerado, SEO, accesibilidad y control de créditos
 
 ## Modelo de datos

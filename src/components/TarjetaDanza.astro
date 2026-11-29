@@ -1,5 +1,6 @@
 ---
 import Gr from './Gr.astro';
+import Texto from './Texto.astro';
 import EnRevision from './EnRevision.astro';
 import type { Danza } from '../lib/contenido.ts';
 import { ESTILO } from '../lib/vocabulario.ts';
@@ -18,7 +19,7 @@ const { nombre, resumen, compas, estilo, verificado } = danza.data;
       {!verificado && <EnRevision />}
     </span>
     <span class="translit">{nombre.translit}{nombre.literal && ` · «${nombre.literal}»`}</span>
-    <span class="resumen">{resumen}</span>
+    <span class="resumen"><Texto texto={resumen} /></span>
     {
       (compas.length > 0 || estilo) && (
         <span class="datos">

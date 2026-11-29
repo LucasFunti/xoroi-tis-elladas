@@ -1,9 +1,11 @@
 ---
 import { getEntry } from 'astro:content';
-import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Gr from '../../components/Gr.astro';
-import Credito from '../../components/Credito.astro';
+import Hotspots from '../../components/Hotspots.astro';
+import Tutorial from '../../components/Tutorial.astro';
+import Texto from '../../components/Texto.astro';
+import VideoYT from '../../components/VideoYT.astro';
 import EnRevision from '../../components/EnRevision.astro';
 import Fuentes from '../../components/Fuentes.astro';
 import { trajesVisibles, type Traje } from '../../lib/contenido.ts';
@@ -22,7 +24,13 @@ const t = traje.data;
 const region = (await getEntry(t.region))!;
 
 // Las fuentes del traje y las de cada prenda, sin repetir.
-const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap((p) => p.fuentes)].map((f) => [f.url, f])).values()];
+const fuentes = [
+  ...new Map<string, Fuente>(
+    [...t.fuentes, ...t.prendas.flatMap((p) => p.fuentes), ...t.tutoriales.flatMap((tu) => tu.fuentes)].map((f) => [f.url, f]),
+  ).values(),
+];
+const prendaPorId = new Map(t.prendas.map((p) => [p.id, p]));
+const hayComoSePone = t.tutoriales.length > 0 || t.videos.length > 0;
 ---
 
 <Base titulo={`${t.nombre.el} (${t.nombre.es})`} descripcion={`${t.nombre.es} (${t.nombre.el}): ${t.resumen}`}>
@@ -35,7 +43,7 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
       {!t.verificado && <p class="aviso"><EnRevision /> Esta ficha todavía no fue revisada.</p>}
       <p class="genero">
         {GENERO[t.genero].es} · <Gr>{GENERO[t.genero].el}</Gr>
-        {t.variante && <span> · {t.variante}</span>}
+        {t.variante && <span> · <Texto texto={t.variante} /></span>}
       </p>
       <h1><Gr>{t.nombre.el}</Gr></h1>
       <p class="nombres">
@@ -53,16 +61,7 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
 
     <div class="cuerpo">
       <div class="vistas">
-        {
-          t.vistas.map((v) => (
-            <figure>
-              <Image src={v.imagen.src} alt={v.imagen.alt} widths={[400, 800, 1200]} sizes="(min-width: 820px) 28rem, 100vw" />
-              <figcaption>
-                <Credito imagen={v.imagen} />
-              </figcaption>
-            </figure>
-          ))
-        }
+        {t.vistas.map((v, i) => <Hotspots vista={v} prendas={t.prendas} principal={i === 0} />)}
         {
           t.vistas.length === 0 && (
             <p class="sin-imagen">Todavía no tenemos una imagen de licencia libre de este traje.</p>
@@ -73,7 +72,7 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
             <ul class="enlaces">
               {t.enlaces.map((e) => (
                 <li>
-                  <a href={e.url} rel="noopener">{e.etiqueta}</a>{" "}
+                  <a href={e.url} rel="noopener"><Texto texto={e.etiqueta} /></a>{" "}
                   <span class="sitio">({e.sitio})</span>
                 </li>
               ))}
@@ -83,7 +82,7 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
       </div>
 
       <div class="texto">
-        <p class="descripcion">{t.descripcion}</p>
+        <p class="descripcion"><Texto texto={t.descripcion} /></p>
 
         <section aria-labelledby="titulo-prendas">
           <h2 id="titulo-prendas">Prendas · <Gr>Τα μέρη της φορεσιάς</Gr></h2>
@@ -96,7 +95,7 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
                     <span class="translit">{p.termino.translit}</span>
                     <span class="prenda-es">{p.termino.es}</span>
                   </span>
-                  <span class="prenda-desc">{p.descripcion}</span>
+                  <span class="prenda-desc"><Texto texto={p.descripcion} /></span>
                 </li>
               ))
             }
@@ -104,6 +103,39 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
         </section>
       </div>
     </div>
+
+    {
+      hayComoSePone && (
+        <section class="como" aria-labelledby="titulo-como">
+          <h2 id="titulo-como">
+            Cómo se pone · <Gr>Πώς φοριέται</Gr>
+          </h2>
+          {t.tutoriales.map((tutorial, i) => (
+            <Tutorial tutorial={tutorial} indice={i} />
+          ))}
+          {t.videos.length > 0 && (
+            <ul class="como-videos">
+              {t.videos.map((v) => {
+                const prenda = v.prenda ? prendaPorId.get(v.prenda) : undefined;
+                return (
+                  <li>
+                    <p class="como-muestra">
+                      {prenda && (
+                        <a class="como-prenda" href={`#prenda-${prenda.id}`}>
+                          <Gr>{prenda.termino.el}</Gr>
+                        </a>
+                      )}
+                      <span><Texto texto={v.muestra} /></span>
+                    </p>
+                    <VideoYT youtubeId={v.youtubeId} titulo={v.titulo} canal={v.canal} inicio={v.inicio} />
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+      )
+    }
 
     <Fuentes fuentes={fuentes} />
   </article>
@@ -164,19 +196,6 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
       gap: 2.5rem;
       align-items: start;
     }
-  }
-  figure {
-    margin: 0;
-  }
-  figure + figure {
-    margin-top: 1.25rem;
-  }
-  figure :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: var(--radio);
-    background: var(--azul-claro);
   }
   .sin-imagen {
     padding: 1rem;
@@ -257,5 +276,29 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
   }
   .prenda-es {
     font-weight: 600;
+  }
+  .como {
+    margin-top: 2.25rem;
+  }
+  .como-videos {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    max-width: 52rem;
+  }
+  .como-muestra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  .como-prenda {
+    font-family: var(--serif);
+    font-size: 1.1rem;
   }
 </style>

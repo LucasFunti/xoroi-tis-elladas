@@ -5,6 +5,7 @@
  */
 import Gr from './Gr.astro';
 import MapaGrecia from './MapaGrecia.astro';
+import Texto from './Texto.astro';
 import type { Region } from '../lib/regiones.ts';
 
 interface Props {
@@ -30,7 +31,7 @@ const base = `/region/${region.id}/`;
       <Gr class="griego-nombre">{nombre.el}</Gr>
       <span class="translit">{nombre.translit}</span>
     </p>
-    <p class="intro">{intro}</p>
+    <p class="intro"><Texto texto={intro} /></p>
   </div>
   <div class="mini">
     <MapaGrecia activa={region.id} />

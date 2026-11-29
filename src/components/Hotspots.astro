@@ -1,0 +1,173 @@
+---
+/**
+ * Foto de un traje con sus puntos interactivos (isla de React).
+ * Las coordenadas están en % de la imagen, así que escalan con cualquier ancho.
+ */
+import { Image } from 'astro:assets';
+import HotspotsIsla, { type Punto } from './HotspotsIsla.tsx';
+import Credito from './Credito.astro';
+import type { Traje } from '../lib/contenido.ts';
+
+interface Props {
+  vista: Traje['data']['vistas'][number];
+  prendas: Traje['data']['prendas'];
+  /** La primera foto de la ficha se ve sin hacer scroll: se carga con prioridad. */
+  principal?: boolean;
+}
+const { vista, prendas, principal = false } = Astro.props;
+const carga = principal ? ({ loading: 'eager', fetchpriority: 'high' } as const) : ({ loading: 'lazy' } as const);
+const puntos: Punto[] = vista.hotspots.map((h) => {
+  const i = prendas.findIndex((p) => p.id === h.prenda);
+  const p = prendas[i];
+  return { n: i + 1, id: p.id, el: p.termino.el, translit: p.termino.translit, es: p.termino.es, descripcion: p.descripcion, x: h.x, y: h.y };
+});
+---
+
+<figure class="figura">
+  {
+    puntos.length > 0 ? (
+      <HotspotsIsla client:visible puntos={puntos}>
+        <Image src={vista.imagen.src} alt={vista.imagen.alt} widths={[400, 800, 1200]} sizes="(min-width: 820px) 28rem, 100vw" {...carga} />
+      </HotspotsIsla>
+    ) : (
+      <Image src={vista.imagen.src} alt={vista.imagen.alt} widths={[400, 800, 1200]} sizes="(min-width: 820px) 28rem, 100vw" {...carga} />
+    )
+  }
+  <figcaption>
+    <Credito imagen={vista.imagen} />
+  </figcaption>
+</figure>
+
+<style>
+  .figura {
+    margin: 0;
+  }
+  .figura + :global(.figura) {
+    margin-top: 1.25rem;
+  }
+  .figura :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio);
+    background: var(--azul-claro);
+  }
+
+  .figura :global(.hs-lamina) {
+    position: relative;
+  }
+  .figura :global(astro-slot) {
+    display: block;
+  }
+  .figura :global(.hs-punto) {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    /* Zona de toque de 44 px; el círculo visible es más chico. */
+    width: 44px;
+    height: 44px;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .figura :global(.hs-punto span) {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--azul-profundo);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    border: 2px solid #fff;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.45);
+    transition: transform 0.15s;
+  }
+  .figura :global(.hs-punto:hover span),
+  .figura :global(.hs-punto:focus-visible span) {
+    transform: scale(1.15);
+  }
+  .figura :global(.hs-punto:focus-visible) {
+    outline: none;
+  }
+  .figura :global(.hs-punto:focus-visible span) {
+    outline: 3px solid var(--dorado);
+    outline-offset: 2px;
+  }
+  .figura :global(.hs-punto--activo span) {
+    background: var(--dorado);
+    color: var(--azul-profundo);
+    transform: scale(1.2);
+  }
+
+  .figura :global(.hs-panel) {
+    margin-top: 0.6rem;
+  }
+  .figura :global(.hs-ayuda) {
+    font-size: 0.88rem;
+    color: var(--tinta-suave);
+  }
+  .figura :global(.hs-ficha) {
+    padding: 0.8rem 0.9rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-left: 4px solid var(--dorado);
+    border-radius: var(--radio);
+  }
+  .figura :global(.hs-nombre) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.1rem 0.6rem;
+  }
+  .figura :global(.hs-n) {
+    align-self: center;
+    display: inline-grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--dorado);
+    color: var(--azul-profundo);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  .figura :global(.hs-el) {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--azul-profundo);
+  }
+  .figura :global(.hs-translit) {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .figura :global(.hs-es) {
+    font-weight: 600;
+  }
+  .figura :global(.hs-desc) {
+    margin-top: 0.35rem;
+    font-size: 0.95rem;
+  }
+  .figura :global(.hs-acciones) {
+    display: flex;
+    gap: 0.4rem;
+    margin-top: 0.6rem;
+  }
+  .figura :global(.hs-acciones button) {
+    min-width: 44px;
+    min-height: 40px;
+    padding: 0.3rem 0.8rem;
+    font: inherit;
+    font-weight: 600;
+    color: var(--azul-profundo);
+    background: var(--azul-claro);
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .figura :global(.hs-acciones .hs-cerrar) {
+    margin-left: auto;
+  }
+</style>

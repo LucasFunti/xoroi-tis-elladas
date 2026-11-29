@@ -1,0 +1,133 @@
+---
+/**
+ * Tutorial paso a paso («Cómo atarse el σαρίκι»). Cada paso puede llevar una
+ * imagen acreditada o un video; los pasos salen siempre de una fuente.
+ */
+import { Image } from 'astro:assets';
+import Gr from './Gr.astro';
+import Credito from './Credito.astro';
+import VideoYT from './VideoYT.astro';
+import type { Traje } from '../lib/contenido.ts';
+
+interface Props {
+  tutorial: Traje['data']['tutoriales'][number];
+  /** Para títulos únicos cuando hay más de un tutorial en la página. */
+  indice: number;
+}
+const { tutorial, indice } = Astro.props;
+const idTitulo = `tutorial-${indice}`;
+---
+
+<section class="tutorial" aria-labelledby={idTitulo}>
+  <h3 id={idTitulo}>
+    {tutorial.titulo.es}
+    <span class="titulo-el"><Gr>{tutorial.titulo.el}</Gr> <span class="translit">{tutorial.titulo.translit}</span></span>
+  </h3>
+  <ol class="pasos">
+    {
+      tutorial.pasos.map((paso, i) => (
+        <li class="paso">
+          <p class="paso-texto">
+            <span class="paso-n" aria-hidden="true">{i + 1}</span>
+            <span class="solo-lectores">Paso {i + 1}: </span>
+            <Fragment set:html={paso.texto} />
+          </p>
+          {paso.imagen && (
+            <figure class="paso-media">
+              <Image src={paso.imagen.src} alt={paso.imagen.alt} widths={[400, 800]} sizes="(min-width: 820px) 24rem, 100vw" />
+              <figcaption>
+                <Credito imagen={paso.imagen} />
+              </figcaption>
+            </figure>
+          )}
+          {paso.video && (
+            <div class="paso-media">
+              <VideoYT {...paso.video} />
+            </div>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+  <p class="fuentes-tutorial">
+    Fuente{tutorial.fuentes.length > 1 ? 's' : ''}:{' '}
+    {
+      tutorial.fuentes.map((f, i) => (
+        <>
+          {i > 0 && ' · '}
+          <a href={f.url} rel="noopener" lang={f.idioma}>
+            {f.titulo}
+          </a>
+        </>
+      ))
+    }
+  </p>
+</section>
+
+<style>
+  .tutorial + .tutorial {
+    margin-top: 2rem;
+  }
+  h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    font-size: 1.2rem;
+  }
+  .titulo-el {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--azul);
+  }
+  .translit {
+    font-family: var(--sans);
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--tinta-suave);
+  }
+  .pasos {
+    margin: 0.9rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .paso + .paso {
+    margin-top: 1.1rem;
+  }
+  .paso-texto {
+    display: flex;
+    gap: 0.7rem;
+    align-items: baseline;
+  }
+  .paso-n {
+    flex: none;
+    display: inline-grid;
+    place-items: center;
+    width: 1.8rem;
+    height: 1.8rem;
+    border-radius: 50%;
+    background: var(--azul-profundo);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transform: translateY(0.2rem);
+  }
+  .paso-texto :global([lang='el']) {
+    font-family: var(--serif);
+    color: var(--azul);
+  }
+  .paso-media {
+    margin: 0.6rem 0 0 2.5rem;
+    max-width: 24rem;
+  }
+  .paso-media :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio);
+  }
+  .fuentes-tutorial {
+    margin-top: 0.9rem;
+    font-size: 0.85rem;
+    color: var(--tinta-suave);
+  }
+</style>

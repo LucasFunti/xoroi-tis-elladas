@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Gr from './Gr.astro';
+import Texto from './Texto.astro';
 import EnRevision from './EnRevision.astro';
 import type { Traje } from '../lib/contenido.ts';
 import { GENERO } from '../lib/vocabulario.ts';
@@ -30,8 +31,8 @@ const imagen = t.vistas[0]?.imagen;
         {!t.verificado && <EnRevision />}
       </span>
       <Gr class="el">{t.nombre.el}</Gr>
-      <span class="es">{t.nombre.es}</span>
-      <span class="resumen">{t.resumen}</span>
+      <span class="es"><Texto texto={t.nombre.es} /></span>
+      <span class="resumen"><Texto texto={t.resumen} /></span>
     </span>
   </a>
 </li>

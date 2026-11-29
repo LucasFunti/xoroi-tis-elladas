@@ -17,8 +17,8 @@ const { imagen } = Astro.props;
 ---
 
 <p class="credito">
-  Foto: {imagen.autor} ·
-  <a href={imagen.licencia_url} rel="noopener license">{imagen.licencia}</a> ·
+  Foto: {imagen.autor}{' · '}
+  <a href={imagen.licencia_url} rel="noopener license">{imagen.licencia}</a>{' · '}
   <a href={imagen.url_original} rel="noopener">{imagen.fuente}</a>
   {imagen.modificaciones && <span> · {imagen.modificaciones}</span>}
 </p>

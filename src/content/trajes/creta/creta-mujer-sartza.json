@@ -25,7 +25,43 @@
         "url_original": "https://commons.wikimedia.org/wiki/File:Crete1_traditional.jpg",
         "modificaciones": "Versión reducida a 500 px de ancho (miniatura generada por Wikimedia Commons)."
       },
-      "hotspots": []
+      "hotspots": [
+        {
+          "prenda": "yemeni",
+          "x": 55,
+          "y": 6
+        },
+        {
+          "prenda": "pukamisa",
+          "x": 51,
+          "y": 23
+        },
+        {
+          "prenda": "ziponi",
+          "x": 34,
+          "y": 33
+        },
+        {
+          "prenda": "zoni",
+          "x": 52,
+          "y": 39
+        },
+        {
+          "prenda": "podia",
+          "x": 55,
+          "y": 60
+        },
+        {
+          "prenda": "sartza",
+          "x": 70,
+          "y": 63
+        },
+        {
+          "prenda": "salvari",
+          "x": 62,
+          "y": 90
+        }
+      ]
     }
   ],
   "prendas": [
