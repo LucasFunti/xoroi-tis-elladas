@@ -39,11 +39,11 @@ const base = `/region/${region.id}/`;
 
 <nav class="pestanas" aria-label="Secciones de la región">
   <a href={base} aria-current={pestana === 'danzas' ? 'page' : undefined}>
-    Danzas · <Gr>Χοροί</Gr>
+    <span class="rotulo">Danzas<span class="sep"> · </span><Gr>Χοροί</Gr></span>
     {cantidadDanzas > 0 && <span class="cuenta">{cantidadDanzas}</span>}
   </a>
   <a href={`${base}trajes/`} aria-current={pestana === 'trajes' ? 'page' : undefined}>
-    Trajes · <Gr>Φορεσιές</Gr>
+    <span class="rotulo">Trajes<span class="sep"> · </span><Gr>Φορεσιές</Gr></span>
     {cantidadTrajes > 0 && <span class="cuenta">{cantidadTrajes}</span>}
   </a>
 </nav>
@@ -119,9 +119,10 @@ const base = `/region/${region.id}/`;
   .pestanas a {
     display: inline-flex;
     align-items: center;
-    gap: 0.45rem;
+    gap: 0.4rem;
     min-height: 3rem;
     padding: 0.5rem 0.9rem;
+    white-space: nowrap;
     margin-bottom: -2px;
     border-bottom: 3px solid transparent;
     color: var(--tinta-suave);
@@ -135,6 +136,28 @@ const base = `/region/${region.id}/`;
   .pestanas a[aria-current='page'] {
     color: var(--azul-profundo);
     border-bottom-color: var(--dorado);
+  }
+  /* En pantallas angostas las dos pestañas comparten el ancho, sin partirse en dos líneas. */
+  @media (max-width: 479px) {
+    .pestanas a {
+      flex: 1;
+      justify-content: center;
+      gap: 0.3rem;
+      padding-inline: 0.25rem;
+      font-size: 0.92rem;
+    }
+  }
+  /* En los celulares más chicos, español arriba y griego abajo. */
+  @media (max-width: 359px) {
+    .rotulo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.2;
+    }
+    .sep {
+      display: none;
+    }
   }
   .cuenta {
     font-size: 0.78rem;
