@@ -73,7 +73,7 @@ const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap(
             <ul class="enlaces">
               {t.enlaces.map((e) => (
                 <li>
-                  <a href={e.url} rel="noopener">{e.etiqueta}</a>
+                  <a href={e.url} rel="noopener">{e.etiqueta}</a>{" "}
                   <span class="sitio">({e.sitio})</span>
                 </li>
               ))}
