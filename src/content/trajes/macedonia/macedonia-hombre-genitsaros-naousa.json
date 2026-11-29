@@ -1,0 +1,390 @@
+{
+  "region": "macedonia",
+  "nombre": {
+    "es": "Traje de yenítsaro de Náusa",
+    "el": "Φορεσιά Γενίτσαρου Νάουσας",
+    "translit": "Foresiá Yenítsaru Náusas"
+  },
+  "genero": "hombre",
+  "variante": "de carnaval",
+  "localidad": {
+    "es": "Náusa",
+    "el": "Νάουσα",
+    "translit": "Náusa"
+  },
+  "resumen": "El traje de los yenítsari del carnaval de Náusa: máscara moldeada, tocado de faja, fustanela, platería y yatagán.",
+  "descripcion": "Es el traje que visten los hombres en la costumbre de carnaval «Yenítsari y Búles» (Γενίτσαροι και Μπούλες) de Náusa, en la provincia de Imatía. Lo que más lo distingue es la cara: una máscara moldeada a la medida de cada bailarín, coronada por una faja atada como tocado. Debajo va un traje con fustanela, chalecos bordados y cargados de plata, cinturones con monedas y un yatagán. Las canciones de Náusa están muy ligadas a esta costumbre.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "prosopos",
+      "termino": {
+        "es": "Máscara",
+        "el": "πρόσωπος",
+        "translit": "prósopos"
+      },
+      "descripcion": "Máscara que tapa toda la cara del bailarín. Se hace con una tela gruesa de algodón que se moldea sobre la cara de cada uno y se cubre de yeso; por dentro lleva capas de cera, para que la piel respire durante todo el día. Va pintada de blanco, con cejas negras, labios y mejillas rojos, un punto dorado en la frente y un bigote negro pegado. Un ribete de tela roja oscura, también llamado mafési, la enmarca, y se cose a un gorro de lana para que no se mueva.",
+      "fuentes": [
+        {
+          "titulo": "Πρόσωπος με ταράμπουλο παραδοσιακής φορεσιάς Γενίτσαρου (μπούλας) Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2768",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "tarambulo",
+      "termino": {
+        "es": "Tocado de faja",
+        "el": "ταράμπουλο",
+        "translit": "tarámbulo"
+      },
+      "descripcion": "Faja de tela a cuadros, con flecos y borlas en las puntas, que un artesano especializado ata con arte sobre la máscara y que funciona como tocado. Las piezas conservadas son de tafetán o de una mezcla de algodón y seda, en tonos como el marrón, el blanco y el rojo, y una lleva un broche en forma de flor.",
+      "fuentes": [
+        {
+          "titulo": "Ταράμπουλο Γενίτσαρου — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1255",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Πρόσωπος με ταράμπουλο παραδοσιακής φορεσιάς Γενίτσαρου (μπούλας) Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2768",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "kondela",
+      "termino": {
+        "es": "Camisa",
+        "el": "κοντέλα",
+        "translit": "kondéla"
+      },
+      "descripcion": "Camisa que va debajo de todo el resto del traje.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "manikakia",
+      "termino": {
+        "es": "Mangas sueltas",
+        "el": "μανικάκια",
+        "translit": "manikákia"
+      },
+      "descripcion": "Par de mangas que se agregan aparte. Sobre la de la derecha se cose un pañuelo blanco de algodón, cuadrado, con rayas blancas en el borde.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Μαντήλι χεριού Γενίτσαρου — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1300",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "pisli",
+      "termino": {
+        "es": "Chaleco interior",
+        "el": "πισλί",
+        "translit": "pislí"
+      },
+      "descripcion": "Chaleco interior con mangas, llamado férmeli o, en Náusa, pislí. Las mangas, cosidas al hombro y sin costura bajo el brazo, terminan en puntas; adelante, atrás y en las mangas lleva bordados abundantes con motivos ondulados y geométricos.",
+      "fuentes": [
+        {
+          "titulo": "Γιλέκο εσωτερικό Γενίτσαρου - πισλί — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-259",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "yileko-asimika",
+      "termino": {
+        "es": "Chaleco con platería",
+        "el": "γιλέκο με τα ασημικά",
+        "translit": "yiléko me ta asimiká"
+      },
+      "descripcion": "Chaleco exterior cargado de adornos de plata.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "zostra",
+      "termino": {
+        "es": "Cinturón con monedas",
+        "el": "ζώστρα",
+        "translit": "zóstra"
+      },
+      "descripcion": "Cinturón de cuero del que cuelgan cadenas con monedas, unidas por un broche redondo en forma de roseta con relieve. Antes las cadenas se prendían a la faja al vestir al yenítsaro; hoy vienen ya pasadas por el cinturón, para que sea más fácil.",
+      "fuentes": [
+        {
+          "titulo": "Αλυσίδες με φλουριά και κόσμημα Γενίτσαρου σε ζώνη — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1326",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "Faja que ciñe la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seliaji",
+      "termino": {
+        "es": "Cinto",
+        "el": "σελιάχι",
+        "translit": "seliáji"
+      },
+      "descripcion": "Cinto que va en la cintura. Sobre él se sujeta el mafési, y de su correa se cuelga el pañuelo de la fustanela.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Μαντήλι για την μέση Γενίτσαρου - μαφέσι — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1289",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Μαντήλι για την φουστανέλα Γενίτσαρου — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1295",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mafesi",
+      "termino": {
+        "es": "Pañuelo de cintura",
+        "el": "μαφέσι",
+        "translit": "mafési"
+      },
+      "descripcion": "Pañuelo cuadrado que tapa parte del cinto, con una punta que cuelga a la derecha. Antes se hacía de seda; el conservado es de algodón violeta, con motivos vegetales y geométricos tejidos en rosa, naranja, verde, violeta y blanco.",
+      "fuentes": [
+        {
+          "titulo": "Μαντήλι για την μέση Γενίτσαρου - μαφέσι — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1289",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mandili-fustanelas",
+      "termino": {
+        "es": "Pañuelo de la fustanela",
+        "el": "μαντήλι για τη φουστανέλα",
+        "translit": "mandíli ya ti fustanéla"
+      },
+      "descripcion": "Pañuelo blanco de algodón que se dobla en una tira con puntas triangulares y se sujeta a la correa del cinto, sobre el costado derecho de la fustanela.",
+      "fuentes": [
+        {
+          "titulo": "Μαντήλι για την φουστανέλα Γενίτσαρου — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1295",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "fustanela",
+      "termino": {
+        "es": "Fustanela",
+        "el": "φουστανέλα",
+        "translit": "fustanéla"
+      },
+      "descripcion": "La pollera de hombre que forma parte del traje.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "betsfes",
+      "termino": {
+        "es": "Medias largas",
+        "el": "μπέτσφες",
+        "translit": "bétsfes"
+      },
+      "descripcion": "Medias de lana que llegan hasta el muslo. Las conservadas son blancuzcas y van cosidas a un elástico de algodón blanco.",
+      "fuentes": [
+        {
+          "titulo": "Μπέτσφες Γενίτσαρου — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2500",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "vodetes",
+      "termino": {
+        "es": "Vodetes",
+        "el": "βοδέτες",
+        "translit": "vodétes"
+      },
+      "descripcion": "Pieza negra formada por una banda elástica de la que cuelgan cordones por delante y dos borlas negras por detrás.",
+      "fuentes": [
+        {
+          "titulo": "Βοδέτα Γενίτσαρου — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2339",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "tsarujia",
+      "termino": {
+        "es": "Calzado",
+        "el": "τσαρούχια",
+        "translit": "tsarújia"
+      },
+      "descripcion": "El calzado del traje, que figura entre sus piezas.",
+      "fuentes": [
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "pala",
+      "termino": {
+        "es": "Yatagán",
+        "el": "πάλα",
+        "translit": "pála"
+      },
+      "descripcion": "Sable curvo (yatagán) que completa el traje. El conservado tiene empuñadura de madera con un agujero para pasar una borla, y una guarda en cruz de brazos largos y curvos.",
+      "fuentes": [
+        {
+          "titulo": "Πάλα — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-389",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver el traje completo en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063"
+    },
+    {
+      "etiqueta": "Ver la máscara con el tarámbulo en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2768"
+    },
+    {
+      "etiqueta": "Ver una foto de un yenítsaro de Náusa (1985) del Λαογραφικό και Εθνολογικό Μουσείο Μακεδονίας-Θράκης",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/LEMMTH/000043-11533_5865"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Μουσική της Μακεδονίας — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Μουσική_της_Μακεδονίας",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    }
+  ],
+  "verificado": false
+}

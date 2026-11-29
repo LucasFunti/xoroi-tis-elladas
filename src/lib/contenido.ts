@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type Danza = CollectionEntry<'danzas'>;
+export type Traje = CollectionEntry<'trajes'>;
 
 /**
  * El contenido con `verificado: false` se ve en desarrollo y en los previews
@@ -35,4 +36,13 @@ export async function conteoPorRegion(): Promise<Map<string, number>> {
     for (const r of d.data.regiones) conteo.set(r.id, (conteo.get(r.id) ?? 0) + 1);
   }
   return conteo;
+}
+
+/** Trajes que se publican en este build, en orden estable por id. */
+export async function trajesVisibles(): Promise<Traje[]> {
+  return (await getCollection('trajes')).filter(esVisible).sort((a, b) => a.id.localeCompare(b.id, 'es'));
+}
+
+export async function trajesDeRegion(regionId: string): Promise<Traje[]> {
+  return (await trajesVisibles()).filter((t) => t.data.region.id === regionId);
 }

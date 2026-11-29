@@ -1,0 +1,98 @@
+---
+import { Image } from 'astro:assets';
+import Gr from './Gr.astro';
+import EnRevision from './EnRevision.astro';
+import type { Traje } from '../lib/contenido.ts';
+import { GENERO } from '../lib/vocabulario.ts';
+
+interface Props {
+  traje: Traje;
+}
+const { traje } = Astro.props;
+const t = traje.data;
+const imagen = t.vistas[0]?.imagen;
+---
+
+<li class="tarjeta">
+  <a href={`/traje/${traje.id}/`}>
+    {
+      imagen ? (
+        <Image class="foto" src={imagen.src} alt="" widths={[160, 320]} sizes="96px" width={160} />
+      ) : (
+        <span class="foto foto--vacia" aria-hidden="true" />
+      )
+    }
+    <span class="textos">
+      <span class="cabeza">
+        <span class="genero">
+          {GENERO[t.genero].es} · <span lang="el">{GENERO[t.genero].el}</span>
+        </span>
+        {!t.verificado && <EnRevision />}
+      </span>
+      <Gr class="el">{t.nombre.el}</Gr>
+      <span class="es">{t.nombre.es}</span>
+      <span class="resumen">{t.resumen}</span>
+    </span>
+  </a>
+</li>
+
+<style>
+  .tarjeta {
+    list-style: none;
+  }
+  a {
+    display: flex;
+    gap: 0.9rem;
+    height: 100%;
+    padding: 0.8rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+    text-decoration: none;
+    color: var(--tinta);
+  }
+  a:hover {
+    border-color: var(--dorado-oscuro);
+    box-shadow: 0 0 0 1px var(--dorado-oscuro);
+  }
+  .foto {
+    flex: none;
+    width: 6rem;
+    height: 8rem;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 6px;
+    background: var(--azul-claro);
+  }
+  .textos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-width: 0;
+  }
+  .cabeza {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+  }
+  .genero {
+    font-size: 0.8rem;
+    color: var(--tinta-suave);
+  }
+  .textos :global(.el) {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--azul-profundo);
+    line-height: 1.25;
+  }
+  .es {
+    font-weight: 600;
+  }
+  .resumen {
+    margin-top: 0.25rem;
+    font-size: 0.95rem;
+  }
+</style>

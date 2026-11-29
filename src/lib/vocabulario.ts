@@ -27,3 +27,8 @@ export const QUIEN: Record<(typeof QUIENES)[number], Par> = {
   mujeres: { es: 'Mujeres', el: 'γυναίκες' },
   mixta: { es: 'Hombres y mujeres', el: 'άντρες και γυναίκες' },
 };
+
+export const GENERO: Record<'hombre' | 'mujer', Par> = {
+  hombre: { es: 'De hombre', el: 'ανδρική' },
+  mujer: { es: 'De mujer', el: 'γυναικεία' },
+};

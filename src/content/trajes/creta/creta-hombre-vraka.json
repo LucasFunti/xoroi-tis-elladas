@@ -1,0 +1,222 @@
+{
+  "region": "creta",
+  "nombre": {
+    "es": "Traje cretense de hombre",
+    "el": "Κρητική ανδρική φορεσιά",
+    "translit": "Kritikí andrikí foresiá"
+  },
+  "genero": "hombre",
+  "variante": "con bombacha (vraka)",
+  "resumen": "El traje de la bombacha ancha, con chaleco, faja a la cintura, cuchillo y botas.",
+  "descripcion": "Es el traje masculino tradicional de Creta. Lo define la vraka, una bombacha muy amplia, que se lleva con chaleco, faja ancha, un cuchillo a la cintura, pañuelo en la cabeza y botas. Después de la Primera Guerra Mundial la vraka fue reemplazada por un pantalón de tipo militar (κιλότα), que se mete dentro de las botas.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/creta/traje-hombre-vraka-pli.jpg",
+        "alt": "Hombre de cuerpo entero, de frente, con el traje cretense: pañuelo oscuro con flecos en la cabeza, chaleco y bombacha azules, faja morada con un cuchillo cruzado, botas negras altas y una capa azul forrada de rojo sobre los hombros.",
+        "autor": "Peloponnesian Folklore Foundation",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons",
+        "url_original": "https://commons.wikimedia.org/wiki/File:Crete%27s_costume.jpg",
+        "modificaciones": "Versión reducida a 500 px de ancho (miniatura generada por Wikimedia Commons)."
+      },
+      "hotspots": []
+    }
+  ],
+  "prendas": [
+    {
+      "id": "sariki",
+      "termino": {
+        "es": "Pañuelo de cabeza",
+        "el": "σαρίκι",
+        "translit": "saríki"
+      },
+      "descripcion": "Pañuelo con flecos que se ata sobre la frente. El ejemplar del Lykeion de Náusa es negro, tejido a mano, y de él cuelgan flequitos trenzados.",
+      "fuentes": [
+        {
+          "titulo": "Κεφαλόδεσμος (σαρίκι) παραδοσιακής φορεσιάς Κρήτης ανδρικός — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1631",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa que va debajo del chaleco. La pieza conservada es de algodón blanco, con cuello clásico y un bolsillo chico del lado izquierdo; con la κιλότα se usa camisa negra.",
+      "fuentes": [
+        {
+          "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Κρήτης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-460",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "yileko",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκο",
+        "translit": "yiléko"
+      },
+      "descripcion": "Chaleco de lana sin mangas, negro o azul oscuro, que se abrocha adelante. Va bordado en dorado, con galón y motivos en espiral en el frente y en la espalda. En Creta también se le dice γελέκι.",
+      "fuentes": [
+        {
+          "titulo": "Γιλέκο παραδοσιακής φορεσιάς Κρήτης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1628",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "Faja ancha de algodón que se enrolla en la cintura. Los ejemplares conservados son rojos o violetas, con cuatro rayas amarillas en una punta y flecos en el extremo.",
+      "fuentes": [
+        {
+          "titulo": "Ζωνάρι παραδοσιακής φορεσιάς Κρήτης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1352",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "majeri",
+      "termino": {
+        "es": "Cuchillo cretense",
+        "el": "κρητικό μαχαίρι",
+        "translit": "kritikó majéri"
+      },
+      "descripcion": "Cuchillo con vaina de metal labrado que se lleva en la cintura. Era una parte inseparable del traje masculino cretense.",
+      "fuentes": [
+        {
+          "titulo": "Κρητικό μαχαίρι — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-465",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "vraka",
+      "termino": {
+        "es": "Bombacha",
+        "el": "βράκα",
+        "translit": "vráka"
+      },
+      "descripcion": "Pantalón muy amplio y abolsado que se ajusta a la cintura con un cordón y se angosta en la pantorrilla. Su amplitud deja libertad para los saltos del baile. El ejemplar del Lykeion de Náusa es de lana negra.",
+      "fuentes": [
+        {
+          "titulo": "Βράκα παραδοσιακής φορεσιάς Κρήτης ανδρική — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-462",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Pentozali — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pentozali",
+          "idioma": "en",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "stivania",
+      "termino": {
+        "es": "Botas",
+        "el": "στιβάνια",
+        "translit": "stivánia"
+      },
+      "descripcion": "Botas altas de cuero que completan el traje; suelen ser negras. El par que conserva el Lykeion de Náusa es blanco, con suela y taco bajo de madera.",
+      "fuentes": [
+        {
+          "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Μπότες παραδοσιακής φορεσιάς Κρήτης — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2401",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver la vraka de la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-462"
+    },
+    {
+      "etiqueta": "Ver el chaleco bordado de la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1628"
+    },
+    {
+      "etiqueta": "Ver el sariki de la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1631"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Κρητική φορεσιά — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Κρητική_φορεσιά",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Βράκα παραδοσιακής φορεσιάς Κρήτης ανδρική — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-462",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    }
+  ],
+  "verificado": false
+}

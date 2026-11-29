@@ -1,0 +1,203 @@
+{
+  "region": "creta",
+  "nombre": {
+    "es": "Traje de Anoyia (sartza)",
+    "el": "Φορεσιά των Ανωγείων",
+    "translit": "Foresiá ton Anoyíon"
+  },
+  "genero": "mujer",
+  "localidad": {
+    "es": "Anoyia",
+    "el": "Ανώγεια",
+    "translit": "Anóyia"
+  },
+  "resumen": "Uno de los dos grandes trajes femeninos de Creta, con el delantal rojo que se ata por detrás.",
+  "descripcion": "Junto con el de Sfakiá, es uno de los dos trajes femeninos principales de Creta. Apareció a mediados del siglo XVII y fue ropa de diario y de fiesta para mujeres de toda edad, no solo en Anoyia sino también en otras zonas del centro de la isla. Le da nombre la sartza, el delantal rojo que va en la parte de atrás. Todavía lo visten las damas de honor en los casamientos tradicionales.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/creta/traje-mujer-anogia-pli.jpg",
+        "alt": "Mujer de cuerpo entero, de frente, con el traje de Anoyia: pañuelo rojo con flecos dorados en la cabeza, chaqueta corta oscura bordada en dorado, delantal blanco con una guarda bordada abajo, bombacha blanca que asoma por debajo y, a un costado, el borde rojo de la sartza.",
+        "autor": "Peloponnesian Folklore Foundation",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons",
+        "url_original": "https://commons.wikimedia.org/wiki/File:Crete1_traditional.jpg",
+        "modificaciones": "Versión reducida a 500 px de ancho (miniatura generada por Wikimedia Commons)."
+      },
+      "hotspots": []
+    }
+  ],
+  "prendas": [
+    {
+      "id": "yemeni",
+      "termino": {
+        "es": "Pañuelo de cabeza",
+        "el": "γιεμενί",
+        "translit": "yemení"
+      },
+      "descripcion": "Pañuelo que cubre la cabeza, por lo general rojo, bordó, dorado o amarillo. El que conserva el Lykeion de Náusa es rojo, con flecos dorados cosidos en todo el borde.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κεφαλόδεσμος παραδοσιακής φορεσιάς Κρήτης γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1627",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "pukamisa",
+      "termino": {
+        "es": "Camisa larga",
+        "el": "πουκαμίσα",
+        "translit": "pukamísa"
+      },
+      "descripcion": "Camisa larga de seda, generalmente de color crema, que por su largo cumple la función de vestido.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "ziponi",
+      "termino": {
+        "es": "Chaqueta corta",
+        "el": "ζιπόνι",
+        "translit": "zipóni"
+      },
+      "descripcion": "Chaqueta corta con mangas, de distintos colores, con una gran abertura en semicírculo a la altura del pecho. La del Lykeion de Náusa es de lana azul oscuro, bordada en dorado con motivos en espiral.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Γιλέκο παραδοσιακής φορεσιάς Κρήτης γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1629",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "zoni",
+      "termino": {
+        "es": "Faja",
+        "el": "ζώνη",
+        "translit": "zóni"
+      },
+      "descripcion": "Faja que ciñe la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "podia",
+      "termino": {
+        "es": "Delantal bordado",
+        "el": "ποδιά",
+        "translit": "podiá"
+      },
+      "descripcion": "Delantal blanco que va adelante, bordado con motivos geométricos. Los ejemplares conservados llevan bordado en blanco, negro y rojo, terminan en flecos y se atan a la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Ποδιά κεντημένη παραδοσιακής φορεσιάς Κρήτης γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-458",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "sartza",
+      "termino": {
+        "es": "Delantal rojo trasero",
+        "el": "σάρτζα",
+        "translit": "sárdza"
+      },
+      "descripcion": "Delantal rojo, tejido o de lana, que se coloca en la parte de atrás y le da nombre al traje. El nombre vendría del puerto árabe de Sharjah, donde se fabricaban las telas con que se hacía. La pieza conservada es plisada, roja arriba y azul oscuro abajo.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Ποδιά κόκκινη (σάρτζα) παραδοσιακής φορεσιάς Κρήτης γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-459",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "salvari",
+      "termino": {
+        "es": "Bombacha larga",
+        "el": "σαλβάρι",
+        "translit": "salvári"
+      },
+      "descripcion": "Bombacha larga que va debajo de la camisa. La del Lykeion de Náusa es de algodón blanco: se ensancha como una pollera hasta la rodilla y recién ahí se separan las piernas, que se ajustan en los tobillos.",
+      "fuentes": [
+        {
+          "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Βράκα παραδοσιακής φορεσιάς Κρήτης γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-453",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver la sartza de la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-459"
+    },
+    {
+      "etiqueta": "Ver el delantal bordado de la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-458"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Φορεσιά των Ανωγείων — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Φορεσιά_των_Ανωγείων",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    }
+  ],
+  "verificado": false
+}

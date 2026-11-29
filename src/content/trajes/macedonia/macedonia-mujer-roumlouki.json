@@ -1,0 +1,317 @@
+{
+  "region": "macedonia",
+  "nombre": {
+    "es": "Traje de Rumlúki",
+    "el": "Φορεσιά του Ρουμλουκιού",
+    "translit": "Foresiá tu Rumlukiú"
+  },
+  "genero": "mujer",
+  "variante": "de novia y de fiesta, con sayás azul",
+  "localidad": {
+    "es": "Alejandría de Imatía (Rumlúki)",
+    "el": "Αλεξάνδρεια",
+    "translit": "Alexándria"
+  },
+  "resumen": "El traje de las mujeres del Rumlúki, en la llanura de Imatía, con el katsúli, un tocado en forma de casco.",
+  "descripcion": "Es el traje de novia y de fiesta de Alejandría y del resto del Rumlúki, la llanura que se extiende al este de Veria. Se destaca entre los trajes griegos por sus colores sobrios y por no ir recargado, de modo que deja ver la silueta. Lo identifican el katsúli, el tocado en forma de casco, y el sayás, el sobretodo largo. Una tradición recogida por Angelikí Jatzimijáli hacia 1950 cuenta que Alejandro Magno les quitó el casco a unos soldados que se habían acobardado en la batalla y se lo dio a las mujeres que no habían dejado de llevarles agua y víveres. Las muchachas, las novias y las mujeres de más de treinta años con hijos usaban el mismo traje, con diferencias sobre todo en el tocado; el de novia se distinguía por telas más ricas y más bordado.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "katsuli",
+      "termino": {
+        "es": "Tocado en forma de casco",
+        "el": "κατσούλι",
+        "translit": "katsúli"
+      },
+      "descripcion": "El tocado que identifica al traje, con forma de casco. Según la ficha del Rumlúki, lo forman dos pañuelos blancos, el dartmás y el tsembéri, y uno negro, el mafési, atados de una manera muy elaborada, y lleva joyas como el maglikutári. El que conserva el Lykeion de Náusa, de recién casada, se arma sobre una almohadilla ovalada con borlas negras y de colores; el mafési va adelante, con una cadena de monedas cosida, y los pañuelos blancos atrás. Lo completan flores artificiales a los costados y plumas de pavo real bordadas, y se sujeta con una cinta de paño rojo bordada en dorado que pasa por debajo del mentón. Las muchachas, las novias y las mujeres mayores se distinguían sobre todo por el tocado.",
+      "fuentes": [
+        {
+          "titulo": "Κεφαλόδεσμος δεμένος παραδοσιακής φορεσιάς Αλεξάνδρειας γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1733",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή γυναικεία φορεσιά Αλεξάνδρειας με μπλε σαγιά — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1381",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "trajilia",
+      "termino": {
+        "es": "Pechera",
+        "el": "τραχηλιά",
+        "translit": "trajiliá"
+      },
+      "descripcion": "Pieza que cubre el escote, sobre la camisa. La del Lykeion de Náusa son dos paños unidos arriba para atarse a la nuca, con dos motivos florales bordados en rojo, azul y verde. Las de fiesta se hacían de tela fina con seda y llevaban bordado fino, encaje o una cinta de color, celeste o roja.",
+      "fuentes": [
+        {
+          "titulo": "Τραχηλιά παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-667",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "katastari",
+      "termino": {
+        "es": "Camiseta interior",
+        "el": "καταστάρι",
+        "translit": "katastári"
+      },
+      "descripcion": "Camiseta gruesa que se usaba en contacto con la piel, de algodón tejido a mano o en telar. A veces era de color y se dejaba ver hasta el brazo, como un adorno más.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa de algodón de mangas largas que va sobre la camiseta interior. Las antiguas llevaban motivos geométricos bordados en seda y oro, en colores sobrios, y una rareza de la zona: bordado también en la espalda. La del Lykeion de Náusa es blanca, con escote redondo terminado en punta y encaje blanco en el ruedo y las mangas.",
+      "fuentes": [
+        {
+          "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-656",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "sayas",
+      "termino": {
+        "es": "Sobretodo largo",
+        "el": "σαγιάς",
+        "translit": "sayás"
+      },
+      "descripcion": "La pieza más importante del traje: un sobretodo largo de algodón tejido que va sobre la camisa, con mangas hasta el codo. Solía ser blanco. Los dos paneles delanteros se doblan y se sujetan atrás, a la altura de la cintura, y llevan aplicados semicírculos bordados, los dájtla. El azul, con bordado dorado en las mangas y paños de terciopelo rojo, lo usaban las casadas mientras eran jóvenes; unos años después del casamiento, las mujeres pasaban a uno oscuro.",
+      "fuentes": [
+        {
+          "titulo": "Επενδύτης (σαγιάς) μπλε παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-663",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Επενδύτης (σαγιάς) άσπρος παραδοσιακής φορεσιάς Αλεξάνδρειας με άσπρο σαγιά γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-708",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "kondosi",
+      "termino": {
+        "es": "Chaqueta corta",
+        "el": "κοντόσι",
+        "translit": "kondósi"
+      },
+      "descripcion": "Chaqueta corta con mangas que llega a la cintura. La de diario era de lana gruesa; la de novia, de paño con mucho bordado. La del Lykeion de Náusa, de lana, tiene cuello parado y bordado dorado con espirales y otros motivos geométricos que forman un triángulo en la espalda: esta, la bordada en oro, la usaban las muchachas y las novias.",
+      "fuentes": [
+        {
+          "titulo": "Γιλέκο (κοντόσι) παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-660",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "brumanika",
+      "termino": {
+        "es": "Mangas sueltas",
+        "el": "μπρουμάνικα",
+        "translit": "brumánika"
+      },
+      "descripcion": "Mangas agregadas, hasta el codo, que se ponen debajo de las del kondósi. Son de terciopelo con bordado dorado; las del Lykeion de Náusa, azules, se sujetan al brazo con un cordón.",
+      "fuentes": [
+        {
+          "titulo": "Μανικάκια παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-694",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "floria",
+      "termino": {
+        "es": "Collar de monedas",
+        "el": "φλουριά",
+        "translit": "fluriá"
+      },
+      "descripcion": "Adorno de pecho hecho con cuatro cadenas unidas en las puntas, de las que cuelgan monedas de plata con relieve. Las cadenas se prendían a los hombros y las monedas quedaban extendidas sobre el pecho.",
+      "fuentes": [
+        {
+          "titulo": "Φλουριά ασημένια με κόσμημα σε αλυσίδα παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-676",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή γυναικεία φορεσιά Αλεξάνδρειας με μπλε σαγιά — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1381",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja con lentejuelas",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "Faja que sujeta el sayás a la cintura. La del Lykeion de Náusa es de lana azul, tejida en telar por las mujeres, con cuatro rectángulos de lentejuelas bordadas enmarcados por líneas quebradas blancas. Sus lentejuelas de plata se comparan con una coraza antigua, y por eso se la cita como apoyo de la leyenda de Alejandro Magno. Se prende con alfileres y con una especie de hebilla, el tukás.",
+      "fuentes": [
+        {
+          "titulo": "Ζωνάρι με πούλιες παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-664",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Παραδοσιακή γυναικεία φορεσιά Αλεξάνδρειας με μπλε σαγιά — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1381",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "futa",
+      "termino": {
+        "es": "Delantal",
+        "el": "φούτα",
+        "translit": "fúta"
+      },
+      "descripcion": "Delantal de lana y algodón que va debajo de la faja, con dibujos llamados xóblia. El del Lykeion de Náusa es negro, con bordados vegetales en verde, rojo, azul y blanco, lentejuelas y una cadena de monedas con un broche que lleva una piedra roja; se ata a la cintura con dos cordones.",
+      "fuentes": [
+        {
+          "titulo": "Ποδιά με κόσμημα και φλουριά παραδοσιακής φορεσιάς Αλεξάνδρειας με μπλε σαγιά γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1354",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "skufunia",
+      "termino": {
+        "es": "Medias",
+        "el": "σκουφούνια",
+        "translit": "skufúnia"
+      },
+      "descripcion": "Medias de lana oscura con dibujos de colores.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+          "idioma": "el",
+          "consultado": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver el traje completo en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1381"
+    },
+    {
+      "etiqueta": "Ver el katsúli en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1733"
+    },
+    {
+      "etiqueta": "Ver la ficha «Η φορεσιά του Ρουμλουκιού» del Δήμος Μάνδρας-Ειδυλλίας",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Παραδοσιακή γυναικεία φορεσιά Αλεξάνδρειας με μπλε σαγιά — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1381",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Η φορεσιά του Ρουμλουκιού — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A25",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Μουσική της Μακεδονίας — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Μουσική_της_Μακεδονίας",
+      "idioma": "el",
+      "consultado": "2026-11-29"
+    }
+  ],
+  "verificado": false
+}
