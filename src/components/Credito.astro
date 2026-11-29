@@ -1,0 +1,33 @@
+---
+/**
+ * Crédito visible de una imagen: autor, licencia y enlace al original.
+ * Ninguna imagen del sitio se muestra sin esto.
+ */
+interface Props {
+  imagen: {
+    autor: string;
+    licencia: string;
+    licencia_url: string;
+    fuente: string;
+    url_original: string;
+    modificaciones?: string;
+  };
+}
+const { imagen } = Astro.props;
+---
+
+<p class="credito">
+  Foto: {imagen.autor} ·
+  <a href={imagen.licencia_url} rel="noopener license">{imagen.licencia}</a> ·
+  <a href={imagen.url_original} rel="noopener">{imagen.fuente}</a>
+  {imagen.modificaciones && <span> · {imagen.modificaciones}</span>}
+</p>
+
+<style>
+  .credito {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--tinta-suave);
+    overflow-wrap: anywhere;
+  }
+</style>

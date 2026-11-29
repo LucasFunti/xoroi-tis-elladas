@@ -11,8 +11,9 @@ interface Props {
   region: Region;
   pestana: 'danzas' | 'trajes';
   cantidadDanzas: number;
+  cantidadTrajes: number;
 }
-const { region, pestana, cantidadDanzas } = Astro.props;
+const { region, pestana, cantidadDanzas, cantidadTrajes } = Astro.props;
 const { nombre, intro, historica } = region.data;
 const base = `/region/${region.id}/`;
 ---
@@ -43,6 +44,7 @@ const base = `/region/${region.id}/`;
   </a>
   <a href={`${base}trajes/`} aria-current={pestana === 'trajes' ? 'page' : undefined}>
     Trajes · <Gr>Φορεσιές</Gr>
+    {cantidadTrajes > 0 && <span class="cuenta">{cantidadTrajes}</span>}
   </a>
 </nav>
 

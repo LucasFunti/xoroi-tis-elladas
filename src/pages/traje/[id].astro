@@ -1,0 +1,261 @@
+---
+import { getEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Gr from '../../components/Gr.astro';
+import Credito from '../../components/Credito.astro';
+import EnRevision from '../../components/EnRevision.astro';
+import Fuentes from '../../components/Fuentes.astro';
+import { trajesVisibles, type Traje } from '../../lib/contenido.ts';
+import { GENERO } from '../../lib/vocabulario.ts';
+import type { Fuente } from '../../content.config.ts';
+
+export async function getStaticPaths() {
+  return (await trajesVisibles()).map((traje) => ({ params: { id: traje.id }, props: { traje } }));
+}
+
+interface Props {
+  traje: Traje;
+}
+const { traje } = Astro.props;
+const t = traje.data;
+const region = (await getEntry(t.region))!;
+
+// Las fuentes del traje y las de cada prenda, sin repetir.
+const fuentes = [...new Map<string, Fuente>([...t.fuentes, ...t.prendas.flatMap((p) => p.fuentes)].map((f) => [f.url, f])).values()];
+---
+
+<Base titulo={`${t.nombre.el} (${t.nombre.es})`} descripcion={`${t.nombre.es} (${t.nombre.el}): ${t.resumen}`}>
+  <article class="contenedor">
+    <nav aria-label="Migas de pan" class="migas">
+      <a href={`/region/${region.id}/trajes/`}>← Trajes de {region.data.nombre.es} · <Gr>{region.data.nombre.el}</Gr></a>
+    </nav>
+
+    <header>
+      {!t.verificado && <p class="aviso"><EnRevision /> Esta ficha todavía no fue revisada.</p>}
+      <p class="genero">
+        {GENERO[t.genero].es} · <Gr>{GENERO[t.genero].el}</Gr>
+        {t.variante && <span> · {t.variante}</span>}
+      </p>
+      <h1><Gr>{t.nombre.el}</Gr></h1>
+      <p class="nombres">
+        <span class="translit">{t.nombre.translit}</span>
+        <span class="es">{t.nombre.es}</span>
+      </p>
+      {
+        t.localidad && (
+          <p class="localidad">
+            De {t.localidad.es} · <Gr>{t.localidad.el}</Gr> <span class="translit">({t.localidad.translit})</span>
+          </p>
+        )
+      }
+    </header>
+
+    <div class="cuerpo">
+      <div class="vistas">
+        {
+          t.vistas.map((v) => (
+            <figure>
+              <Image src={v.imagen.src} alt={v.imagen.alt} widths={[400, 800, 1200]} sizes="(min-width: 820px) 28rem, 100vw" />
+              <figcaption>
+                <Credito imagen={v.imagen} />
+              </figcaption>
+            </figure>
+          ))
+        }
+        {
+          t.vistas.length === 0 && (
+            <p class="sin-imagen">Todavía no tenemos una imagen de licencia libre de este traje.</p>
+          )
+        }
+        {
+          t.enlaces.length > 0 && (
+            <ul class="enlaces">
+              {t.enlaces.map((e) => (
+                <li>
+                  <a href={e.url} rel="noopener">{e.etiqueta}</a>
+                  <span class="sitio">({e.sitio})</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
+
+      <div class="texto">
+        <p class="descripcion">{t.descripcion}</p>
+
+        <section aria-labelledby="titulo-prendas">
+          <h2 id="titulo-prendas">Prendas · <Gr>Τα μέρη της φορεσιάς</Gr></h2>
+          <ol class="prendas">
+            {
+              t.prendas.map((p) => (
+                <li id={`prenda-${p.id}`}>
+                  <span class="prenda-nombre">
+                    <Gr class="prenda-el">{p.termino.el}</Gr>
+                    <span class="translit">{p.termino.translit}</span>
+                    <span class="prenda-es">{p.termino.es}</span>
+                  </span>
+                  <span class="prenda-desc">{p.descripcion}</span>
+                </li>
+              ))
+            }
+          </ol>
+        </section>
+      </div>
+    </div>
+
+    <Fuentes fuentes={fuentes} />
+  </article>
+</Base>
+
+<style>
+  .migas {
+    padding-block: 1rem 0.5rem;
+    font-size: 0.95rem;
+  }
+  .migas a {
+    display: inline-block;
+    padding-block: 0.5rem;
+  }
+  .aviso {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.88rem;
+    color: var(--tinta-suave);
+    margin-bottom: 0.6rem;
+  }
+  .genero {
+    font-size: 0.9rem;
+    color: var(--tinta-suave);
+  }
+  h1 {
+    font-size: clamp(1.8rem, 7vw, 2.9rem);
+  }
+  .nombres {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.9rem;
+    margin-top: 0.3rem;
+    font-size: 1.1rem;
+  }
+  .translit {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .es {
+    font-weight: 600;
+  }
+  .localidad {
+    margin-top: 0.3rem;
+    font-size: 0.95rem;
+  }
+  .cuerpo {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  @media (min-width: 820px) {
+    .cuerpo {
+      grid-template-columns: minmax(0, 28rem) 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+  }
+  figure {
+    margin: 0;
+  }
+  figure + figure {
+    margin-top: 1.25rem;
+  }
+  figure :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio);
+    background: var(--azul-claro);
+  }
+  .sin-imagen {
+    padding: 1rem;
+    background: #fff;
+    border: 1px dashed var(--linea);
+    border-radius: var(--radio);
+    color: var(--tinta-suave);
+    font-size: 0.95rem;
+  }
+  .enlaces {
+    margin: 0.9rem 0 0;
+    padding-left: 1.1rem;
+    font-size: 0.95rem;
+  }
+  .sitio {
+    color: var(--tinta-suave);
+    font-size: 0.85rem;
+  }
+  .descripcion {
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 1.75rem 0 0.75rem;
+  }
+  .prendas {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: prenda;
+    max-width: 40rem;
+  }
+  .prendas li {
+    counter-increment: prenda;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.8rem 0.9rem 0.8rem 3rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+  }
+  .prendas li + li {
+    margin-top: 0.5rem;
+  }
+  .prendas li::before {
+    content: counter(prenda);
+    position: absolute;
+    left: 0.8rem;
+    top: 0.85rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--azul-profundo);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  .prendas li:target {
+    border-color: var(--dorado-oscuro);
+    box-shadow: 0 0 0 2px var(--dorado);
+  }
+  .prenda-nombre {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.1rem 0.7rem;
+  }
+  .prenda-nombre :global(.prenda-el) {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--azul-profundo);
+  }
+  .prenda-es {
+    font-weight: 600;
+  }
+</style>
