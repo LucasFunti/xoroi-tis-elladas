@@ -1,0 +1,42 @@
+# Χοροί της Ελλάδας — Mapa de la danza griega
+
+Sitio de la Asociación La Colectividad Helénica de Buenos Aires para conocer la danza tradicional griega por región: sus danzas (χοροί) y sus trajes (φορεσιές).
+
+Estático, sin backend: [Astro](https://astro.build) + TypeScript.
+
+## Uso
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Servidor local en `http://localhost:4321` |
+| `npm run build` | Chequeo de tipos + build a `dist/` |
+| `npm test` | Tests (asignación de regiones, coherencia del contenido) |
+| `npm run mapa` | Regenera `src/data/mapa.json` desde los datos de Eurostat |
+
+## Dónde está cada cosa
+
+- `src/content/regiones/*.json` — una ficha por región. El schema está en `src/content.config.ts`.
+- `scripts/regiones-map.ts` — qué provincia pertenece a qué región de danza.
+- `scripts/build-map.ts` — genera el mapa SVG.
+- `src/data/etiquetas.ts` — posición de los nombres sobre el mapa.
+- `docs/plan.md` — decisiones, fases y modelo de datos.
+- `docs/transliteracion.md` — criterio para transliterar el griego.
+
+## Reglas del contenido
+
+- Todo término griego va con acentos y dentro de un elemento con `lang="el"` (componente `Gr`).
+- El griego siempre visible junto al español, nunca detrás de un hover.
+- Ningún dato sin fuente; ninguna imagen sin autor, licencia y URL original.
+- El contenido nuevo entra con `verificado: false`.
+
+## Créditos
+
+Límites administrativos del mapa: © EuroGeographics, vía Eurostat/GISCO (NUTS 2021).
