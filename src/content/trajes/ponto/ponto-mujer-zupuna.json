@@ -1,0 +1,95 @@
+{
+  "region": "ponto",
+  "nombre": { "es": "Traje póntico de mujer (zupuna)", "el": "Ποντιακή γυναικεία φορεσιά (ζουπούνα)", "translit": "Pondiakí yinekía foresiá (zupúna)" },
+  "genero": "mujer",
+  "resumen": "Vestido largo abotonado al frente, con faja atada en triángulo, chaqueta de terciopelo bordada y un casquete con monedas.",
+  "descripcion": "El traje de mujer del Ponto conserva elementos del vestido bizantino. Su prenda característica es la ζιπούνα o ζουπούνα, y el nombre terminó usándose para todo el conjunto. Cambiaba según el clima de cada zona, la posición social y la edad de quien lo llevaba, sobre todo en las telas y los colores.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/ponto/zupuna-benaki.jpg",
+        "alt": "Dos maniquíes de frente con trajes pónticos de mujer. El de la izquierda lleva un vestido largo de seda color crema con flores, abotonado al frente y con mangas abiertas. El de la derecha, un vestido celeste a rayas con chaqueta corta de terciopelo oscuro bordada en dorado y una faja a cuadros con flecos atada en diagonal. Los dos llevan un casquete chato sobre la cabeza.",
+        "autor": "Catlemur",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons",
+        "url_original": "https://commons.wikimedia.org/wiki/File:2_Pontic_Female_Folk_Costumes_Benaki.jpg",
+        "modificaciones": "Reducida a 1280 px de ancho."
+      },
+      "hotspots": []
+    }
+  ],
+  "prendas": [
+    {
+      "id": "tapla",
+      "termino": { "es": "Casquete", "el": "τάπλα", "translit": "tápla" },
+      "descripcion": "También llamado τεπελίκ’. Casquete chato en forma de disco, de cartón forrado en paño o terciopelo, con una o dos hileras de monedas de oro cosidas en el borde y la parte de arriba cubierta de metal labrado o hilo de oro. Se sujeta con cintas que se atan detrás de la cabeza y acompaña a la zupuna en todo el Ponto.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "letsek",
+      "termino": { "es": "Pañuelo de cabeza", "el": "λετσέκ’", "translit": "letsék" },
+      "descripcion": "Pañuelo cuadrado de 1,20 m de lado, oscuro y con dibujos de colores vivos, que las mujeres de mediana edad llevaban doblado en triángulo sobre la cabeza, encima de la tapla o sin ella. Por lo general se dejaba suelto, con las puntas sobre los hombros.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "giorndan",
+      "termino": { "es": "Collar de monedas", "el": "γκιορντάν", "translit": "giorndán" },
+      "descripcion": "Tres o cuatro hileras de monedas de oro, enhebradas en cadenas o cosidas sobre tela, que se llevan en semicírculo al cuello o en triángulo sobre el pecho.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "kamis",
+      "termino": { "es": "Camisa", "el": "καμίς", "translit": "kamís" },
+      "descripcion": "Camisa interior del traje de fiesta. Lleva seda en las partes que se ven (mangas y pecho), algodón en las que quedan tapadas y puntilla en los puños y el cuello.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "spaler",
+      "termino": { "es": "Pechera", "el": "σπαλέρ’", "translit": "spalér" },
+      "descripcion": "También σπαρέλ’. Pieza de tela de unos 50 cm, con escote en semicírculo bordado con cordón, que se ata con cintas al cuello y al costado del torso. La usaban sobre todo las mujeres del Ponto montañoso, por dentro de la zupuna.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "zupuna",
+      "termino": { "es": "Vestido", "el": "ζουπούνα", "translit": "zupúna" },
+      "descripcion": "Vestido largo con mangas y sin costura en los hombros, que se ensancha desde la cintura hasta los tobillos. Cierra al frente con botones y lleva todo el borde bordado con cordón dorado. Se hacía en brocado o tafetán de seda, terciopelo o telas rayadas como el κουτνί. En el Ponto occidental se llamaba εντερίν.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "katife",
+      "termino": { "es": "Chaqueta de terciopelo", "el": "κατιφέ", "translit": "katifé" },
+      "descripcion": "Chaqueta corta de terciopelo, hasta la cintura, bordada con cordón de hilo de oro en el cuello, el pecho, la cintura y las mangas. La cortaban y bordaban sastres especializados, y era infaltable en el traje de novia y en el de las muchachas jóvenes.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "lajor",
+      "termino": { "es": "Faja tejida", "el": "λαχόρ’", "translit": "lajór" },
+      "descripcion": "Paño cuadrangular tejido en telar, de colores fuertes y con listas verticales, que las mujeres se ataban en triángulo a la cintura por encima de la zupuna. Se sujeta con cintas terminadas en borlas. El nombre viene de la ciudad de Lahore.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "tarapuluz",
+      "termino": { "es": "Faja de seda", "el": "ταραπουλούζ’", "translit": "tarapulúz" },
+      "descripcion": "Faja de seda que acompaña al traje de fiesta, tejida con listas que forman cuadros y con flecos en las puntas. También se ata en triángulo a la cintura sobre la zupuna; como es más ancha que las otras fajas, al atarla queda drapeada.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "fota",
+      "termino": { "es": "Delantal", "el": "φοτά", "translit": "fotá" },
+      "descripcion": "Delantal a rayas verticales de dos colores, de seda o tejido, que se lleva encima del lajór. En las ciudades lo usaban las señoras de más de cuarenta años; en la montaña, también las jóvenes.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "salvar",
+      "termino": { "es": "Bombacha", "el": "σαλβάρ’", "translit": "salvár" },
+      "descripcion": "Bombacha muy ancha que va debajo de la zupuna, fruncida a la cintura con un cordón y atada en las rodillas, con el resto de la tela cayendo hasta media pantorrilla. Por su amplitud hacía de enagua, para que el vestido cayera bien.",
+      "fuentes": [{ "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    { "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News (Μαρία Διαμαντίδου)", "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }
+  ],
+  "verificado": false
+}

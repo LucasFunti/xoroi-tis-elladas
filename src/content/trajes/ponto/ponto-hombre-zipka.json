@@ -1,0 +1,77 @@
+{
+  "region": "ponto",
+  "nombre": { "es": "Traje póntico de hombre (zipka)", "el": "Ποντιακή ανδρική φορεσιά (ζίπκα)", "translit": "Pondiakí andrikí foresiá (zípka)" },
+  "genero": "hombre",
+  "resumen": "El traje oscuro y ceñido de origen caucásico que los pónticos adoptaron poco antes de 1900, con capucha anudada y faja ancha.",
+  "descripcion": "Es el traje caucásico, que adoptaron no solo los pónticos sino también armenios, lazes y georgianos. Aparece poco antes de 1900 y lo usaban sobre todo los hombres armados, porque dejaba libertad de movimiento. Toma el nombre del pantalón, la zipka; antes de él, el traje masculino se armaba con un pantalón muy ancho (καραβόνα) y fez.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/ponto/zipka-benaki.jpg",
+        "alt": "Maniquí de frente con un traje póntico de hombre color marrón oscuro: capucha anudada a la cabeza con una punta larga que cae sobre el hombro, saco cruzado, cadenas de plata con monedas sobre el pecho, faja ancha a rayas con una pistola y un puñal, pantalón ajustado y botas negras.",
+        "autor": "Catlemur",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons",
+        "url_original": "https://commons.wikimedia.org/wiki/File:Zipkes_Benaki.jpg",
+        "modificaciones": "Reducida a 1920 px de ancho."
+      },
+      "hotspots": []
+    }
+  ],
+  "prendas": [
+    {
+      "id": "pasluk",
+      "termino": { "es": "Capucha anudada", "el": "πασλούκ", "translit": "paslúk" },
+      "descripcion": "También llamada κεφαλοδέσιμο. Pieza de paño o casimir de 1,50 m de largo, con la coronilla en punta y dos tiras largas que se atan dando una o dos vueltas a la cabeza; va forrada con una tela brillante y bordada con cordón en el borde.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "kamis",
+      "termino": { "es": "Camisa", "el": "καμίς", "translit": "kamís" },
+      "descripcion": "Camisa interior, por lo general blanca o beige (también a rayas o a cuadritos), con cuello alto o clásico y una abertura al frente hasta el pecho que cierra con cinco botones.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "yilek",
+      "termino": { "es": "Chaleco", "el": "γιλέκ’", "translit": "yilék" },
+      "descripcion": "Chaleco de paño o casimir liso, o de tela rayada de algodón y seda, bordado con cordón de colores. Cierra de derecha a izquierda, cruzado o con una sola fila de botones, y tiene dos bolsillos debajo del pecho.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "zipuna",
+      "termino": { "es": "Saco cruzado", "el": "ζιπούνα", "translit": "zipúna" },
+      "descripcion": "Saco de hombre, llamado también αμπάς o αντερίν, que junto con el chaleco y la zipka forma el traje. Llega a la cadera, tiene cuello angosto y cierra cruzado al frente; las mangas son largas y abiertas en la punta.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "kolpios",
+      "termino": { "es": "Relicario", "el": "κολπιός", "translit": "kolpiós" },
+      "descripcion": "Estuche rectangular de plata o plateado, labrado a mano, con San Jorge en una cara. Adentro se guardaba una astilla de la Santa Cruz traída de Tierra Santa, o pólvora. Cuelga de una cadena larga que los hombres cruzaban sobre el pecho, del lado del corazón.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "tarapuluz",
+      "termino": { "es": "Faja de seda", "el": "ταραπουλούζ", "translit": "tarapulúz" },
+      "descripcion": "Faja de seda de colores vivos, tejida con listas que forman cuadros. Podía medir hasta 8 metros; los hombres la doblaban y le daban muchas vueltas alrededor de la cintura, de modo que quedaba plisada. El nombre viene de Trípoli (del Líbano o de Libia), de donde se importaba.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "selajin",
+      "termino": { "es": "Cinturón portaarmas", "el": "σελάχιν", "translit": "selájin" },
+      "descripcion": "Cinturón de cuero de tres capas que va encima de la faja. Está hecho para llevar el puñal (κάμα), la bolsita del tabaco y otros objetos personales.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    },
+    {
+      "id": "zipka",
+      "termino": { "es": "Pantalón", "el": "ζίπκα", "translit": "zípka" },
+      "descripcion": "Pantalón de paño o casimir que da nombre al traje. Es ancho y con muchos pliegues en la cintura y angosto en las piernas hasta el tobillo, con bolsillos a la altura del muslo y un cordón aplicado que baja por el costado. El negro era el color de los hombres armados; el azul oscuro, de los jóvenes; el gris, de los mayores.",
+      "fuentes": [{ "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    { "titulo": "Ανδρική ποντιακή ενδυμασία — Pontos News (Μαρία Διαμαντίδου)", "url": "https://www.pontosnews.gr/497134/pontos/paradosi/andriki-pontiaki-endymasia/", "idioma": "el", "consultado": "2026-11-29" }
+  ],
+  "verificado": false
+}
