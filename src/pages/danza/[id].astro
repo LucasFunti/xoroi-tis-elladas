@@ -1,0 +1,258 @@
+---
+import { getEntries, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Gr from '../../components/Gr.astro';
+import EnRevision from '../../components/EnRevision.astro';
+import Fuentes from '../../components/Fuentes.astro';
+import VideoYT from '../../components/VideoYT.astro';
+import { danzasVisibles, type Danza } from '../../lib/contenido.ts';
+import { ESTILO, FORMACION, QUIEN } from '../../lib/vocabulario.ts';
+
+export async function getStaticPaths() {
+  return (await danzasVisibles()).map((danza) => ({ params: { id: danza.id }, props: { danza } }));
+}
+
+interface Props {
+  danza: Danza;
+}
+const { danza } = Astro.props;
+const d = danza.data;
+const regiones = await getEntries(d.regiones);
+const principal = regiones[0];
+const { Content } = await render(danza);
+---
+
+<Base titulo={`${d.nombre.el} (${d.nombre.es})`} descripcion={`${d.nombre.es} (${d.nombre.el}), danza tradicional de ${principal.data.nombre.es}. ${d.resumen}`}>
+  <article class="contenedor danza">
+    <nav aria-label="Migas de pan" class="migas">
+      <a href={`/region/${principal.id}/`}>← {principal.data.nombre.es} · <Gr>{principal.data.nombre.el}</Gr></a>
+    </nav>
+
+    <header>
+      {!d.verificado && <p class="aviso"><EnRevision /> Esta ficha todavía no fue revisada.</p>}
+      <h1><Gr>{d.nombre.el}</Gr></h1>
+      <p class="nombres">
+        <span class="translit">{d.nombre.translit}</span>
+        <span class="es">{d.nombre.es}</span>
+        {d.nombre.literal && <span class="literal">«{d.nombre.literal}»</span>}
+      </p>
+      {
+        d.otrosNombres.length > 0 && (
+          <p class="otros">
+            También:{' '}
+            {d.otrosNombres.map((n, i) => (
+              <>
+                {i > 0 && ', '}
+                <Gr>{n.el}</Gr> <span class="translit">({n.translit})</span>
+              </>
+            ))}
+          </p>
+        )
+      }
+    </header>
+
+    <div class="cuerpo">
+      <dl class="ficha">
+        <div>
+          <dt>Región · <Gr>Περιοχή</Gr></dt>
+          <dd>
+            {regiones.map((r, i) => (
+              <>
+                {i > 0 && ', '}
+                <a href={`/region/${r.id}/`}>{r.data.nombre.es}</a> · <Gr>{r.data.nombre.el}</Gr>
+              </>
+            ))}
+          </dd>
+        </div>
+        {
+          d.compas.length > 0 && (
+            <div>
+              <dt>Compás · <Gr>Ρυθμός</Gr></dt>
+              <dd class="compas">{d.compas.join(' · ')}</dd>
+            </div>
+          )
+        }
+        {
+          d.estilo && (
+            <div>
+              <dt>Tipo · <Gr>Είδος</Gr></dt>
+              <dd>
+                {ESTILO[d.estilo].es} · <Gr>{ESTILO[d.estilo].el}</Gr>
+                <span class="nota">{ESTILO[d.estilo].nota}</span>
+              </dd>
+            </div>
+          )
+        }
+        {
+          d.formacion.length > 0 && (
+            <div>
+              <dt>Formación · <Gr>Σχήμα</Gr></dt>
+              <dd>
+                {d.formacion.map((f, i) => (
+                  <>
+                    {i > 0 && <br />}
+                    {FORMACION[f].es} · <Gr>{FORMACION[f].el}</Gr>
+                  </>
+                ))}
+              </dd>
+            </div>
+          )
+        }
+        {
+          d.quienes && (
+            <div>
+              <dt>Quiénes bailan</dt>
+              <dd>{QUIEN[d.quienes].es} · <Gr>{QUIEN[d.quienes].el}</Gr></dd>
+            </div>
+          )
+        }
+        {
+          d.agarre && (
+            <div>
+              <dt>Agarre · <Gr>Λαβή</Gr></dt>
+              <dd>{d.agarre}</dd>
+            </div>
+          )
+        }
+        {
+          d.ocasion.length > 0 && (
+            <div>
+              <dt>Ocasión</dt>
+              <dd>{d.ocasion.join(', ')}</dd>
+            </div>
+          )
+        }
+      </dl>
+
+      <div class="texto">
+        <Content />
+      </div>
+    </div>
+
+    {
+      d.videos.length > 0 && (
+        <section class="videos" aria-labelledby="titulo-videos">
+          <h2 id="titulo-videos">Video · <Gr>Βίντεο</Gr></h2>
+          <div class="videos-grilla">
+            {d.videos.map((v) => <VideoYT {...v} />)}
+          </div>
+        </section>
+      )
+    }
+
+    <Fuentes fuentes={d.fuentes} />
+  </article>
+</Base>
+
+<style>
+  .migas {
+    padding-block: 1rem 0.5rem;
+    font-size: 0.95rem;
+  }
+  .migas a {
+    display: inline-block;
+    padding-block: 0.5rem;
+  }
+  .aviso {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.88rem;
+    color: var(--tinta-suave);
+    margin-bottom: 0.6rem;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 9vw, 3.5rem);
+  }
+  .nombres {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.9rem;
+    margin-top: 0.3rem;
+    font-size: 1.15rem;
+  }
+  .translit {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .es {
+    font-weight: 600;
+  }
+  .literal {
+    color: var(--azul);
+  }
+  .otros {
+    margin-top: 0.3rem;
+    font-size: 0.95rem;
+    color: var(--tinta-suave);
+  }
+  .cuerpo {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  @media (min-width: 820px) {
+    .cuerpo {
+      grid-template-columns: 19rem 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+  }
+  .ficha {
+    margin: 0;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+  }
+  .ficha > div {
+    padding: 0.7rem 1rem;
+  }
+  .ficha > div + div {
+    border-top: 1px solid var(--linea);
+  }
+  dt {
+    font-size: 0.8rem;
+    color: var(--tinta-suave);
+  }
+  dd {
+    margin: 0.1rem 0 0;
+    font-weight: 600;
+  }
+  .compas {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    color: var(--azul-profundo);
+  }
+  .nota {
+    display: block;
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--tinta-suave);
+  }
+  .texto {
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+  .texto :global(p + p) {
+    margin-top: 0.9rem;
+  }
+  .texto :global([lang='el']) {
+    font-family: var(--serif);
+    color: var(--azul);
+  }
+  .videos {
+    margin-top: 2.25rem;
+  }
+  .videos h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+  }
+  .videos-grilla {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    max-width: 52rem;
+  }
+</style>

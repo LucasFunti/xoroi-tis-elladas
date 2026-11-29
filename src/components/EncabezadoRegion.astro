@@ -1,0 +1,144 @@
+---
+/**
+ * Cabecera común de las dos pestañas de una región: nombre en español y
+ * griego, introducción, mini-mapa y las pestañas (que son enlaces reales).
+ */
+import Gr from './Gr.astro';
+import MapaGrecia from './MapaGrecia.astro';
+import type { Region } from '../lib/regiones.ts';
+
+interface Props {
+  region: Region;
+  pestana: 'danzas' | 'trajes';
+  cantidadDanzas: number;
+}
+const { region, pestana, cantidadDanzas } = Astro.props;
+const { nombre, intro, historica } = region.data;
+const base = `/region/${region.id}/`;
+---
+
+<nav aria-label="Migas de pan" class="migas">
+  <a href="/">← Mapa · <Gr>Χάρτης</Gr></a>
+</nav>
+
+<header class="encabezado">
+  <div class="textos">
+    {historica && <p class="chapa">Región histórica</p>}
+    <h1>{nombre.es}</h1>
+    <p class="griego">
+      <Gr class="griego-nombre">{nombre.el}</Gr>
+      <span class="translit">{nombre.translit}</span>
+    </p>
+    <p class="intro">{intro}</p>
+  </div>
+  <div class="mini">
+    <MapaGrecia activa={region.id} />
+  </div>
+</header>
+
+<nav class="pestanas" aria-label="Secciones de la región">
+  <a href={base} aria-current={pestana === 'danzas' ? 'page' : undefined}>
+    Danzas · <Gr>Χοροί</Gr>
+    {cantidadDanzas > 0 && <span class="cuenta">{cantidadDanzas}</span>}
+  </a>
+  <a href={`${base}trajes/`} aria-current={pestana === 'trajes' ? 'page' : undefined}>
+    Trajes · <Gr>Φορεσιές</Gr>
+  </a>
+</nav>
+
+<style>
+  .migas {
+    padding-block: 1rem 0.5rem;
+    font-size: 0.95rem;
+  }
+  .migas a {
+    display: inline-block;
+    padding-block: 0.5rem;
+  }
+  .encabezado {
+    display: grid;
+    gap: 1.25rem;
+    align-items: center;
+  }
+  @media (min-width: 760px) {
+    .encabezado {
+      grid-template-columns: 1fr minmax(0, 26rem);
+      gap: 2rem;
+    }
+  }
+  .chapa {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6f5238;
+    border: 1px dashed #6f5238;
+    border-radius: 99px;
+    padding: 0.1rem 0.6rem;
+    margin-bottom: 0.5rem;
+  }
+  h1 {
+    font-size: clamp(1.8rem, 6vw, 2.75rem);
+  }
+  .griego {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.75rem;
+    margin-top: 0.25rem;
+  }
+  .griego :global(.griego-nombre) {
+    font-family: var(--serif);
+    font-size: clamp(1.4rem, 5vw, 2rem);
+    color: var(--azul);
+  }
+  .translit {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .intro {
+    margin-top: 0.9rem;
+    max-width: 38rem;
+    font-size: 1.05rem;
+  }
+  .mini {
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+    overflow: hidden;
+  }
+
+  .pestanas {
+    display: flex;
+    gap: 0.25rem;
+    margin-top: 1.75rem;
+    border-bottom: 2px solid var(--linea);
+  }
+  .pestanas a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 3rem;
+    padding: 0.5rem 0.9rem;
+    margin-bottom: -2px;
+    border-bottom: 3px solid transparent;
+    color: var(--tinta-suave);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .pestanas a:hover {
+    color: var(--azul-profundo);
+    border-bottom-color: var(--linea);
+  }
+  .pestanas a[aria-current='page'] {
+    color: var(--azul-profundo);
+    border-bottom-color: var(--dorado);
+  }
+  .cuenta {
+    font-size: 0.78rem;
+    background: var(--azul-claro);
+    color: var(--azul-profundo);
+    border-radius: 99px;
+    padding: 0.05rem 0.5rem;
+  }
+</style>
