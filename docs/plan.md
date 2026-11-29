@@ -29,12 +29,18 @@ Para cambiar qué provincia pertenece a qué región se edita `regiones-map.ts` 
 
 0. Plan ✅
 1. Scaffold y mapa con las 13 regiones ✅
-2. Ficha de región y de danza: pestañas, listado, video con fachada, créditos
+2. Ficha de región y de danza: pestañas, listado, video con fachada, créditos ✅
 3. Contenido piloto: Ponto, Creta y Macedonia
 4. Trajes interactivos: hotspots y tutoriales
 5. Glosario autogenerado, SEO, accesibilidad y control de créditos
 
-## Modelo de datos previsto (Fases 2–4)
+## Modelo de datos
+
+El schema real está en `src/content.config.ts`: regiones y danzas ya están implementadas; trajes es lo previsto para la Fase 4.
+
+- Una región no guarda un estado: figura como «Próximamente» mientras no tenga danzas visibles.
+- Una danza es un Markdown en `src/content/danzas/<región>/<id>.md`; el cuerpo es la descripción.
+- `estilo` se guarda como `sirtos` / `pidijtos` / `mixto` y se muestra como συρτός / πηδηχτός.
 
 ```ts
 type Termino = { es: string; el: string; translit: string; literal?: string };

@@ -1,0 +1,37 @@
+---
+import Gr from './Gr.astro';
+---
+
+<section class="proximamente" aria-labelledby="titulo-prox">
+  <h2 id="titulo-prox">Próximamente · <Gr>Προσεχώς</Gr></h2>
+  <p><slot /></p>
+  <a class="boton" href="/">Volver al mapa</a>
+</section>
+
+<style>
+  .proximamente {
+    margin-top: 1.5rem;
+    padding: 1.5rem 1.25rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-left: 4px solid var(--dorado);
+    border-radius: var(--radio);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.4rem;
+  }
+  .boton {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.65rem 1.1rem;
+    background: var(--azul-profundo);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .boton:hover {
+    background: var(--azul);
+  }
+</style>

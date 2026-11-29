@@ -24,6 +24,7 @@ npm run dev
 ## Dónde está cada cosa
 
 - `src/content/regiones/*.json` — una ficha por región. El schema está en `src/content.config.ts`.
+- `src/content/danzas/<región>/<id>.md` — una danza por archivo: datos en el encabezado, descripción en el cuerpo.
 - `scripts/regiones-map.ts` — qué provincia pertenece a qué región de danza.
 - `scripts/build-map.ts` — genera el mapa SVG.
 - `src/data/etiquetas.ts` — posición de los nombres sobre el mapa.
@@ -35,7 +36,8 @@ npm run dev
 - Todo término griego va con acentos y dentro de un elemento con `lang="el"` (componente `Gr`).
 - El griego siempre visible junto al español, nunca detrás de un hover.
 - Ningún dato sin fuente; ninguna imagen sin autor, licencia y URL original.
-- El contenido nuevo entra con `verificado: false`.
+- El contenido nuevo entra con `verificado: false`: se ve en local y en los previews con la etiqueta «En revisión», y no se publica en producción hasta pasarlo a `true`.
+- De los videos se guarda solo el ID de YouTube, el canal y el título.
 
 ## Créditos
 

@@ -6,8 +6,11 @@
  */
 import Gr from './Gr.astro';
 import { regionesOrdenadas } from '../lib/regiones.ts';
+import { conteoPorRegion } from '../lib/contenido.ts';
 
 const regiones = await regionesOrdenadas();
+const conteo = await conteoPorRegion();
+const plural = (n: number) => (n === 1 ? '1 danza' : `${n} danzas`);
 ---
 
 <ul class="lista">
@@ -20,7 +23,11 @@ const regiones = await regionesOrdenadas();
             <span class="es">{r.data.nombre.es}</span>
             <Gr class="el">{r.data.nombre.el}</Gr>
           </span>
-          {r.data.estado === 'proximamente' && <span class="estado">Próximamente</span>}
+          {conteo.get(r.id) ? (
+            <span class="estado estado--listo">{plural(conteo.get(r.id)!)}</span>
+          ) : (
+            <span class="estado">Próximamente</span>
+          )}
         </a>
       </li>
     ))
@@ -83,5 +90,11 @@ const regiones = await regionesOrdenadas();
     border: 1px solid var(--linea);
     border-radius: 99px;
     padding: 0.1rem 0.5rem;
+  }
+  .estado--listo {
+    background: var(--azul-claro);
+    border-color: transparent;
+    color: var(--azul-profundo);
+    font-weight: 600;
   }
 </style>

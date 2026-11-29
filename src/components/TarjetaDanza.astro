@@ -1,0 +1,91 @@
+---
+import Gr from './Gr.astro';
+import EnRevision from './EnRevision.astro';
+import type { Danza } from '../lib/contenido.ts';
+import { ESTILO } from '../lib/vocabulario.ts';
+
+interface Props {
+  danza: Danza;
+}
+const { danza } = Astro.props;
+const { nombre, resumen, compas, estilo, verificado } = danza.data;
+---
+
+<li class="tarjeta">
+  <a href={`/danza/${danza.id}/`}>
+    <span class="cabeza">
+      <Gr class="el">{nombre.el}</Gr>
+      {!verificado && <EnRevision />}
+    </span>
+    <span class="translit">{nombre.translit}{nombre.literal && ` · «${nombre.literal}»`}</span>
+    <span class="resumen">{resumen}</span>
+    {
+      (compas.length > 0 || estilo) && (
+        <span class="datos">
+          {compas.map((c) => <span class="dato">{c}</span>)}
+          {estilo && (
+            <span class="dato">
+              {ESTILO[estilo].es} · <span lang="el">{ESTILO[estilo].el}</span>
+            </span>
+          )}
+        </span>
+      )
+    }
+  </a>
+</li>
+
+<style>
+  .tarjeta {
+    list-style: none;
+  }
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    height: 100%;
+    padding: 1rem 1.1rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+    text-decoration: none;
+    color: var(--tinta);
+  }
+  a:hover {
+    border-color: var(--dorado-oscuro);
+    box-shadow: 0 0 0 1px var(--dorado-oscuro);
+  }
+  .cabeza {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .cabeza :global(.el) {
+    font-family: var(--serif);
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--azul-profundo);
+    line-height: 1.2;
+  }
+  .translit {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .resumen {
+    margin-top: 0.3rem;
+  }
+  .datos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: auto;
+    padding-top: 0.6rem;
+  }
+  .dato {
+    font-size: 0.8rem;
+    background: var(--azul-claro);
+    color: var(--azul-profundo);
+    border-radius: 99px;
+    padding: 0.1rem 0.6rem;
+  }
+</style>

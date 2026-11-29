@@ -1,0 +1,29 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Gr from '../../../components/Gr.astro';
+import EncabezadoRegion from '../../../components/EncabezadoRegion.astro';
+import Proximamente from '../../../components/Proximamente.astro';
+import { danzasDeRegion } from '../../../lib/contenido.ts';
+import { regionesOrdenadas, type Region } from '../../../lib/regiones.ts';
+
+export async function getStaticPaths() {
+  const regiones = await regionesOrdenadas();
+  return regiones.map((region) => ({ params: { id: region.id }, props: { region } }));
+}
+
+interface Props {
+  region: Region;
+}
+const { region } = Astro.props;
+const { nombre } = region.data;
+const danzas = await danzasDeRegion(region.id);
+---
+
+<Base titulo={`Trajes de ${nombre.es} (${nombre.el})`} descripcion={`Trajes tradicionales de ${nombre.es}: prendas, nombres en griego y cómo se usan.`}>
+  <article class="contenedor">
+    <EncabezadoRegion region={region} pestana="trajes" cantidadDanzas={danzas.length} />
+    <Proximamente>
+      Todavía estamos preparando los trajes (<Gr>φορεσιές</Gr>) de esta región.
+    </Proximamente>
+  </article>
+</Base>

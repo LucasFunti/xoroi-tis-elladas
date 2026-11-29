@@ -1,0 +1,54 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Gr from '../../../components/Gr.astro';
+import EncabezadoRegion from '../../../components/EncabezadoRegion.astro';
+import Proximamente from '../../../components/Proximamente.astro';
+import TarjetaDanza from '../../../components/TarjetaDanza.astro';
+import { danzasDeRegion } from '../../../lib/contenido.ts';
+import { regionesOrdenadas, type Region } from '../../../lib/regiones.ts';
+
+export async function getStaticPaths() {
+  const regiones = await regionesOrdenadas();
+  return regiones.map((region) => ({ params: { id: region.id }, props: { region } }));
+}
+
+interface Props {
+  region: Region;
+}
+const { region } = Astro.props;
+const { nombre, intro } = region.data;
+const danzas = await danzasDeRegion(region.id);
+---
+
+<Base titulo={`${nombre.es} (${nombre.el})`} descripcion={`Danzas y trajes tradicionales de ${nombre.es}. ${intro}`}>
+  <article class="contenedor">
+    <EncabezadoRegion region={region} pestana="danzas" cantidadDanzas={danzas.length} />
+
+    {
+      danzas.length > 0 ? (
+        <section aria-labelledby="titulo-danzas">
+          <h2 id="titulo-danzas" class="solo-lectores">
+            Danzas de {nombre.es}
+          </h2>
+          <ul class="grilla">
+            {danzas.map((danza) => <TarjetaDanza danza={danza} />)}
+          </ul>
+        </section>
+      ) : (
+        <Proximamente>
+          Todavía estamos preparando las danzas (<Gr>χοροί</Gr>) de esta región.
+        </Proximamente>
+      )
+    }
+  </article>
+</Base>
+
+<style>
+  .grilla {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    margin: 1.5rem 0 0;
+    padding: 0;
+  }
+</style>

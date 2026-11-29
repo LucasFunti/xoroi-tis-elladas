@@ -1,0 +1,62 @@
+---
+/**
+ * Video de YouTube con fachada liviana: hasta que la persona toca «reproducir»
+ * solo se carga la miniatura; el reproductor (youtube-nocookie.com) llega después.
+ * El crédito (título y canal) queda siempre visible debajo.
+ */
+import 'lite-youtube-embed/src/lite-yt-embed.css';
+
+interface Props {
+  youtubeId: string;
+  titulo: string;
+  canal: string;
+  inicio?: number;
+}
+const { youtubeId, titulo, canal, inicio } = Astro.props;
+// Con la miniatura fijada acá, la librería no intenta otra de mayor resolución
+// (que para muchos videos no existe y deja un 404 en la consola).
+const miniatura = `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`;
+const enlace = `https://www.youtube.com/watch?v=${youtubeId}${inicio ? `&t=${inicio}s` : ''}`;
+---
+
+<figure class="video">
+  <lite-youtube videoid={youtubeId} style={`background-image:url('${miniatura}')`} playlabel={`Reproducir video: ${titulo}`} params={inicio ? `start=${inicio}` : undefined}>
+    <a class="lty-playbtn" href={enlace}>
+      <span class="lyt-visually-hidden">Reproducir video: {titulo}</span>
+    </a>
+  </lite-youtube>
+  <figcaption>
+    <span class="titulo">{titulo}</span>
+    <span class="canal">Canal de YouTube: {canal} · <a href={enlace} rel="noopener">ver en YouTube</a></span>
+  </figcaption>
+</figure>
+
+<script>
+  import 'lite-youtube-embed/src/lite-yt-embed.js';
+</script>
+
+<style>
+  .video {
+    margin: 0;
+  }
+  lite-youtube {
+    max-width: none;
+    border-radius: var(--radio);
+    overflow: hidden;
+    background-color: #12243c;
+  }
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    margin-top: 0.5rem;
+    font-size: 0.88rem;
+  }
+  .titulo {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  .canal {
+    color: var(--tinta-suave);
+  }
+</style>
