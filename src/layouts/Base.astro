@@ -1,0 +1,118 @@
+---
+import '@fontsource-variable/noto-sans/wght.css';
+import '@fontsource-variable/noto-serif/wght.css';
+import '../styles/global.css';
+import Gr from '../components/Gr.astro';
+import mapa from '../data/mapa.json';
+
+interface Props {
+  titulo?: string;
+  descripcion?: string;
+}
+const SITIO = 'Χοροί της Ελλάδας';
+const {
+  titulo,
+  descripcion = 'Mapa interactivo de la danza tradicional griega: de dónde viene cada danza, cómo se baila y qué traje se usa.',
+} = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · ${SITIO}` : `${SITIO} · Mapa de la danza griega`;
+const canonica = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={canonica} />
+    <link rel="icon" type="image/svg+xml" href="/emblema.svg" />
+    <meta name="theme-color" content="#1e3a5f" />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+  </head>
+  <body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <div class="contenedor cabecera-fila">
+        <a class="marca" href="/">
+          <img src="/emblema.svg" alt="" width="34" height="36" />
+          <span class="marca-texto">
+            <Gr class="marca-el">{SITIO}</Gr>
+            <span class="marca-es">Danzas de Grecia</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <slot />
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <p>
+          Un proyecto de la <strong>Asociación La Colectividad Helénica de Buenos Aires</strong>.
+        </p>
+        <p class="pie-chico">
+          {mapa.atribucion.texto.replace(/\.$/, '')} —
+          <a href={mapa.atribucion.url} rel="noopener">ver fuente</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .cabecera {
+    background: #fff;
+    border-bottom: 1px solid var(--linea);
+  }
+  .cabecera-fila {
+    display: flex;
+    align-items: center;
+    min-height: 3.75rem;
+  }
+  .marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    color: var(--azul-profundo);
+    padding-block: 0.4rem;
+  }
+  .marca-texto {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
+  .marca :global(.marca-el) {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 1.15rem;
+  }
+  .marca-es {
+    font-size: 0.8rem;
+    color: var(--tinta-suave);
+  }
+  main {
+    min-height: 60vh;
+  }
+  .pie {
+    margin-top: 3rem;
+    padding-block: 1.75rem;
+    background: var(--azul-profundo);
+    color: #e8f0f7;
+    font-size: 0.95rem;
+  }
+  .pie-chico {
+    margin-top: 0.4rem;
+    font-size: 0.82rem;
+    color: #c5d9eb;
+  }
+  .pie a {
+    color: #fff;
+  }
+</style>

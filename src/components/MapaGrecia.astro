@@ -1,0 +1,219 @@
+---
+/**
+ * Mapa de regiones de danza. SVG puro, sin JavaScript: cada región es un
+ * enlace (<a>) enfocable con su nombre accesible en español y griego.
+ *
+ * - Sin `activa`: mapa de la home, con etiquetas y todas las regiones clickeables.
+ * - Con `activa`: mini-mapa decorativo de la ficha de región, que solo resalta esa.
+ */
+import mapa from '../data/mapa.json';
+import { ETIQUETAS, ETIQUETA_CAPADOCIA } from '../data/etiquetas.ts';
+import { nombreAccesible, regionesOrdenadas } from '../lib/regiones.ts';
+import type { RegionId } from '../../scripts/regiones-map.ts';
+
+interface Props {
+  activa?: string;
+}
+const { activa } = Astro.props;
+const mini = Boolean(activa);
+const regiones = await regionesOrdenadas();
+const forma = new Map(mapa.regiones.map((r) => [r.id, r]));
+const ISLAS = ['jonicas', 'cicladas', 'dodecaneso', 'egeo-norte'];
+---
+
+<svg
+  class:list={['mapa', { 'mapa--mini': mini }]}
+  viewBox={`0 0 ${mapa.ancho} ${mapa.alto}`}
+  xmlns="http://www.w3.org/2000/svg"
+  role={mini ? 'img' : 'group'}
+  aria-label={mini
+    ? `Ubicación de ${regiones.find((r) => r.id === activa)?.data.nombre.es} en el mapa`
+    : 'Mapa de las regiones de danza de Grecia, el Ponto y Asia Menor'}
+>
+  <defs>
+    <pattern id="rayado" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" class="rayado-base"></rect>
+      <line x1="0" y1="0" x2="0" y2="7" class="rayado-linea"></line>
+    </pattern>
+  </defs>
+  <rect class="mar" width={mapa.ancho} height={mapa.alto}></rect>
+  <path class="fondo" d={mini ? mapa.fondoMini : mapa.fondo} fill-rule="evenodd"></path>
+
+  {
+    mini
+      ? regiones.map((r) => (
+          <path
+            class:list={['forma', { historica: r.data.historica, activa: r.id === activa }]}
+            d={forma.get(r.id)!.dMini}
+            fill-rule="evenodd"
+          />
+        ))
+      : regiones.map((r) => {
+          const f = forma.get(r.id)!;
+          const e = ETIQUETAS[r.id as RegionId];
+          const corto = r.data.nombreCorto ?? r.data.nombre;
+          return (
+            <a href={`/region/${r.id}/`} class="region" data-region={r.id} aria-label={nombreAccesible(r)}>
+              {ISLAS.includes(r.id) && <path class="halo" d={f.d} />}
+              <path class:list={['forma', { historica: r.data.historica }]} d={f.d} fill-rule="evenodd" />
+              <text class:list={['etiqueta', `etiqueta--${e.sobre}`]} x={e.x} y={e.y} text-anchor={e.ancla ?? 'middle'} aria-hidden="true">
+                <tspan class="etiqueta-es">{corto.es}</tspan>
+                <tspan class="etiqueta-el" lang="el" x={e.x} dy="1.15em">{corto.el}</tspan>
+              </text>
+              {r.id === 'asia-menor' && (
+                <text class="etiqueta etiqueta--tierra" x={ETIQUETA_CAPADOCIA.x} y={ETIQUETA_CAPADOCIA.y} text-anchor="middle" aria-hidden="true">
+                  <tspan class="etiqueta-es">{ETIQUETA_CAPADOCIA.es}</tspan>
+                  <tspan class="etiqueta-el" lang="el" x={ETIQUETA_CAPADOCIA.x} dy="1.15em">{ETIQUETA_CAPADOCIA.el}</tspan>
+                </text>
+              )}
+            </a>
+          );
+        })
+  }
+</svg>
+
+<style>
+  .mapa {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio);
+    /* Tonos de las regiones de la Grecia actual: se alternan para distinguir vecinas. */
+    --tono-1: #1e3a5f;
+    --tono-2: #2f5f93;
+    --tono-3: #3d7dbb;
+    --tono-4: #5a91c5;
+  }
+  .mar {
+    fill: var(--mar);
+  }
+  .fondo {
+    fill: var(--tierra-vecina);
+    stroke: var(--tierra-borde);
+    stroke-width: 0.5;
+  }
+  .rayado-base {
+    fill: #c9a890;
+  }
+  .rayado-linea {
+    stroke: #8b6848;
+    stroke-width: 2.2;
+  }
+
+  .forma {
+    fill: var(--tono-2);
+    stroke: #fff;
+    stroke-width: 0.8;
+    stroke-linejoin: round;
+    transition: fill 0.15s;
+  }
+  .forma.historica {
+    fill: url(#rayado);
+    stroke: #6f5238;
+    stroke-width: 1;
+    stroke-dasharray: 4 3;
+  }
+  [data-region='macedonia'] .forma,
+  [data-region='peloponeso'] .forma,
+  [data-region='creta'] .forma {
+    fill: var(--tono-1);
+  }
+  [data-region='tesalia'] .forma,
+  [data-region='tracia'] .forma,
+  [data-region='cicladas'] .forma,
+  [data-region='jonicas'] .forma {
+    fill: var(--tono-3);
+  }
+  [data-region='epiro'] .forma,
+  [data-region='dodecaneso'] .forma {
+    fill: var(--tono-2);
+  }
+  [data-region='egeo-norte'] .forma {
+    fill: var(--tono-2);
+  }
+
+  /* Zona de toque ampliada para los archipiélagos: invisible, pero recibe el clic. */
+  .halo {
+    fill: none;
+    stroke: transparent;
+    stroke-width: 22;
+    stroke-linejoin: round;
+    pointer-events: stroke;
+  }
+
+  .region {
+    cursor: pointer;
+    outline: none;
+  }
+  .region:hover .forma,
+  .region:focus-visible .forma {
+    fill: var(--dorado);
+    stroke: var(--azul-profundo);
+    stroke-width: 1.6;
+    stroke-dasharray: none;
+  }
+  .region:focus-visible .forma {
+    stroke-width: 3;
+  }
+  .region:hover .halo,
+  .region:focus-visible .halo {
+    stroke: rgb(212 175 55 / 0.28);
+  }
+
+  .etiqueta {
+    font-family: var(--sans);
+    font-size: 12.5px;
+    pointer-events: none;
+    paint-order: stroke;
+    stroke-linejoin: round;
+  }
+  .etiqueta-es {
+    font-weight: 700;
+  }
+  .etiqueta-el {
+    font-size: 12px;
+  }
+  .etiqueta--tierra {
+    fill: #fff;
+    stroke: rgb(18 36 60 / 0.75);
+    stroke-width: 3px;
+  }
+  .etiqueta--mar {
+    fill: var(--azul-profundo);
+    stroke: var(--mar);
+    stroke-width: 3px;
+  }
+  .region:hover .etiqueta--tierra,
+  .region:focus-visible .etiqueta--tierra {
+    fill: var(--azul-profundo);
+    stroke: rgb(255 255 255 / 0.85);
+  }
+  /* En pantallas chicas las etiquetas serían ilegibles: la lista de abajo hace de leyenda. */
+  @media (max-width: 719px) {
+    .etiqueta {
+      display: none;
+    }
+    .forma {
+      stroke-width: 1.4;
+    }
+    .halo {
+      stroke-width: 44;
+    }
+  }
+
+  /* Mini-mapa de la ficha de región */
+  .mapa--mini .forma {
+    fill: #a9bfd6;
+    stroke-width: 1.5;
+  }
+  .mapa--mini .forma.historica {
+    fill: #d9c2b0;
+    stroke: #d9c2b0;
+    stroke-dasharray: none;
+  }
+  .mapa--mini .forma.activa {
+    fill: var(--dorado);
+    stroke: var(--azul-profundo);
+    stroke-width: 4;
+  }
+</style>

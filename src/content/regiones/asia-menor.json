@@ -1,0 +1,16 @@
+{
+  "nombre": {
+    "es": "Asia Menor / Capadocia",
+    "el": "Μικρά Ασία / Καππαδοκία",
+    "translit": "Mikrá Asía / Kapadokía"
+  },
+  "nombreCorto": {
+    "es": "Asia Menor",
+    "el": "Μικρά Ασία",
+    "translit": "Mikrá Asía"
+  },
+  "intro": "La costa egea de Anatolia (Esmirna, Aivalí) y, en el interior, Capadocia: tierras hoy en Turquía de las que provienen los refugiados griegos de 1922–1923.",
+  "orden": 13,
+  "historica": true,
+  "estado": "proximamente"
+}

@@ -1,0 +1,142 @@
+---
+import Base from '../../layouts/Base.astro';
+import Gr from '../../components/Gr.astro';
+import MapaGrecia from '../../components/MapaGrecia.astro';
+import { regionesOrdenadas, type Region } from '../../lib/regiones.ts';
+
+export async function getStaticPaths() {
+  const regiones = await regionesOrdenadas();
+  return regiones.map((region) => ({ params: { id: region.id }, props: { region } }));
+}
+
+interface Props {
+  region: Region;
+}
+const { region } = Astro.props;
+const { nombre, intro, estado, historica } = region.data;
+---
+
+<Base titulo={`${nombre.es} (${nombre.el})`} descripcion={`Danzas y trajes tradicionales de ${nombre.es}. ${intro}`}>
+  <article class="contenedor">
+    <nav aria-label="Migas de pan" class="migas">
+      <a href="/">← Mapa · <Gr>Χάρτης</Gr></a>
+    </nav>
+
+    <header class="encabezado">
+      <div class="textos">
+        {historica && <p class="chapa">Región histórica</p>}
+        <h1>{nombre.es}</h1>
+        <p class="griego">
+          <Gr class="griego-nombre">{nombre.el}</Gr>
+          <span class="translit">{nombre.translit}</span>
+        </p>
+        <p class="intro">{intro}</p>
+      </div>
+      <div class="mini">
+        <MapaGrecia activa={region.id} />
+      </div>
+    </header>
+
+    {
+      estado === 'proximamente' && (
+        <section class="proximamente" aria-labelledby="titulo-prox">
+          <h2 id="titulo-prox">
+            Próximamente · <Gr>Προσεχώς</Gr>
+          </h2>
+          <p>
+            Todavía estamos preparando las danzas (<Gr>χοροί</Gr>) y los trajes (<Gr>φορεσιές</Gr>) de esta región.
+          </p>
+          <a class="boton" href="/">Volver al mapa</a>
+        </section>
+      )
+    }
+  </article>
+</Base>
+
+<style>
+  .migas {
+    padding-block: 1rem 0.5rem;
+    font-size: 0.95rem;
+  }
+  .migas a {
+    display: inline-block;
+    padding-block: 0.5rem;
+  }
+  .encabezado {
+    display: grid;
+    gap: 1.25rem;
+    align-items: center;
+  }
+  @media (min-width: 760px) {
+    .encabezado {
+      grid-template-columns: 1fr minmax(0, 26rem);
+      gap: 2rem;
+    }
+  }
+  .chapa {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6f5238;
+    border: 1px dashed #6f5238;
+    border-radius: 99px;
+    padding: 0.1rem 0.6rem;
+    margin-bottom: 0.5rem;
+  }
+  h1 {
+    font-size: clamp(1.8rem, 6vw, 2.75rem);
+  }
+  .griego {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.75rem;
+    margin-top: 0.25rem;
+  }
+  .griego :global(.griego-nombre) {
+    font-family: var(--serif);
+    font-size: clamp(1.4rem, 5vw, 2rem);
+    color: var(--azul);
+  }
+  .translit {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .intro {
+    margin-top: 0.9rem;
+    max-width: 38rem;
+    font-size: 1.05rem;
+  }
+  .mini {
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+    overflow: hidden;
+  }
+  .proximamente {
+    margin-top: 2rem;
+    padding: 1.5rem 1.25rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-left: 4px solid var(--dorado);
+    border-radius: var(--radio);
+  }
+  .proximamente h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.4rem;
+  }
+  .boton {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.65rem 1.1rem;
+    background: var(--azul-profundo);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .boton:hover {
+    background: var(--azul);
+  }
+</style>

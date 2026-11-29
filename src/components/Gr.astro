@@ -1,0 +1,12 @@
+---
+/**
+ * Texto en griego. Siempre va marcado con lang="el" para que los lectores de
+ * pantalla lo pronuncien bien y el navegador elija los glifos correctos.
+ */
+interface Props {
+  class?: string;
+}
+const { class: clase } = Astro.props;
+---
+
+<span lang="el" class:list={['gr', clase]}><slot /></span>

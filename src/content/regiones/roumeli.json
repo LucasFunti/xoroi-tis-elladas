@@ -1,0 +1,16 @@
+{
+  "nombre": {
+    "es": "Grecia Central / Roúmeli",
+    "el": "Στερεά Ελλάδα / Ρούμελη",
+    "translit": "Stereá Eláda / Rúmeli"
+  },
+  "nombreCorto": {
+    "es": "Roúmeli",
+    "el": "Ρούμελη",
+    "translit": "Rúmeli"
+  },
+  "intro": "La Grecia continental entre Tesalia y el golfo de Corinto: de Etoloacarnania a Ática, con la isla de Eubea.",
+  "orden": 5,
+  "historica": false,
+  "estado": "proximamente"
+}
