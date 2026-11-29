@@ -1,0 +1,93 @@
+/* Paleta tomada de la identidad de la Colectividad Helénica de Buenos Aires. */
+:root {
+  --azul-profundo: #1e3a5f;
+  --azul: #2f5f93;
+  --azul-claro: #e8f0f7;
+  --dorado: #d4af37;
+  --dorado-oscuro: #8b6f15;
+  --terracota: #8b6848;
+  --papel: #faf9f7;
+  --tinta: #1b2a3d;
+  --tinta-suave: #4a5a6e;
+  --linea: #dfe5ec;
+  --mar: #dbe8f3;
+  --tierra-vecina: #efebe3;
+  --tierra-borde: #d8d0c0;
+  --radio: 10px;
+  --sans: 'Noto Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Noto Serif Variable', Georgia, 'Times New Roman', serif;
+  --ancho: 72rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--tinta);
+  background: var(--papel);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  color: var(--azul-profundo);
+  line-height: 1.2;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--azul);
+}
+
+:focus-visible {
+  outline: 3px solid var(--dorado-oscuro);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: var(--ancho);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.salto {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--azul-profundo);
+  color: #fff;
+  padding: 0.6rem 1rem;
+  z-index: 10;
+}
+.salto:focus {
+  left: 0;
+}
+
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

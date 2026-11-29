@@ -1,0 +1,87 @@
+---
+/**
+ * Lista de todas las regiones con su nombre en español y en griego.
+ * Hace de leyenda del mapa (sobre todo en el celular, donde el mapa no lleva
+ * etiquetas) y de alternativa accesible.
+ */
+import Gr from './Gr.astro';
+import { regionesOrdenadas } from '../lib/regiones.ts';
+
+const regiones = await regionesOrdenadas();
+---
+
+<ul class="lista">
+  {
+    regiones.map((r) => (
+      <li>
+        <a href={`/region/${r.id}/`} data-region={r.id} class:list={{ historica: r.data.historica }}>
+          <span class="muestra" aria-hidden="true" />
+          <span class="nombres">
+            <span class="es">{r.data.nombre.es}</span>
+            <Gr class="el">{r.data.nombre.el}</Gr>
+          </span>
+          {r.data.estado === 'proximamente' && <span class="estado">Próximamente</span>}
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  }
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-height: 3.5rem;
+    padding: 0.55rem 0.8rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+    text-decoration: none;
+    color: var(--tinta);
+  }
+  a:hover {
+    border-color: var(--dorado-oscuro);
+    box-shadow: 0 0 0 1px var(--dorado-oscuro);
+  }
+  .muestra {
+    flex: none;
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    background: var(--azul);
+  }
+  .historica .muestra {
+    background: repeating-linear-gradient(45deg, #c9a890 0 2px, #8b6848 2px 4px);
+  }
+  .nombres {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+    flex: 1;
+    min-width: 0;
+  }
+  .es {
+    font-weight: 600;
+  }
+  .nombres :global(.el) {
+    font-family: var(--serif);
+    color: var(--azul);
+  }
+  .estado {
+    flex: none;
+    font-size: 0.72rem;
+    color: var(--tinta-suave);
+    border: 1px solid var(--linea);
+    border-radius: 99px;
+    padding: 0.1rem 0.5rem;
+  }
+</style>

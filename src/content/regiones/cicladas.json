@@ -1,0 +1,11 @@
+{
+  "nombre": {
+    "es": "Cícladas",
+    "el": "Κυκλάδες",
+    "translit": "Kikládes"
+  },
+  "intro": "El archipiélago del centro del Egeo, dispuesto en círculo alrededor de la isla sagrada de Delos.",
+  "orden": 8,
+  "historica": false,
+  "estado": "proximamente"
+}

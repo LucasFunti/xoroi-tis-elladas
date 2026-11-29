@@ -1,0 +1,11 @@
+{
+  "nombre": {
+    "es": "Peloponeso",
+    "el": "Πελοπόννησος",
+    "translit": "Pelopónisos"
+  },
+  "intro": "La gran península del sur de Grecia, unida al continente por el istmo de Corinto.",
+  "orden": 6,
+  "historica": false,
+  "estado": "proximamente"
+}

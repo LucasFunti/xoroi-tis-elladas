@@ -1,0 +1,11 @@
+{
+  "nombre": {
+    "es": "Ponto",
+    "el": "Πόντος",
+    "translit": "Póndos"
+  },
+  "intro": "La costa sudeste del Mar Negro, hoy en Turquía, donde vivieron comunidades griegas hasta el intercambio de poblaciones de 1923. Sus descendientes mantienen viva la tradición en Grecia y en la diáspora.",
+  "orden": 12,
+  "historica": true,
+  "estado": "proximamente"
+}

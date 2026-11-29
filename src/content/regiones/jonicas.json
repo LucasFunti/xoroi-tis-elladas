@@ -1,0 +1,11 @@
+{
+  "nombre": {
+    "es": "Islas Jónicas",
+    "el": "Επτάνησα",
+    "translit": "Eptánisa"
+  },
+  "intro": "Las «siete islas» del mar Jónico, frente a la costa occidental: Corfú, Paxí, Léucade, Ítaca, Cefalonia, Zante y Citera.",
+  "orden": 7,
+  "historica": false,
+  "estado": "proximamente"
+}

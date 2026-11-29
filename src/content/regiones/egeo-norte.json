@@ -1,0 +1,16 @@
+{
+  "nombre": {
+    "es": "Islas del Egeo Norte",
+    "el": "Νησιά Βορείου Αιγαίου",
+    "translit": "Nisiá Voríu Eyéu"
+  },
+  "nombreCorto": {
+    "es": "Egeo Norte",
+    "el": "Βόρειο Αιγαίο",
+    "translit": "Vório Eyéo"
+  },
+  "intro": "Las islas grandes del Egeo oriental y septentrional: Lesbos, Quíos, Samos, Icaria y Lemnos.",
+  "orden": 10,
+  "historica": false,
+  "estado": "proximamente"
+}

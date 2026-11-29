@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import Gr from '../components/Gr.astro';
+import MapaGrecia from '../components/MapaGrecia.astro';
+import ListaRegiones from '../components/ListaRegiones.astro';
+import { REGION_IDS } from '../../scripts/regiones-map.ts';
+
+// Al pasar por un ítem de la lista se resalta su región en el mapa (solo CSS).
+const resaltado = REGION_IDS.map(
+  (id) =>
+    `.inicio:has(.lista a[data-region="${id}"]:is(:hover,:focus-visible)) .mapa [data-region="${id}"] .forma`,
+).join(',\n');
+---
+
+<Base>
+  <div class="inicio">
+    <section class="contenedor intro">
+      <h1>
+        <Gr>Χοροί της Ελλάδας</Gr>
+        <span class="subtitulo">Mapa de la danza griega</span>
+      </h1>
+      <p class="bajada">
+        Elegí una región para conocer sus danzas (<Gr>χοροί</Gr>) y sus trajes (<Gr>φορεσιές</Gr>): de dónde vienen,
+        cómo se bailan y cómo se visten.
+      </p>
+    </section>
+
+    <section class="contenedor-mapa" aria-labelledby="titulo-mapa">
+      <h2 id="titulo-mapa" class="solo-lectores">Mapa de regiones</h2>
+      <MapaGrecia />
+      <p class="leyenda contenedor">
+        <span class="leyenda-item"><span class="leyenda-muestra"></span> Grecia</span>
+        <span class="leyenda-item">
+          <span class="leyenda-muestra leyenda-muestra--historica"></span>
+          Regiones históricas del helenismo, hoy en Turquía
+        </span>
+      </p>
+    </section>
+
+    <section class="contenedor regiones" aria-labelledby="titulo-regiones">
+      <h2 id="titulo-regiones">Regiones · <Gr>Περιοχές</Gr></h2>
+      <ListaRegiones />
+    </section>
+  </div>
+  <style is:global set:html={`${resaltado} { fill: var(--dorado); stroke: var(--azul-profundo); stroke-width: 1.6; stroke-dasharray: none; }`} />
+</Base>
+
+<style>
+  .intro {
+    padding-block: 1.5rem 1rem;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 6vw, 3rem);
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .subtitulo {
+    font-family: var(--sans);
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    font-weight: 500;
+    color: var(--tinta-suave);
+  }
+  .bajada {
+    margin-top: 0.75rem;
+    max-width: 44rem;
+  }
+  .contenedor-mapa {
+    width: 100%;
+    max-width: calc(var(--ancho) + 6rem);
+    margin-inline: auto;
+    padding-inline: 0.5rem;
+  }
+  .leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.25rem;
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    color: var(--tinta-suave);
+  }
+  .leyenda-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .leyenda-muestra {
+    width: 1.1rem;
+    height: 0.75rem;
+    border-radius: 2px;
+    background: var(--azul);
+  }
+  .leyenda-muestra--historica {
+    background: repeating-linear-gradient(45deg, #c9a890 0 2px, #8b6848 2px 4px);
+    outline: 1px dashed #6f5238;
+  }
+  .regiones {
+    margin-top: 2rem;
+  }
+  .regiones h2 {
+    font-size: 1.35rem;
+    margin-bottom: 0.9rem;
+  }
+</style>

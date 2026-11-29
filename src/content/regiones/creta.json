@@ -1,0 +1,11 @@
+{
+  "nombre": {
+    "es": "Creta",
+    "el": "Κρήτη",
+    "translit": "Kríti"
+  },
+  "intro": "La isla más grande de Grecia, en el límite sur del Egeo.",
+  "orden": 11,
+  "historica": false,
+  "estado": "proximamente"
+}
