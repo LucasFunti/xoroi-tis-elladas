@@ -1,4 +1,4 @@
-import { defineCollection, reference } from 'astro:content';
+import { defineCollection, reference, type ImageFunction } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
@@ -28,6 +28,7 @@ export type Fuente = z.infer<typeof fuente>;
 export const FORMACIONES = ['circulo-abierto', 'circulo-cerrado', 'pareja', 'linea', 'solista', 'enfrentados'] as const;
 export const ESTILOS = ['sirtos', 'pidijtos', 'mixto'] as const;
 export const QUIENES = ['hombres', 'mujeres', 'mixta'] as const;
+export const LICENCIAS_LIBRES = ['Dominio público', 'CC0', 'CC BY 2.0', 'CC BY 2.5', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 2.5', 'CC BY-SA 3.0', 'CC BY-SA 4.0'] as const;
 
 const regiones = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/regiones' }),
@@ -86,4 +87,97 @@ const danzas = defineCollection({
   }),
 });
 
-export const collections = { regiones, danzas };
+/**
+ * Imagen descargada al repo. Solo se aceptan licencias libres (dominio público,
+ * CC0, CC BY, CC BY-SA): por eso todos los campos de crédito son obligatorios.
+ * Las imágenes sin licencia libre no se descargan ni se incrustan: van en
+ * `enlaces`, como vínculo externo.
+ */
+const imagenLocal = (image: ImageFunction) =>
+  z.object({
+    src: image(),
+    alt: z.string().min(1),
+    autor: z.string().min(1),
+    licencia: z.enum(LICENCIAS_LIBRES),
+    licencia_url: z.url(),
+    /** Dónde está publicada (p. ej. «Wikimedia Commons»). */
+    fuente: z.string().min(1),
+    /** Página del archivo original, no la URL directa del .jpg. */
+    url_original: z.url(),
+    /** Qué se le cambió (recorte, etc.). CC BY-SA obliga a indicarlo. */
+    modificaciones: z.string().optional(),
+  });
+
+/**
+ * Un traje es un JSON en `src/content/trajes/<región>/<id>.json`.
+ * Los hotspots pertenecen a una imagen concreta (`vistas`), no a la prenda:
+ * así un traje puede tener vista de frente y de espalda.
+ */
+const trajes = defineCollection({
+  loader: glob({
+    pattern: '**/*.json',
+    base: './src/content/trajes',
+    generateId: ({ entry }) => entry.split('/').pop()!.replace(/\.json$/, ''),
+  }),
+  schema: ({ image }) =>
+    z.object({
+      region: reference('regiones'),
+      nombre: termino,
+      genero: z.enum(['hombre', 'mujer']),
+      /** Variante dentro de la región, en español (p. ej. «de fiesta», «de novia»). */
+      variante: z.string().optional(),
+      /** Pueblo o zona de donde es esta variante. */
+      localidad: termino.optional(),
+      /** Una línea para el listado de la región. */
+      resumen: z.string().min(1).max(160),
+      descripcion: z.string().min(1),
+      vistas: z
+        .array(
+          z.object({
+            imagen: imagenLocal(image),
+            /** Posición de cada prenda sobre la imagen, en % (0–100) desde arriba a la izquierda. */
+            hotspots: z
+              .array(z.object({ prenda: z.string(), x: z.number().min(0).max(100), y: z.number().min(0).max(100) }))
+              .default([]),
+          }),
+        )
+        .default([]),
+      prendas: z
+        .array(
+          z.object({
+            id: z.string().regex(/^[a-z0-9-]+$/),
+            termino,
+            /** Qué es y para qué sirve. */
+            descripcion: z.string().min(1),
+            fuentes: z.array(fuente).min(1, 'Toda prenda necesita al menos una fuente'),
+          }),
+        )
+        .min(1),
+      /** Imágenes sin licencia libre (museos, ballets): solo el enlace, nunca la imagen. */
+      enlaces: z.array(z.object({ etiqueta: z.string().min(1), sitio: z.string().min(1), url: z.url() })).default([]),
+      tutoriales: z
+        .array(
+          z.object({
+            titulo: termino,
+            pasos: z
+              .array(
+                z.object({
+                  texto: z.string().min(1),
+                  imagen: imagenLocal(image).optional(),
+                  youtubeId: z.string().regex(/^[\w-]{11}$/).optional(),
+                }),
+              )
+              .min(1),
+            fuentes: z.array(fuente).min(1),
+          }),
+        )
+        .default([]),
+      fuentes: z.array(fuente).min(1, 'Todo traje necesita al menos una fuente'),
+      verificado: z.boolean(),
+    })
+    .refine((t) => t.vistas.every((v) => v.hotspots.every((h) => t.prendas.some((p) => p.id === h.prenda))), {
+      message: 'Cada hotspot tiene que apuntar al id de una prenda de este traje',
+    }),
+});
+
+export const collections = { regiones, danzas, trajes };
