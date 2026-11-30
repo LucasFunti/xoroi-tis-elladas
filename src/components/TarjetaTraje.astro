@@ -33,6 +33,11 @@ const imagen = t.vistas[0]?.imagen;
       <Gr class="el">{t.nombre.el}</Gr>
       <span class="es"><Texto texto={t.nombre.es} /></span>
       <span class="resumen"><Texto texto={t.resumen} /></span>
+      {imagen && (
+        <span class="credito">
+          Foto: <Texto texto={imagen.autor} /> ({imagen.licencia})
+        </span>
+      )}
     </span>
   </a>
 </li>
@@ -95,5 +100,11 @@ const imagen = t.vistas[0]?.imagen;
   .resumen {
     margin-top: 0.25rem;
     font-size: 0.95rem;
+  }
+  .credito {
+    margin-top: auto;
+    padding-top: 0.4rem;
+    font-size: 0.75rem;
+    color: var(--tinta-suave);
   }
 </style>

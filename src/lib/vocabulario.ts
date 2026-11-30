@@ -16,10 +16,10 @@ export const FORMACION: Record<(typeof FORMACIONES)[number], Par> = {
   enfrentados: { es: 'Enfrentados', el: 'αντικριστός' },
 };
 
-export const ESTILO: Record<(typeof ESTILOS)[number], Par & { nota: string }> = {
-  sirtos: { es: 'Arrastrado', el: 'συρτός', nota: 'pasos deslizados, sin despegar los pies del suelo' },
-  pidijtos: { es: 'Saltado', el: 'πηδηχτός', nota: 'con saltos y pasos elevados' },
-  mixto: { es: 'Mixto', el: 'συρτός και πηδηχτός', nota: 'combina pasos arrastrados y saltados' },
+export const ESTILO: Record<(typeof ESTILOS)[number], Par & { translit: string; nota: string }> = {
+  sirtos: { es: 'Arrastrado', el: 'συρτός', translit: 'sirtós', nota: 'pasos deslizados, sin despegar los pies del suelo' },
+  pidijtos: { es: 'Saltado', el: 'πηδηχτός', translit: 'pidijtós', nota: 'con saltos y pasos elevados' },
+  mixto: { es: 'Mixto', el: 'συρτός και πηδηχτός', translit: 'sirtós ke pidijtós', nota: 'combina pasos arrastrados y saltados' },
 };
 
 export const QUIEN: Record<(typeof QUIENES)[number], Par> = {

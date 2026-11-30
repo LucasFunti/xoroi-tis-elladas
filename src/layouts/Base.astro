@@ -16,6 +16,16 @@ const {
 } = Astro.props;
 const tituloCompleto = titulo ? `${titulo} · ${SITIO}` : `${SITIO} · Mapa de la danza griega`;
 const canonica = new URL(Astro.url.pathname, Astro.site);
+const imagenSocial = new URL('/og.png', Astro.site);
+const datosEstructurados = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITIO,
+  alternateName: 'Mapa de la danza griega',
+  url: new URL('/', Astro.site).href,
+  inLanguage: ['es', 'el'],
+  publisher: { '@type': 'Organization', name: 'Asociación La Colectividad Helénica de Buenos Aires' },
+};
 ---
 
 <!doctype html>
@@ -32,6 +42,15 @@ const canonica = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={descripcion} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:site_name" content={SITIO} />
+    <meta property="og:image" content={imagenSocial} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mapa de las regiones de danza de Grecia, el Ponto y Asia Menor" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {Astro.url.pathname === '/' && <script type="application/ld+json" set:html={JSON.stringify(datosEstructurados)} />}
   </head>
   <body>
     <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -44,6 +63,12 @@ const canonica = new URL(Astro.url.pathname, Astro.site);
             <span class="marca-es">Danzas de Grecia</span>
           </span>
         </a>
+        <nav class="menu" aria-label="Principal">
+          <a href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Mapa</a>
+          <a href="/glosario/" aria-current={Astro.url.pathname.startsWith('/glosario') ? 'page' : undefined}>
+            Glosario<span class="menu-el"> · <Gr>Γλωσσάρι</Gr></span>
+          </a>
+        </nav>
       </div>
     </header>
 
@@ -73,7 +98,46 @@ const canonica = new URL(Astro.url.pathname, Astro.site);
   .cabecera-fila {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
     min-height: 3.75rem;
+  }
+  .menu {
+    display: flex;
+    gap: 0.25rem;
+  }
+  .menu a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    color: var(--azul-profundo);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .menu a:hover {
+    background: var(--azul-claro);
+  }
+  .menu a[aria-current='page'] {
+    box-shadow: inset 0 -3px 0 var(--dorado);
+  }
+  /* En celulares chicos, solo el nombre en español del menú: el griego ya está en la cabecera de cada página. */
+  @media (max-width: 479px) {
+    .menu-el {
+      display: none;
+    }
+    .marca :global(.marca-el) {
+      font-size: 1rem;
+      white-space: nowrap;
+    }
+    .marca img {
+      width: 28px;
+      height: auto;
+    }
+    .menu a {
+      padding-inline: 0.45rem;
+    }
   }
   .marca {
     display: inline-flex;

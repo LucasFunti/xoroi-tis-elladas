@@ -32,7 +32,7 @@ Para cambiar qué provincia pertenece a qué región se edita `regiones-map.ts` 
 2. Ficha de región y de danza: pestañas, listado, video con fachada, créditos ✅
 3. Contenido piloto: Ponto, Creta y Macedonia ✅
 4. Trajes interactivos: hotspots y tutoriales ✅
-5. Glosario autogenerado, SEO, accesibilidad y control de créditos
+5. Glosario autogenerado, SEO, accesibilidad y control de créditos ✅
 
 ## Modelo de datos
 

@@ -1,0 +1,229 @@
+---
+import Base from '../layouts/Base.astro';
+import Gr from '../components/Gr.astro';
+import Texto from '../components/Texto.astro';
+import { glosario, letraDe } from '../lib/glosario.ts';
+
+const entradas = await glosario();
+const letras = [...new Set(entradas.map((e) => letraDe(e.el)))];
+const porLetra = letras.map((letra) => ({ letra, entradas: entradas.filter((e) => letraDe(e.el) === letra) }));
+// Texto sin acentos ni mayúsculas para el buscador.
+const plano = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const idDe = (clave: string) => `t-${encodeURIComponent(clave.replace(/\s+/g, '-'))}`;
+---
+
+<Base
+  titulo="Glosario (Γλωσσάρι)"
+  descripcion="Todos los términos griegos del sitio —regiones, danzas, trajes y prendas— con su transliteración y su traducción al español."
+>
+  <article class="contenedor">
+    <header class="encabezado">
+      <h1>Glosario · <Gr>Γλωσσάρι</Gr></h1>
+      <p class="bajada">
+        Las {entradas.length} palabras griegas que aparecen en el sitio, con cómo se leen y qué significan. Cada una enlaza a donde
+        aparece.
+      </p>
+    </header>
+
+    <div class="buscador" hidden>
+      <label for="buscar">Buscar en griego, transliteración o español</label>
+      <input id="buscar" type="search" autocomplete="off" placeholder="p. ej. βράκα, sirtós, faja" />
+      <p class="resultado" aria-live="polite"></p>
+    </div>
+
+    <nav class="letras" aria-label="Letras del glosario">
+      {porLetra.map(({ letra }) => <a href={`#letra-${letra}`} lang="el">{letra}</a>)}
+    </nav>
+
+    {
+      porLetra.map(({ letra, entradas }) => (
+        <section class="grupo" aria-labelledby={`letra-${letra}`}>
+          <h2 id={`letra-${letra}`} lang="el">
+            {letra}
+          </h2>
+          <dl>
+            {entradas.map((e) => (
+              <div class="entrada" id={idDe(e.clave)} data-texto={plano([e.el, e.translit, ...e.es].join(' '))}>
+                <dt>
+                  <Gr class="el">{e.el}</Gr>
+                  <span class="translit">{e.translit}</span>
+                </dt>
+                <dd>
+                  <span class="es">
+                    <Texto texto={e.es.join(' · ')} />
+                  </span>
+                  {e.literal && <span class="literal">«{e.literal}»</span>}
+                  <ul class="apariciones">
+                    {e.apariciones.map((a) => (
+                      <li>
+                        <span class="tipo">{a.tipo}:</span>{' '}
+                        <a href={a.href}>
+                          <Texto texto={a.donde} />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))
+    }
+  </article>
+</Base>
+
+<script>
+  // Filtro en el navegador. Sin JavaScript el buscador queda oculto y se ve la lista completa.
+  const caja = document.querySelector<HTMLElement>('.buscador');
+  const input = document.querySelector<HTMLInputElement>('#buscar');
+  const resultado = document.querySelector<HTMLElement>('.resultado');
+  const entradas = [...document.querySelectorAll<HTMLElement>('.entrada')];
+  const grupos = [...document.querySelectorAll<HTMLElement>('.grupo')];
+  const plano = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  if (caja && input && resultado) {
+    caja.hidden = false;
+    input.addEventListener('input', () => {
+      const q = plano(input.value);
+      let visibles = 0;
+      for (const e of entradas) {
+        const ok = !q || (e.dataset.texto ?? '').includes(q);
+        e.hidden = !ok;
+        if (ok) visibles++;
+      }
+      for (const g of grupos) g.hidden = !g.querySelector('.entrada:not([hidden])');
+      resultado.textContent = q ? (visibles === 1 ? '1 término' : `${visibles} términos`) : '';
+    });
+  }
+</script>
+
+<style>
+  .encabezado {
+    padding-block: 1.5rem 0.5rem;
+  }
+  h1 {
+    font-size: clamp(1.8rem, 6vw, 2.6rem);
+  }
+  .bajada {
+    margin-top: 0.6rem;
+    max-width: 42rem;
+  }
+  .buscador {
+    margin-top: 1.25rem;
+    max-width: 30rem;
+  }
+  .buscador label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+  }
+  .buscador input {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.5rem 0.8rem;
+    font: inherit;
+    border: 1px solid #8a99ab;
+    border-radius: 8px;
+    background: #fff;
+  }
+  .resultado {
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    color: var(--tinta-suave);
+    min-height: 1.2em;
+  }
+  .letras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding-block: 0.5rem;
+    background: var(--papel);
+    border-bottom: 1px solid var(--linea);
+  }
+  .letras a {
+    display: grid;
+    place-items: center;
+    min-width: 2.25rem;
+    min-height: 2.25rem;
+    font-family: var(--serif);
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--azul-profundo);
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: 6px;
+  }
+  .letras a:hover {
+    border-color: var(--dorado-oscuro);
+  }
+  .grupo {
+    margin-top: 1.75rem;
+    scroll-margin-top: 4rem;
+  }
+  .grupo h2 {
+    font-size: 1.6rem;
+    border-bottom: 2px solid var(--dorado);
+    padding-bottom: 0.2rem;
+    scroll-margin-top: 4rem;
+  }
+  dl {
+    margin: 0.75rem 0 0;
+    display: grid;
+    gap: 0.6rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  }
+  .entrada {
+    padding: 0.75rem 0.9rem;
+    background: #fff;
+    border: 1px solid var(--linea);
+    border-radius: var(--radio);
+    scroll-margin-top: 4rem;
+  }
+  .entrada:target {
+    border-color: var(--dorado-oscuro);
+    box-shadow: 0 0 0 2px var(--dorado);
+  }
+  dt {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.1rem 0.6rem;
+  }
+  dt :global(.el) {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--azul-profundo);
+  }
+  .translit {
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  dd {
+    margin: 0.2rem 0 0;
+  }
+  .es {
+    font-weight: 600;
+  }
+  .literal {
+    margin-left: 0.4rem;
+    color: var(--azul);
+  }
+  .apariciones {
+    margin: 0.4rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.88rem;
+  }
+  .apariciones li + li {
+    margin-top: 0.15rem;
+  }
+  .tipo {
+    color: var(--tinta-suave);
+  }
+</style>
