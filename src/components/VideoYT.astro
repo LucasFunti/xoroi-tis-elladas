@@ -5,6 +5,7 @@
  * El crédito (título y canal) queda siempre visible debajo.
  */
 import 'lite-youtube-embed/src/lite-yt-embed.css';
+import Texto from './Texto.astro';
 
 interface Props {
   youtubeId: string;
@@ -22,12 +23,12 @@ const enlace = `https://www.youtube.com/watch?v=${youtubeId}${inicio ? `&t=${ini
 <figure class="video">
   <lite-youtube videoid={youtubeId} style={`background-image:url('${miniatura}')`} playlabel={`Reproducir video: ${titulo}`} params={inicio ? `start=${inicio}` : undefined}>
     <a class="lty-playbtn" href={enlace}>
-      <span class="lyt-visually-hidden">Reproducir video: {titulo}</span>
+      <span class="lyt-visually-hidden">Reproducir video: <Texto texto={titulo} /></span>
     </a>
   </lite-youtube>
   <figcaption>
-    <span class="titulo">{titulo}</span>
-    <span class="canal">Canal de YouTube: {canal} · <a href={enlace} rel="noopener">ver en YouTube</a></span>
+    <span class="titulo"><Texto texto={titulo} /></span>
+    <span class="canal">Canal de YouTube: <Texto texto={canal} /> · <a href={enlace} rel="noopener">ver en YouTube</a></span>
   </figcaption>
 </figure>
 

@@ -153,6 +153,24 @@ const trajes = defineCollection({
           }),
         )
         .min(1),
+      /**
+       * Videos que muestran cómo se pone el traje o una prenda. Cuando hay una
+       * fuente con los pasos, eso va en `tutoriales`; esto es solo el video.
+       */
+      videos: z
+        .array(
+          z.object({
+            youtubeId: z.string().regex(/^[\w-]{11}$/),
+            canal: z.string().min(1),
+            titulo: z.string().min(1),
+            /** Qué muestra, en español (una línea). */
+            muestra: z.string().min(1),
+            /** id de la prenda que muestra, si es una sola. */
+            prenda: z.string().optional(),
+            inicio: z.number().int().nonnegative().optional(),
+          }),
+        )
+        .default([]),
       /** Imágenes sin licencia libre (museos, ballets): solo el enlace, nunca la imagen. */
       enlaces: z.array(z.object({ etiqueta: z.string().min(1), sitio: z.string().min(1), url: z.url() })).default([]),
       tutoriales: z
@@ -164,7 +182,15 @@ const trajes = defineCollection({
                 z.object({
                   texto: z.string().min(1),
                   imagen: imagenLocal(image).optional(),
-                  youtubeId: z.string().regex(/^[\w-]{11}$/).optional(),
+                  /** Video del paso; `inicio` es el segundo en que empieza este paso. */
+                  video: z
+                    .object({
+                      youtubeId: z.string().regex(/^[\w-]{11}$/),
+                      canal: z.string().min(1),
+                      titulo: z.string().min(1),
+                      inicio: z.number().int().nonnegative().optional(),
+                    })
+                    .optional(),
                 }),
               )
               .min(1),
@@ -177,6 +203,9 @@ const trajes = defineCollection({
     })
     .refine((t) => t.vistas.every((v) => v.hotspots.every((h) => t.prendas.some((p) => p.id === h.prenda))), {
       message: 'Cada hotspot tiene que apuntar al id de una prenda de este traje',
+    })
+    .refine((t) => t.videos.every((v) => !v.prenda || t.prendas.some((p) => p.id === v.prenda)), {
+      message: 'El `prenda` de un video tiene que ser el id de una prenda de este traje',
     }),
 });
 

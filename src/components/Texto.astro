@@ -1,0 +1,14 @@
+---
+/**
+ * Texto libre que puede traer palabras en griego mezcladas con español
+ * (descripciones, resúmenes, títulos de videos). Marca cada tramo griego con lang="el".
+ */
+import { tramos } from '../lib/griego.ts';
+
+interface Props {
+  texto: string;
+}
+const partes = tramos(Astro.props.texto);
+---
+
+{partes.map((p) => (p.griego ? <span lang="el">{p.texto}</span> : p.texto))}

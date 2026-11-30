@@ -5,6 +5,7 @@ import Gr from '../../components/Gr.astro';
 import EnRevision from '../../components/EnRevision.astro';
 import Fuentes from '../../components/Fuentes.astro';
 import VideoYT from '../../components/VideoYT.astro';
+import Texto from '../../components/Texto.astro';
 import { danzasVisibles, type Danza } from '../../lib/contenido.ts';
 import { ESTILO, FORMACION, QUIEN } from '../../lib/vocabulario.ts';
 
@@ -110,7 +111,7 @@ const { Content } = await render(danza);
           d.agarre && (
             <div>
               <dt>Agarre · <Gr>Λαβή</Gr></dt>
-              <dd>{d.agarre}</dd>
+              <dd><Texto texto={d.agarre} /></dd>
             </div>
           )
         }
@@ -118,7 +119,7 @@ const { Content } = await render(danza);
           d.ocasion.length > 0 && (
             <div>
               <dt>Ocasión</dt>
-              <dd>{d.ocasion.join(', ')}</dd>
+              <dd><Texto texto={d.ocasion.join(', ')} /></dd>
             </div>
           )
         }

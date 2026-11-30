@@ -87,8 +87,25 @@ Archivo: `src/content/trajes/<región>/<id>.json`, con ids como `creta-hombre-vr
 ```
 
 - **Prendas**: de la cabeza a los pies. `termino.es` es la palabra española más cercana (o el préstamo si no hay). Cada prenda con su fuente.
-- `hotspots` se deja vacío: las coordenadas se cargan aparte, mirando la imagen.
+- `hotspots`: un punto por prenda **que se distinga bien en la foto**; las que no se ven quedan solo en la lista. Ver «Puntos sobre la foto» más abajo.
 - `vistas` puede quedar vacío si no hay imagen libre: el traje igual se publica con sus prendas y sus `enlaces`.
+
+### Puntos sobre la foto (hotspots)
+
+Cada punto es `{ "prenda": "<id de la prenda>", "x": 46, "y": 9 }`, en **porcentaje** del ancho y del alto de la imagen, medido desde arriba a la izquierda. El número que se ve sobre la foto es la posición de la prenda en la lista, así que conviene ordenar las prendas de la cabeza a los pies.
+
+Para ubicarlos sin adivinar, se le superpone a la foto una grilla cada 5 %:
+
+```bash
+node scripts/herramientas/grilla.mjs src/assets/img/creta/foto.jpg /tmp/grilla.jpg
+```
+
+El punto va sobre la prenda, sin tapar la cara. Después se mira la ficha en el celular para confirmar que cada número cae donde corresponde.
+
+### Cómo se pone
+
+- `videos`: videos que muestran cómo se pone el traje o una prenda. Llevan `youtubeId`, `canal` y `titulo` (de `yt.ts verificar`), `muestra` (una línea en español) y, si es una sola prenda, `prenda` con su id.
+- `tutoriales`: pasos numerados, **solo si hay una fuente que los describa** (un texto, o un video que alguien haya mirado de punta a punta). Cada paso es `{ "texto": "…", "imagen": {…}?, "video": { youtubeId, canal, titulo, inicio? }? }`; `inicio` es el segundo del video en que arranca el paso. Sin una fuente con los pasos, el video va en `videos` y no se inventan pasos.
 
 ### Imágenes
 
@@ -125,4 +142,6 @@ npm test
 NODE_USE_ENV_PROXY=1 npm run revisar
 ```
 
-`revisar` comprueba que cada video exista y que su canal y título coincidan, y que cada fuente responda.
+`revisar` comprueba que cada video (de danzas, trajes y tutoriales) exista y que su canal y título coincidan, y que cada fuente responda.
+
+El build además falla si algún texto en griego de las páginas quedó sin `lang="el"`. Las palabras griegas dentro de textos en español (descripciones, resúmenes) se marcan solas al mostrarse; en el cuerpo Markdown de una danza se siguen escribiendo como `<span lang="el">…</span>`.

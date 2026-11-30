@@ -28,7 +28,12 @@ for (const f of archivos('src/content/danzas', '.md')) {
   for (const m of cabecera.matchAll(/url:\s*(\S+)/g)) urls.set(m[1], f);
 }
 for (const f of archivos('src/content/trajes', '.json')) {
-  for (const m of readFileSync(f, 'utf8').matchAll(/"(?:url|url_original|licencia_url)":\s*"([^"]+)"/g)) urls.set(m[1], f);
+  const texto = readFileSync(f, 'utf8');
+  for (const m of texto.matchAll(/"(?:url|url_original|licencia_url)":\s*"([^"]+)"/g)) urls.set(m[1], f);
+  type Video = { youtubeId: string; canal: string; titulo: string };
+  const traje = JSON.parse(texto) as { videos?: Video[]; tutoriales?: { pasos: { video?: Video }[] }[] };
+  const deTutoriales = (traje.tutoriales ?? []).flatMap((t) => t.pasos.flatMap((p) => (p.video ? [p.video] : [])));
+  for (const v of [...(traje.videos ?? []), ...deTutoriales]) videos.push({ archivo: f, id: v.youtubeId, canal: v.canal, titulo: v.titulo });
 }
 
 let errores = 0;

@@ -21,7 +21,43 @@
         "url_original": "https://commons.wikimedia.org/wiki/File:Crete%27s_costume.jpg",
         "modificaciones": "Versión reducida a 500 px de ancho (miniatura generada por Wikimedia Commons)."
       },
-      "hotspots": []
+      "hotspots": [
+        {
+          "prenda": "sariki",
+          "x": 46,
+          "y": 9
+        },
+        {
+          "prenda": "pukamiso",
+          "x": 44,
+          "y": 23
+        },
+        {
+          "prenda": "yileko",
+          "x": 51,
+          "y": 32
+        },
+        {
+          "prenda": "zonari",
+          "x": 45,
+          "y": 44
+        },
+        {
+          "prenda": "majeri",
+          "x": 60,
+          "y": 49
+        },
+        {
+          "prenda": "vraka",
+          "x": 51,
+          "y": 62
+        },
+        {
+          "prenda": "stivania",
+          "x": 46,
+          "y": 83
+        }
+      ]
     }
   ],
   "prendas": [
@@ -185,6 +221,22 @@
           "consultado": "2026-11-29"
         }
       ]
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "e88FicsHKxY",
+      "canal": "Κρητικά Μπαστούνια - Χειροποίητες Κατσούνες",
+      "titulo": "Κρητικό Σαρίκι: Πώς φοριέται και τι συμβολίζει το παραδοσιακό μαντήλι της Κρήτης",
+      "muestra": "Cómo se pone el σαρίκι y qué simboliza.",
+      "prenda": "sariki"
+    },
+    {
+      "youtubeId": "ItTx9DIREdk",
+      "canal": "Amalia Vourvachi",
+      "titulo": "ΠΩΣ ΔΕΝΟΥΜΕ  ΣΩΣΤΑ ΤΟ ΑΝΔΡΙΚΟ  ΚΡΗΤΙΚΟ  ΖΩΝΑΡΙ",
+      "muestra": "Cómo se ata el ζωνάρι del traje de hombre.",
+      "prenda": "zonari"
     }
   ],
   "enlaces": [
