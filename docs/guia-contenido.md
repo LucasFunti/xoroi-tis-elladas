@@ -144,4 +144,4 @@ NODE_USE_ENV_PROXY=1 npm run revisar
 
 `revisar` comprueba que cada video (de danzas, trajes y tutoriales) exista y que su canal y título coincidan, y que cada fuente responda.
 
-El build además falla si algún texto en griego de las páginas quedó sin `lang="el"`. Las palabras griegas dentro de textos en español (descripciones, resúmenes) se marcan solas al mostrarse; en el cuerpo Markdown de una danza se siguen escribiendo como `<span lang="el">…</span>`.
+El build además falla si algún texto en griego de las páginas quedó sin `lang="el"`, o si una imagen quedó sin `alt` o sin crédito visible. Las palabras griegas dentro de textos en español (descripciones, resúmenes) se marcan solas al mostrarse; en el cuerpo Markdown de una danza se siguen escribiendo como `<span lang="el">…</span>`.

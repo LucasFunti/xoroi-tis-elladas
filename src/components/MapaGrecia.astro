@@ -52,17 +52,22 @@ const ISLAS = ['jonicas', 'cicladas', 'dodecaneso', 'egeo-norte'];
           const f = forma.get(r.id)!;
           const e = ETIQUETAS[r.id as RegionId];
           const corto = r.data.nombreCorto ?? r.data.nombre;
+          // El nombre accesible empieza con el texto visible de la etiqueta (WCAG 2.5.3)
+          // y agrega el nombre completo cuando la etiqueta usa el corto.
+          const visible = [`${corto.es} ${corto.el}`, ...(r.id === 'asia-menor' ? [`${ETIQUETA_CAPADOCIA.es} ${ETIQUETA_CAPADOCIA.el}`] : [])].join(' ');
+          const completo = r.data.nombreCorto ? ` (${nombreAccesible(r)})` : '';
           return (
-            <a href={`/region/${r.id}/`} class="region" data-region={r.id} aria-label={nombreAccesible(r)}>
+            <a href={`/region/${r.id}/`} class="region" data-region={r.id} aria-label={visible + completo}>
               {ISLAS.includes(r.id) && <path class="halo" d={f.d} />}
               <path class:list={['forma', { historica: r.data.historica }]} d={f.d} fill-rule="evenodd" />
               <text class:list={['etiqueta', `etiqueta--${e.sobre}`]} x={e.x} y={e.y} text-anchor={e.ancla ?? 'middle'} aria-hidden="true">
-                <tspan class="etiqueta-es">{corto.es}</tspan>
+                <tspan class="etiqueta-es">{corto.es}</tspan>{' '}
                 <tspan class="etiqueta-el" lang="el" x={e.x} dy="1.15em">{corto.el}</tspan>
               </text>
+              {r.id === 'asia-menor' && ' '}
               {r.id === 'asia-menor' && (
                 <text class="etiqueta etiqueta--tierra" x={ETIQUETA_CAPADOCIA.x} y={ETIQUETA_CAPADOCIA.y} text-anchor="middle" aria-hidden="true">
-                  <tspan class="etiqueta-es">{ETIQUETA_CAPADOCIA.es}</tspan>
+                  <tspan class="etiqueta-es">{ETIQUETA_CAPADOCIA.es}</tspan>{' '}
                   <tspan class="etiqueta-el" lang="el" x={ETIQUETA_CAPADOCIA.x} dy="1.15em">{ETIQUETA_CAPADOCIA.el}</tspan>
                 </text>
               )}
