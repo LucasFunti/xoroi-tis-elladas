@@ -1,0 +1,202 @@
+{
+  "region": "epiro",
+  "nombre": {
+    "es": "Traje de mujer sarakatsana de Epiro",
+    "el": "Γυναικεία σαρακατσάνικη φορεσιά της Ηπείρου",
+    "translit": "Yinekía sarakatsániki foresiá tis Ipíru"
+  },
+  "genero": "mujer",
+  "variante": "sarakatsana",
+  "resumen": "El traje de las sarakatsanas de Epiro, pastoras nómadas: vestido plisado con abertura al costado, chaleco σεγκούνα y medias de lana sin talón.",
+  "descripcion": "Los sarakatsanos eran pastores nómadas. En su última forma, el traje de las mujeres tiene dos tipos: uno desde Macedonia occidental hasta el norte del Peloponeso, al que pertenece el de Epiro, y otro desde Macedonia central hasta el Ródope. Muchas piezas recuerdan al traje de los hombres. El traje de fiesta se llamaba αρμάτα, era el mismo para las novias y se completaba con joyas de plata como las κομποθηλιές y el cinturón de plata ασημοζούναρο.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "mandili",
+      "termino": {
+        "es": "Pañuelo",
+        "el": "μαντήλι",
+        "translit": "mandíli"
+      },
+      "descripcion": "En Epiro, el tocado de todos los días era el pañuelo en la cabeza.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "katasarki",
+      "termino": {
+        "es": "Camiseta de lana",
+        "el": "κατασάρκι",
+        "translit": "katasárki"
+      },
+      "descripcion": "Camiseta de lana que reemplazó a la camisa (πκάμσο) y a las mangas sueltas (μπρουμάνικα). El cuerpo es de lana y las mangas de otras telas; en la de diario llegan hasta el codo y de ahí siguen tejidas, y esa parte se llama χειρότια.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "xotrajilia",
+      "termino": {
+        "es": "Pechera",
+        "el": "ξωτραχηλιά",
+        "translit": "xotrajiliá"
+      },
+      "descripcion": "En Epiro también se la llama ποδιά. Cubre el pecho, en el lugar de la pechera que antes tenía la camisa, y se cierra al cuello con un cuello. En Epiro se lleva tensa, sin fruncir.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "senguna",
+      "termino": {
+        "es": "Chaleco",
+        "el": "σεγκούνα",
+        "translit": "sengúna"
+      },
+      "descripcion": "Chaleco sin mangas que va debajo de la pechera y se cierra bajo el pecho con un broche de plata (κομποθηλιά). Antes era blanco. En Epiro se lleva más adentro que en Grecia central.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "kapa",
+      "termino": {
+        "es": "Abrigo corto",
+        "el": "κάπα",
+        "translit": "kápa"
+      },
+      "descripcion": "El abrigo de todos los días en Epiro: de lana oscura, llega por debajo de la cintura y va abierto adelante para que se vean los bordados de la pechera y del chaleco. Las mangas tienen una abertura para que se vean las mangas tejidas de la camiseta. En el traje de fiesta y de novia, su lugar lo ocupa el γκουζιόκ.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "petsini-zona",
+      "termino": {
+        "es": "Cinturón de cuero",
+        "el": "πέτσινη ζώνα",
+        "translit": "pétsini zóna"
+      },
+      "descripcion": "Cinturón de cuero rojo de búfalo, que reemplazó a la faja tejida.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "fustani",
+      "termino": {
+        "es": "Vestido plisado",
+        "el": "φουστάνι",
+        "translit": "fustáni"
+      },
+      "descripcion": "También llamado φλώρα, se parece a la fustanela y es la pieza más característica del traje sarakatsano. Va encima del chaleco y se sacaba para los trabajos pesados. Tiene una abertura al costado que en Epiro se llama λαγκιόλι. Es de lana, en general oscura, y después de adornarlo se le hacen los pliegues.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "fusta",
+      "termino": {
+        "es": "Enagua",
+        "el": "φούστα",
+        "translit": "fústa"
+      },
+      "descripcion": "Enagua de lana de segunda calidad, de distintos colores y fruncida. Es la que quedaba a la vista cuando las mujeres se sacaban el vestido para trabajar.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "tsurapia",
+      "termino": {
+        "es": "Medias de lana",
+        "el": "τσουράπια",
+        "translit": "tsurápia"
+      },
+      "descripcion": "Medias tejidas de lana, con distintos dibujos, que llegan hasta la rodilla. No tienen talón, porque las mujeres andaban descalzas.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "tsarujia",
+      "termino": {
+        "es": "Calzado de cuero",
+        "el": "τσαρούχια",
+        "translit": "tsarújia"
+      },
+      "descripcion": "El calzado, con los mismos dibujos y colores en los dos tipos de traje sarakatsano.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "enlaces": [
+    {
+      "etiqueta": "Leer «Η φορεσιά των Σαρακατσάνων» (Δήμος Μάνδρας-Ειδυλλίας)",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Η φορεσιά των Σαρακατσάνων — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A21",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    }
+  ],
+  "verificado": false
+}
