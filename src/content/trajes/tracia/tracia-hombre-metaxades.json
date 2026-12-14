@@ -1,0 +1,240 @@
+{
+  "region": "tracia",
+  "nombre": {
+    "es": "Traje de hombre de Metaxades",
+    "el": "Ανδρική φορεσιά των Μεταξάδων",
+    "translit": "Andrikí foresiá ton Metaxádon"
+  },
+  "genero": "hombre",
+  "localidad": {
+    "es": "Metaxades",
+    "el": "Μεταξάδες",
+    "translit": "Metaxádes"
+  },
+  "resumen": "El traje sobrio de los hombres de Metaxades, en Evros: todo negro salvo la camisa blanca y la faja, con turbante de flecos.",
+  "descripcion": "Comparado con el de las mujeres, el traje de los hombres de Metaxades era más simple y sobrio: casi todo negro, con la camisa blanca. Tenía una versión de verano, con bombacha de algodón, y otra de invierno, con bombacha de lana y una capa gruesa encima.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "sariki",
+      "termino": {
+        "es": "Turbante",
+        "el": "σαρίκι",
+        "translit": "saríki"
+      },
+      "descripcion": "Tela larga y negra con flecos que se enrollaba alrededor de la cabeza, con una punta sujeta y la otra colgando. En la colección del Lykeion hay uno de algodón negro con flecos en los extremos, y también tocados de hombre adornados con lentejuelas plateadas.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Κεφαλόδεσμος ανδρικής παραδοσιακής φορεσιάς Μεταξάδων Θράκης — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2740",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        },
+        {
+          "titulo": "Κεφαλόδεσμος με κόσμημα παραδοσιακής φορεσιάς Μεταξάδων Θράκης ανδρικός — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2596",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa blanca, de algodón en verano y de lana en invierno, sin cuello y con una abertura profunda en el pecho. La de fiesta tenía adornos en las mangas.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "dzamandani",
+      "termino": {
+        "es": "Chaleco",
+        "el": "τζαμαντάνι",
+        "translit": "dzamandáni"
+      },
+      "descripcion": "Chaleco negro de algodón o de lana, según la estación, sin adornos especiales.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "tsukna",
+      "termino": {
+        "es": "Saco",
+        "el": "τσούκνα",
+        "translit": "tsúkna"
+      },
+      "descripcion": "El saco del traje, de paño de lana negro.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "yiamburluki",
+      "termino": {
+        "es": "Capa",
+        "el": "γιαμπουρλούκι",
+        "translit": "yiamburlúki"
+      },
+      "descripcion": "Capa gruesa de invierno, de lana negra, que se ponía encima del chaleco y del saco.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "Faja larga tejida que daba dos o tres vueltas a la cintura. Servía también de bolsillo: entre sus pliegues se guardaban el dinero, el tabaco y otras cosas chicas. Las de la colección del Lykeion son de lana negra con flecos en las puntas.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Ζωνάρι παραδοσιακής φορεσιάς Μεταξάδων Θράκης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-318",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "vraka",
+      "termino": {
+        "es": "Bombacha",
+        "el": "βράκα",
+        "translit": "vráka"
+      },
+      "descripcion": "Bombacha negra de algodón para el verano, ancha hasta las rodillas y angosta de ahí para abajo. La de invierno, de lana, se llamaba πουτούρι. En la colección del Lykeion hay un pantalón de algodón azul oscuro cosido con tres paños y con un cordón por dentro para ajustarlo a la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Παντελόνι παραδοσιακής φορεσιάς Μεταξάδων Θράκης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-289",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "miyalia",
+      "termino": {
+        "es": "Polainas",
+        "el": "μυγιάλια",
+        "translit": "miyália"
+      },
+      "descripcion": "También llamadas μπαγιάλια: telas grandes de lana blanca que se enrollaban en las pantorrillas y tapaban la parte angosta de la bombacha.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "tsarujia",
+      "termino": {
+        "es": "Calzado de cuero",
+        "el": "τσαρούχια",
+        "translit": "tsarújia"
+      },
+      "descripcion": "Hechos de cuero de cerdo, con cordones largos que se enrollaban sobre las polainas y las sujetaban. Los de fiesta eran de cuero de vaca, más resistente.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "enlaces": [
+    {
+      "etiqueta": "Ver el turbante en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2740"
+    },
+    {
+      "etiqueta": "Ver un tocado de hombre con adorno de lentejuelas en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2596"
+    },
+    {
+      "etiqueta": "Ver la faja en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-318"
+    },
+    {
+      "etiqueta": "Ver el pantalón en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-289"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+      "idioma": "el",
+      "consultado": "2026-12-13"
+    },
+    {
+      "titulo": "Παντελόνι παραδοσιακής φορεσιάς Μεταξάδων Θράκης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-289",
+      "idioma": "el",
+      "consultado": "2026-12-13"
+    },
+    {
+      "titulo": "Ζωνάρι παραδοσιακής φορεσιάς Μεταξάδων Θράκης ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-318",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    }
+  ],
+  "verificado": false
+}
