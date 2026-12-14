@@ -1,0 +1,188 @@
+{
+  "region": "epiro",
+  "nombre": {
+    "es": "Traje de hombre de Epiro",
+    "el": "Ανδρική φορεσιά της Ηπείρου",
+    "translit": "Andrikí foresiá tis Ipíru"
+  },
+  "genero": "hombre",
+  "resumen": "Traje de hombre de Epiro según las piezas del Λύκειο των Ελληνίδων: camisa blanca, chaleco negro, sobretodo bordó, pantalón y polainas de lana blanca.",
+  "descripcion": "Las piezas de esta ficha son las del traje de hombre de Epiro que guarda la filial de Náusa del Λύκειο των Ελληνίδων: una camisa blanca de algodón y, encima, prendas de lana, con el chaleco negro y el sobretodo bordó adornados con galones.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa blanca de algodón, con el cuello doblado y tres botones blancos. Las mangas están cosidas en ángulo recto al cuerpo y se ensanchan hacia los puños.",
+      "fuentes": [
+        {
+          "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-265",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "yileko",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκο",
+        "translit": "yiléko"
+      },
+      "descripcion": "Chaleco de lana negra, sin mangas, con un galón rojo alrededor del cuello, la abertura del pecho, las sisas y la cintura. En las esquinas de adelante y en la espalda lleva además galón rojo con rosetas y otros motivos vegetales.",
+      "fuentes": [
+        {
+          "titulo": "Γιλέκο παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-260",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "panofori",
+      "termino": {
+        "es": "Sobretodo",
+        "el": "πανωφόρι",
+        "translit": "panofóri"
+      },
+      "descripcion": "Sobretodo de lana color bordó, sin mangas y abierto adelante, con cordón dorado en el pecho y los hombros y, abajo de la abertura, una tira de lentejuelas amarillas y tela de raso azul. A la altura de la cintura tiene una banda de algodón donde va cosida la falda, muy plegada arriba y más suelta abajo, con un volado en el ruedo.",
+      "fuentes": [
+        {
+          "titulo": "Πανωφόρι παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1889",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "Faja de lana negra con tres rayas rojas cerca de las puntas y flecos negros en los extremos.",
+      "fuentes": [
+        {
+          "titulo": "Ζωνάρι παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-267",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "pandeloni",
+      "termino": {
+        "es": "Pantalón",
+        "el": "παντελόνι",
+        "translit": "pandelóni"
+      },
+      "descripcion": "Pantalón de lana blanca hecho con dos paños cosidos por el medio y por dentro de las piernas, con un cordón arriba para ajustarlo a la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Παντελόνι παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-261",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "getes",
+      "termino": {
+        "es": "Polainas",
+        "el": "γκέτες",
+        "translit": "gétes"
+      },
+      "descripcion": "Polainas de lana blanca, con un elástico arriba para que se sostengan en la pierna.",
+      "fuentes": [
+        {
+          "titulo": "Γκέτες μάλλινες παραδοσιακής φορεσιάς Ηπείρου ανδρικές — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-332",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "enlaces": [
+    {
+      "etiqueta": "Ver la camisa en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-265"
+    },
+    {
+      "etiqueta": "Ver el chaleco en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-260"
+    },
+    {
+      "etiqueta": "Ver el sobretodo en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1889"
+    },
+    {
+      "etiqueta": "Ver la faja en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-267"
+    },
+    {
+      "etiqueta": "Ver el pantalón en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-261"
+    },
+    {
+      "etiqueta": "Ver las polainas en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-332"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-265",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    },
+    {
+      "titulo": "Γιλέκο παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-260",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    },
+    {
+      "titulo": "Πανωφόρι παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1889",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    },
+    {
+      "titulo": "Ζωνάρι παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-267",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    },
+    {
+      "titulo": "Παντελόνι παραδοσιακής φορεσιάς Ηπείρου ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-261",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    },
+    {
+      "titulo": "Γκέτες μάλλινες παραδοσιακής φορεσιάς Ηπείρου ανδρικές — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-332",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    }
+  ],
+  "verificado": false
+}
