@@ -1,0 +1,342 @@
+{
+  "region": "tracia",
+  "nombre": {
+    "es": "Traje de mujer de Metaxades",
+    "el": "Γυναικεία φορεσιά των Μεταξάδων",
+    "translit": "Yinekía foresiá ton Metaxádon"
+  },
+  "genero": "mujer",
+  "localidad": {
+    "es": "Metaxades",
+    "el": "Μεταξάδες",
+    "translit": "Metaxádes"
+  },
+  "resumen": "El traje de las mujeres de Metaxades, en Evros: vestido sin mangas, chaqueta corta, delantal con puntillas y un pañuelo floreado.",
+  "descripcion": "Es el traje de Metaxades, un pueblo de la provincia de Evros cuyas ropas tradicionales son un emblema de toda la zona. Las prendas las cosían sastres del pueblo y las teñían tintoreros; con la técnica de atar la tela antes de teñirla se lograban, por ejemplo, dibujos blancos sobre fondo azul en las polleras. El color del vestido decía quién lo llevaba: rojo las solteras, verde o azul las casadas jóvenes y negro las mayores y las viudas. El de la novia era rojo, con camisa de seda roja y velo sobre la cara.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/tracia/metaxades-mujer.jpg",
+        "alt": "Traje de mujer colgado de una percha contra una pared blanca: pañuelo amarillo con rosas sobre los hombros, chaqueta corta oscura de mangas largas con ribete naranja, vestido bordó con el pecho bordado, delantal con franjas de puntilla de colores, el borde de encaje blanco de la camisa asomando abajo y medias blancas bordadas con flores rojas.",
+        "autor": "KoDOfficial",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons",
+        "url_original": "https://commons.wikimedia.org/wiki/File:The_traditional_women%27s_costume_of_Metaxades.jpg",
+        "modificaciones": "Reducida a 1920 px de ancho."
+      },
+      "hotspots": [
+        {
+          "prenda": "mandili",
+          "x": 37,
+          "y": 24
+        },
+        {
+          "prenda": "pukamiso",
+          "x": 47,
+          "y": 73
+        },
+        {
+          "prenda": "fustani",
+          "x": 50,
+          "y": 41
+        },
+        {
+          "prenda": "saltamarka",
+          "x": 27,
+          "y": 40
+        },
+        {
+          "prenda": "podia",
+          "x": 53,
+          "y": 57
+        },
+        {
+          "prenda": "tsirapia",
+          "x": 45,
+          "y": 88
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "mandili",
+      "termino": {
+        "es": "Pañuelo de cabeza",
+        "el": "μαντήλι",
+        "translit": "mandíli"
+      },
+      "descripcion": "Los había de seda, de algodón y de lana, bordados con flores; algunos llevaban cosidas monedas blancas y cuentas. Uno de la colección del Lykeion, de algodón estampado con ramas de flores y ribeteado con puntilla, se llama μπαρμπούλα: va doblado en triángulo sobre otro pañuelo amarillo y lleva arriba una flor de tela, la σουργούτσα. Se sujetaba con alfileres y con flores de tela clavadas a los costados.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Κεφαλόδεσμος παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1730",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        },
+        {
+          "titulo": "Κεφαλόδεσμος κίτρινος παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1729",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "tsiakatia",
+      "termino": {
+        "es": "Vincha",
+        "el": "τσιακάτια",
+        "translit": "tsiakátia"
+      },
+      "descripcion": "Cinta adornada con lentejuelas, cuentas y terminaciones que las mujeres llevaban sobre la frente. Para las fiestas se sumaban trenzas postizas, hechas con pelo propio guardado de cortes anteriores, entrelazadas con tiras de tela de colores que caían sobre la espalda.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "yiordani",
+      "termino": {
+        "es": "Collar de tela",
+        "el": "γιορντάνι",
+        "translit": "yiordáni"
+      },
+      "descripcion": "Tira de tela con cuentas y lentejuelas cosidas, o cuentas enhebradas en un cordón fuerte, que se llevaba alrededor del cuello. Encima iban joyas: sobre todo monedas cosidas a una tela negra, y la γιάρμπας, una cadena ancha de oro con un colgante.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa de algodón con rayas de seda o de lana, blanca salvo la de la novia, que era roja. Es más larga que el vestido, así que su borde, adornado con lentejuelas y encaje como los puños, asoma por abajo. La de la colección del Lykeion está hecha de dos piezas cosidas a la altura de la cintura y se abrocha adelante con cuatro botones blancos.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-609",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "fustani",
+      "termino": {
+        "es": "Vestido",
+        "el": "φουστάνι",
+        "translit": "fustáni"
+      },
+      "descripcion": "Vestido sin mangas de algodón tejido, bordado con hilo naranja y adornado con cordones y lentejuelas. La parte de arriba, el κορμί, va bordada con dibujos, y tiene dos aberturas en el pecho, los κορφόλυτρα, para amamantar. El color cambiaba con la edad y el estado civil: rojo las solteras, verde o azul las casadas jóvenes y negro las mayores y las viudas. Los de fiesta, de algodón y seda, se llamaban διπάνιες.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "kapudi",
+      "termino": {
+        "es": "Chaleco",
+        "el": "καπούδι",
+        "translit": "kapúdi"
+      },
+      "descripcion": "Chaleco de lana con un cordón cosido en los bordes y las puntas delanteras bordadas con lentejuelas y cordón.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "saltamarka",
+      "termino": {
+        "es": "Chaqueta corta",
+        "el": "σαλταμάρκα",
+        "translit": "saltamárka"
+      },
+      "descripcion": "Chaqueta negra o marrón, de lana la de todos los días y de paño o algodón la de fiesta, con cordón en los bordes y flores bordadas.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "guna",
+      "termino": {
+        "es": "Abrigo de piel",
+        "el": "γούνα",
+        "translit": "gúna"
+      },
+      "descripcion": "Abrigo corto de invierno, negro o rojo, de algodón o de paño, forrado con piel de cordero y con piel de zorro en los bordes. Lleva cordón dorado en las mangas y los bordes. Para la novia era indispensable, en invierno y en verano, y era de paño rojo.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "podia",
+      "termino": {
+        "es": "Delantal",
+        "el": "ποδιά",
+        "translit": "podiá"
+      },
+      "descripcion": "Se lo llama también μπροσνέλα o ζαμπαγκάτσα. Los había de muchos colores (rojo, verde, azul, amarillo), de terciopelo, seda, lana o satén, adornados con puntillas, volados, lentejuelas y cuentas. El de la novia era de terciopelo rojo.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Cinturón",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "El cinturón de fiesta de las mujeres era de bronce, con adornos dorados y cuentas, y tenía una cadena en el cierre para que no se abriera.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "tsirapia",
+      "termino": {
+        "es": "Medias",
+        "el": "τσιράπια",
+        "translit": "tsirápia"
+      },
+      "descripcion": "Medias tejidas de algodón o de lana, con dibujos de colores sobre fondo blanco, que llegaban a la rodilla y se ataban con un hilo alrededor de la pantorrilla. Un par de la colección del Lykeion tiene, encima del tobillo, un bordado geométrico en verde, rosa, celeste y amarillo.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Ζευγάρι κάλτσες παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείες — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-593",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "mestia",
+      "termino": {
+        "es": "Escarpines",
+        "el": "μέστια",
+        "translit": "méstia"
+      },
+      "descripcion": "Calzado con forma de zapato tejido con hilo de lana o de algodón. Los de fiesta eran de terciopelo, casi siempre rojo, bordados con hilos de colores y lentejuelas. La colección del Lykeion guarda además un calzado de tela azul cubierto de lentejuelas, llamado παπαλάκι.",
+      "fuentes": [
+        {
+          "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+          "idioma": "el",
+          "consultado": "2026-12-13"
+        },
+        {
+          "titulo": "Υπόδημα (παπαλάκι) παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1706",
+          "idioma": "el",
+          "consultado": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "enlaces": [
+    {
+      "etiqueta": "Ver el pañuelo de cabeza (μπαρμπούλα) en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1730"
+    },
+    {
+      "etiqueta": "Ver la camisa en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-609"
+    },
+    {
+      "etiqueta": "Ver las medias en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-593"
+    },
+    {
+      "etiqueta": "Ver el παπαλάκι en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1706"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Μεταξάδες Έβρου — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Μεταξάδες_Έβρου",
+      "idioma": "el",
+      "consultado": "2026-12-13"
+    },
+    {
+      "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-609",
+      "idioma": "el",
+      "consultado": "2026-12-13"
+    },
+    {
+      "titulo": "Κεφαλόδεσμος παραδοσιακής φορεσιάς Μεταξάδων Θράκης γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1730",
+      "idioma": "el",
+      "consultado": "2026-12-14"
+    }
+  ],
+  "verificado": false
+}
