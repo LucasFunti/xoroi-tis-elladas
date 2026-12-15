@@ -1,0 +1,311 @@
+{
+  "region": "tesalia",
+  "nombre": {
+    "es": "Traje de mujer karagouna",
+    "el": "Γυναικεία φορεσιά της Καραγκούνας",
+    "translit": "Yinekía foresiá tis Karagúnas"
+  },
+  "genero": "mujer",
+  "variante": "de casada, de fiesta",
+  "localidad": {
+    "es": "la llanura de Tesalia",
+    "el": "Θεσσαλικός κάμπος",
+    "translit": "Thesalikós kámbos"
+  },
+  "resumen": "Traje de las karagunas de la llanura tesalia: túnica blanca sin mangas, chaleco bordado, delantal con bordado de oro y tocado con monedas.",
+  "descripcion": "Lo usaban las karagunas, campesinas de la llanura de Tesalia, desde Kardítsa y Tríkala hasta Lárisa, Fársala y Domokós. Hay tres variantes (Sofades y Palamás, Kardítsa y Tríkala, y dos pueblos de Tríkala), que se distinguen sobre todo por el bordado y el color del σαγιάς. Las chicas se lo ponían por primera vez el día del casamiento; hasta entonces llevaban vestidos blancos lisos. Se dejó de usar hacia fines de la década de 1960.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/tesalia/karagouna-mujer.jpg",
+        "alt": "Traje de mujer sobre un maniquí, de frente: tocado oscuro con hileras de monedas doradas, chaleco naranja bordado sobre el pecho cubierto de collares de monedas, mangas bordó con puños bordados en oro, cinturón dorado con una gran hebilla, delantal negro con bordados dorados en espiral, flecos negros abajo, medias blancas y zapatos negros con moños naranjas. En una mano sostiene un recipiente de cobre.",
+        "autor": "Municipio de Mandra-Eidyllia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "SearchCulture.gr",
+        "url_original": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+        "modificaciones": "Reducida a 1600 px de alto."
+      },
+      "hotspots": [
+        {
+          "prenda": "kefalodesmos",
+          "x": 44,
+          "y": 11
+        },
+        {
+          "prenda": "yileki",
+          "x": 40,
+          "y": 37
+        },
+        {
+          "prenda": "kavadomanika",
+          "x": 67,
+          "y": 32
+        },
+        {
+          "prenda": "manikulia",
+          "x": 34,
+          "y": 43
+        },
+        {
+          "prenda": "sayas",
+          "x": 33,
+          "y": 70
+        },
+        {
+          "prenda": "zonari",
+          "x": 56,
+          "y": 48
+        },
+        {
+          "prenda": "podies",
+          "x": 52,
+          "y": 70
+        },
+        {
+          "prenda": "tserepia",
+          "x": 47,
+          "y": 91
+        },
+        {
+          "prenda": "kordelia",
+          "x": 65,
+          "y": 95
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "kefalodesmos",
+      "termino": {
+        "es": "Tocado",
+        "el": "κεφαλόδεσμος",
+        "translit": "kefalódesmos"
+      },
+      "descripcion": "Se armaba con una cofia y dos tiras de tela; en las últimas décadas, con un pañuelo negro sostenido con alfileres. Lo adornaba una hilera de monedas de oro (αράδα). El de la novia sumaba un segundo pañuelo rojo muy fino y la πατσαούρα, un cuadrado de cuero forrado con cuentas y cadenitas de monedas que regalaba el novio.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        },
+        {
+          "titulo": "Φορεσιά της Καραγκούνας — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_της_Καραγκούνας",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "ποκάμισο",
+        "translit": "pokámiso"
+      },
+      "descripcion": "Camisa larga hasta los tobillos, que iba sobre una camiseta fina de lana. Tenía bordados en el cuello, el pecho y las mangas; las de novia eran de lino y las de todos los días de algodón, y las tejían las mismas karagunas. Las mangas a veces se cosían aparte para poder cambiarlas según la ocasión.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        },
+        {
+          "titulo": "Φορεσιά της Καραγκούνας — Βικιπαίδεια",
+          "url": "https://el.wikipedia.org/wiki/Φορεσιά_της_Καραγκούνας",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "trajilia",
+      "termino": {
+        "es": "Pechera",
+        "el": "τραχηλιά",
+        "translit": "trajiliá"
+      },
+      "descripcion": "Pieza bordada que cubría el pecho hasta la cintura, puesta sobre la camisa. Entró en el traje relativamente tarde: antes se bordaba directamente la camisa. Las mayores y las que estaban de luto la llevaban teñida de negro.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "yileki",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκι",
+        "translit": "yiléki"
+      },
+      "descripcion": "Chaleco corto, por encima de la cintura, muy escotado, que se ponía sobre el σαγιάς para ajustar el pecho. Tenía bordados con nombres propios (φεγγάρια, κλειδωτά, κλάρες) en los mismos colores que la franja bordada del σαγιάς.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kavadomanika",
+      "termino": {
+        "es": "Mangas del caftán",
+        "el": "καβαδομάνικα",
+        "translit": "kavadománika"
+      },
+      "descripcion": "Las mangas del καβάδι, cosidas en ángulo recto y hasta el codo, muchas veces de terciopelo rojo con hilos de oro. Las solteras las tenían que llevar tapadas hasta el día de la boda. En Kardítsa y Tríkala, donde no se usaba el καβάδι, igual se ponían como mangas sueltas sobre las de la camisa.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "manikulia",
+      "termino": {
+        "es": "Puños",
+        "el": "μανικούλια",
+        "translit": "manikúlia"
+      },
+      "descripcion": "También llamados χούφτες: se ponían sobre las καβαδομάνικα, del codo para arriba, en las fiestas. Eran de paño negro con un ribete de terciopelo; los de las chicas iban bordados en naranja y los de las recién casadas y la novia, en oro.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "sayas",
+      "termino": {
+        "es": "Túnica sin mangas",
+        "el": "σαγιάς",
+        "translit": "sayás"
+      },
+      "descripcion": "La prenda que distingue al traje: una túnica sin mangas, abierta adelante de arriba abajo. Se llevaban dos, una interior y otra exterior; la exterior, de algodón blanco, la bordaban sastres especializados (τερζήδες), y el bordado y el color cambian según la zona.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja y cinturón",
+        "el": "ζουνάρι",
+        "translit": "zunári"
+      },
+      "descripcion": "Las solteras usaban una faja de lana verde tejida. El día del casamiento se ponían por primera vez el cinturón bordado en oro, que cerraba adelante con una gran hebilla y se dejaba de usar unos diez años después.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "podies",
+      "termino": {
+        "es": "Delantales",
+        "el": "ποδιές",
+        "translit": "podiés"
+      },
+      "descripcion": "Se llevaban dos, uno sobre otro, el de arriba de seda o terciopelo. En las fiestas y en la boda se sumaba un tercero de paño bordado en oro, igual en todas las zonas salvo por el dibujo: una de las piezas más elaboradas del bordado en oro griego.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tserepia",
+      "termino": {
+        "es": "Medias",
+        "el": "τσερέπια",
+        "translit": "tserépia"
+      },
+      "descripcion": "Medias blancas de lana tejidas a mano, hasta la rodilla, bordadas con lana roja en la punta y el talón.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kordelia",
+      "termino": {
+        "es": "Zapatos",
+        "el": "κορδέλια",
+        "translit": "kordélia"
+      },
+      "descripcion": "Una especie de chinela negra de taco bajo y grueso, que se usaba en todas las zonas. Adelante se ataban como un zapato de hombre, con cintas de colores.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver una túnica (σαγιάς) karagouna en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-498"
+    },
+    {
+      "etiqueta": "Ver una camisa karagouna en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-494"
+    },
+    {
+      "etiqueta": "Ver un tocado karagouna en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1744"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Η φορεσιά της Καραγκούνας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A40",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    },
+    {
+      "titulo": "Φορεσιά της Καραγκούνας — Βικιπαίδεια",
+      "url": "https://el.wikipedia.org/wiki/Φορεσιά_της_Καραγκούνας",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}
