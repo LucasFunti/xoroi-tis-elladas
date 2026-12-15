@@ -1,0 +1,267 @@
+{
+  "region": "dodecaneso",
+  "nombre": {
+    "es": "Traje de mujer de Kastelórizo",
+    "el": "Γυναικεία φορεσιά του Καστελλόριζου",
+    "translit": "Yinekía foresiá tu Kastelórizu"
+  },
+  "genero": "mujer",
+  "variante": "de novia",
+  "localidad": {
+    "es": "Kastelórizo",
+    "el": "Καστελλόριζο",
+    "translit": "Kastelórizo"
+  },
+  "resumen": "El traje de novia de Kastelórizo, que las casadas usaban todos los días: caftán de brocado de oro, abrigo con piel y un gran pañuelo bordado.",
+  "descripcion": "Era el traje de novia de la isla, y las mujeres casadas lo usaban todos los días. El de las solteras seguía el mismo modelo pero con telas baratas y sin adornos, y las chicas no llevaban zapatos ni medias.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/dodecaneso/kastellorizo-mujer.jpg",
+        "alt": "Traje de mujer en un maniquí, de frente: un gran pañuelo rojo de seda bordado con flores y largos flecos cubre la cabeza y cae hasta los pies; debajo, un abrigo oscuro con bordes de piel y paneles bordados en oro abajo, un caftán a rayas doradas y rojas, broches dorados en el pecho, una faja ancha a rayas, medias naranjas y chinelas.",
+        "autor": "Municipio de Mandra-Eidyllia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "SearchCulture.gr",
+        "url_original": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+        "modificaciones": "Reducida a 1600 px de alto."
+      },
+      "hotspots": [
+        {
+          "prenda": "krepi",
+          "x": 35,
+          "y": 30
+        },
+        {
+          "prenda": "vukles",
+          "x": 52,
+          "y": 40
+        },
+        {
+          "prenda": "kavadi",
+          "x": 56,
+          "y": 70
+        },
+        {
+          "prenda": "zosma",
+          "x": 54,
+          "y": 55
+        },
+        {
+          "prenda": "guna",
+          "x": 44,
+          "y": 62
+        },
+        {
+          "prenda": "kaltses",
+          "x": 44,
+          "y": 88
+        },
+        {
+          "prenda": "pasumia",
+          "x": 44,
+          "y": 94
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "raxini",
+      "termino": {
+        "es": "Gorrito",
+        "el": "ραξίνι",
+        "translit": "raxíni"
+      },
+      "descripcion": "Fez pequeño rojo, de paño o terciopelo, con una borla dorada, el τοπάζι. Alrededor de la base va el τσακί o κασκί, una banda rígida forrada de seda.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "krepi",
+      "termino": {
+        "es": "Pañuelo grande",
+        "el": "κρέπι",
+        "translit": "krépi"
+      },
+      "descripcion": "Gran pañuelo de seda bordado y con flecos, que se ponía sobre el τσακί y se sujetaba con un alfiler.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pekamisa",
+      "termino": {
+        "es": "Camisas",
+        "el": "πεκάμισα",
+        "translit": "pekámisa"
+      },
+      "descripcion": "Camisas blancas de seda, antes hasta los tobillos y después hasta la rodilla, de algodón y seda. Encima se llevaba una segunda, de seda muy fina.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "vukles",
+      "termino": {
+        "es": "Broches",
+        "el": "βούκλες",
+        "translit": "vúkles"
+      },
+      "descripcion": "Broches de oro o de plata que cierran las camisas. Completan las joyas el κορδόνι, una tira de monedas de cinco libras que cubre el pecho, los aros de tres libras de oro, pulseras y anillos.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kavadi",
+      "termino": {
+        "es": "Caftán",
+        "el": "καβάδι",
+        "translit": "kavádi"
+      },
+      "descripcion": "También llamado χρυσό σάκκο. De brocado tejido con oro y forrado de algodón blanco y estampado, con mangas angostas hasta el codo. Va sobre las camisas y debajo del ζεπούνι, el κοντόχι y la γούνα.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zepuni",
+      "termino": {
+        "es": "Chaleco",
+        "el": "ζεπούνι",
+        "translit": "zepúni"
+      },
+      "descripcion": "De terciopelo o brocado, forrado de algodón blanco, con todas las costuras bordadas.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zosma",
+      "termino": {
+        "es": "Faja",
+        "el": "ζώσμα",
+        "translit": "zósma"
+      },
+      "descripcion": "Faja ancha toda de seda, con flecos de seda y oro en las puntas.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "guna",
+      "termino": {
+        "es": "Abrigo con piel",
+        "el": "γούνα",
+        "translit": "gúna"
+      },
+      "descripcion": "Reemplazó al κοντόχι, una chaqueta de terciopelo bordó o azul oscuro hasta la cintura, con mangas al codo, piel y bordados. La γούνα es de la misma tela pero más larga.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kontovratsi",
+      "termino": {
+        "es": "Bombacha",
+        "el": "κοντοβράτσι",
+        "translit": "kontovrátsi"
+      },
+      "descripcion": "Una βράκα muy ancha de algodón o seda blanca.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kaltses",
+      "termino": {
+        "es": "Medias",
+        "el": "κάλτσες",
+        "translit": "káltses"
+      },
+      "descripcion": "Dobles, de algodón: las de adentro celestes o amarillas, las de afuera blancas o marrones.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pasumia",
+      "termino": {
+        "es": "Chinelas",
+        "el": "πασούμια",
+        "translit": "pasúmia"
+      },
+      "descripcion": "Chinelas puntiagudas de taco bajo, de terciopelo negro o rojo.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    {
+      "titulo": "Η φορεσιά του Καστελλόριζου — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A27",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}
