@@ -1,0 +1,132 @@
+{
+  "region": "cicladas",
+  "nombre": {
+    "es": "Traje de hombre de Santorini",
+    "el": "Ανδρική φορεσιά της Σαντορίνης",
+    "translit": "Andrikí foresiá tis Santoríni"
+  },
+  "genero": "hombre",
+  "localidad": {
+    "es": "Santorini",
+    "el": "Σαντορίνη",
+    "translit": "Santoríni"
+  },
+  "resumen": "Traje de hombre de Santorini: camisa blanca, chaleco negro bordado, faja y βράκα, la bombacha ancha de las islas.",
+  "descripcion": "Es el traje de hombre de Santorini, con la βράκα, la bombacha ancha de las islas. En el chaleco, las mujeres podían bordar la insignia del marido o la de su pueblo.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/cicladas/santorini-hombre.jpg",
+        "alt": "Traje de hombre en un maniquí, delante de una cortina dorada: camisa blanca de mangas anchas, chaleco corto negro con bordados negros en relieve y una hilera de botones, una faja a rayas con flecos que cuelgan a un costado y una bombacha negra muy ancha que cae en pliegues hasta abajo.",
+        "autor": "Municipio de Mandra-Eidyllia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "SearchCulture.gr",
+        "url_original": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A20",
+        "modificaciones": "Reducida a 1600 px de alto."
+      },
+      "hotspots": [
+        {
+          "prenda": "pukamiso",
+          "x": 74,
+          "y": 36
+        },
+        {
+          "prenda": "yileko",
+          "x": 35,
+          "y": 30
+        },
+        {
+          "prenda": "zunari",
+          "x": 50,
+          "y": 39
+        },
+        {
+          "prenda": "vraka",
+          "x": 50,
+          "y": 70
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa blanca.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Σαντορίνης — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A20",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "yileko",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκο",
+        "translit": "yiléko"
+      },
+      "descripcion": "Chaleco en el que las mujeres podían bordar la insignia del marido o del pueblo.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Σαντορίνης — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A20",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zunari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζουνάρι",
+        "translit": "zunári"
+      },
+      "descripcion": "Faja en la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Σαντορίνης — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A20",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "vraka",
+      "termino": {
+        "es": "Bombacha",
+        "el": "βράκα",
+        "translit": "vráka"
+      },
+      "descripcion": "La bombacha ancha del traje.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Σαντορίνης — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A20",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    {
+      "titulo": "Η ανδρική φορεσιά της Σαντορίνης — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A20",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}
