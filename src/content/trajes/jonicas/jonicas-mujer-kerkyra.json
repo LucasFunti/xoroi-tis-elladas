@@ -1,0 +1,188 @@
+{
+  "region": "jonicas",
+  "nombre": {
+    "es": "Traje de mujer de Corfú",
+    "el": "Γυναικεία φορεσιά της Κέρκυρας",
+    "translit": "Yinekía foresiá tis Kérkiras"
+  },
+  "genero": "mujer",
+  "variante": "de fiesta",
+  "localidad": {
+    "es": "Corfú",
+    "el": "Κέρκυρα",
+    "translit": "Kérkira"
+  },
+  "resumen": "Traje de mujer de Corfú según las piezas del Λύκειο των Ελληνίδων: tocado con trenzas de raso negro, chaleco de terciopelo rojo y pollera azul plisada.",
+  "descripcion": "Las piezas de esta ficha son las del traje de mujer de Corfú que guarda la filial de Náusa del Λύκειο των Ελληνίδων. Lo más llamativo es el tocado: cuatro rodetes de raso negro unidos en círculo, con cintas rojas, un pañuelo blanco de encaje y flores.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "kefalodesmos",
+      "termino": {
+        "es": "Tocado",
+        "el": "κεφαλόδεσμος",
+        "translit": "kefalódesmos"
+      },
+      "descripcion": "Cuatro grandes rodetes de raso negro (μεζούλια) unidos en forma de círculo. Sobre ellos se atan cintas de seda rojas, las σταφτάδες; en el centro va un pañuelo blanco con encaje y adelante se sujetan flores.",
+      "fuentes": [
+        {
+          "titulo": "Κεφαλόδεσμος δεμένος παραδοσιακής φορεσιάς Κέρκυρας γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2623",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "busto",
+      "termino": {
+        "es": "Corpiño",
+        "el": "μπούστο",
+        "translit": "bústo"
+      },
+      "descripcion": "De algodón blanco, sin mangas, con bordados a la altura del pecho.",
+      "fuentes": [
+        {
+          "titulo": "Μπούστο παραδοσιακής φορεσιάς Κέρκυρας γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-748",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tzipuna",
+      "termino": {
+        "es": "Chaleco",
+        "el": "τζιπούνα",
+        "translit": "dzipúna"
+      },
+      "descripcion": "Chaleco corto, hasta la cintura y sin mangas, de terciopelo rojo, que formaba parte del traje de fiesta. Tiene ribete amarillo en el escote y la cintura, y en las dos puntas de adelante, bordado en oro con rosetas y motivos vegetales.",
+      "fuentes": [
+        {
+          "titulo": "Γιλέκο αμάνικο (τζιπούνα) παραδοσιακής φορεσιάς Κέρκυρας γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-730",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "alisida",
+      "termino": {
+        "es": "Cadenas de pecho",
+        "el": "αλυσίδα",
+        "translit": "alisída"
+      },
+      "descripcion": "Dos cadenas dobles, la más corta unida a la mitad de la más larga, con una moneda en relieve en la punta. Otra joya, los φλουριά, es una cadena de oro sujeta en los hombros con cuatro monedas que caen sobre el pecho.",
+      "fuentes": [
+        {
+          "titulo": "Αλυσίδα παραδοσιακής φορεσιάς Κέρκυρας γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-751",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        },
+        {
+          "titulo": "Φλουριά παραδοσιακής φορεσιάς Κέρκυρας γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-750",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "fusta",
+      "termino": {
+        "es": "Pollera",
+        "el": "φούστα",
+        "translit": "fústa"
+      },
+      "descripcion": "Plisada, de raso azul. Adelante lleva cuatro cintas, dos azules y dos rojas, con dibujos de cachemira en amarillo, azul y rosa. El ruedo está ribeteado con una cinta blanca angosta.",
+      "fuentes": [
+        {
+          "titulo": "Φούστα παραδοσιακής φορεσιάς Κέρκυρας γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-727",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "mesofori",
+      "termino": {
+        "es": "Enagua",
+        "el": "μεσοφόρι",
+        "translit": "mesofóri"
+      },
+      "descripcion": "De algodón blanco, con encaje en el ruedo; va debajo de la pollera.",
+      "fuentes": [
+        {
+          "titulo": "Μεσοφόρι φούστας παραδοσιακής φορεσιάς Κέρκυρας γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-747",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "podia",
+      "termino": {
+        "es": "Delantal",
+        "el": "ποδιά",
+        "translit": "podiá"
+      },
+      "descripcion": "En forma de trapecio, color salmón, con líneas curvas de hilo torcido blanco y marrón y zigzags verdes y naranjas. Se ata a la cintura con una cinta de la misma tela.",
+      "fuentes": [
+        {
+          "titulo": "Ποδιά παραδοσιακής φορεσιάς Κέρκυρας γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-745",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver el tocado en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2623"
+    },
+    {
+      "etiqueta": "Ver el chaleco (τζιπούνα) en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-730"
+    },
+    {
+      "etiqueta": "Ver la pollera en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-727"
+    },
+    {
+      "etiqueta": "Ver el delantal en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-745"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Κεφαλόδεσμος δεμένος παραδοσιακής φορεσιάς Κέρκυρας γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2623",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    },
+    {
+      "titulo": "Γιλέκο αμάνικο (τζιπούνα) παραδοσιακής φορεσιάς Κέρκυρας γυναικείο — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-730",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    },
+    {
+      "titulo": "Φούστα παραδοσιακής φορεσιάς Κέρκυρας γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-727",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}

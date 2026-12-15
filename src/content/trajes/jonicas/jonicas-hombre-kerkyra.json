@@ -1,0 +1,187 @@
+{
+  "region": "jonicas",
+  "nombre": {
+    "es": "Traje de hombre de Corfú",
+    "el": "Ανδρική φορεσιά της Κέρκυρας",
+    "translit": "Andrikí foresiá tis Kérkiras"
+  },
+  "genero": "hombre",
+  "localidad": {
+    "es": "Corfú",
+    "el": "Κέρκυρα",
+    "translit": "Kérkira"
+  },
+  "resumen": "Traje de hombre de Corfú según las piezas del Λύκειο των Ελληνίδων: sombrero de paja, pañuelo al cuello, chaleco negro, bombacha negra y medias blancas.",
+  "descripcion": "Las piezas de esta ficha son las del traje de hombre de Corfú que guarda la filial de Náusa del Λύκειο των Ελληνίδων: camisa blanca, chaleco negro cruzado y βράκα negra, con un pañuelo rojo anudado al cuello y un sombrero de paja.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "kapelo",
+      "termino": {
+        "es": "Sombrero de paja",
+        "el": "καπέλο",
+        "translit": "kapélo"
+      },
+      "descripcion": "Sombrero de paja con un pañuelo negro atado arriba.",
+      "fuentes": [
+        {
+          "titulo": "Καπέλο ψάθινο παραδοσιακής φορεσιάς Κέρκυρας ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1514",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "mandili",
+      "termino": {
+        "es": "Pañuelo de cuello",
+        "el": "μαντήλι",
+        "translit": "mandíli"
+      },
+      "descripcion": "De algodón rojo con un cuadro de dibujos vegetales tejidos en amarillo. Se ataba al cuello con el nudo adelante. La colección guarda también pañuelos de cuello azul oscuro con flores tejidas de colores.",
+      "fuentes": [
+        {
+          "titulo": "Μαντήλι παραδοσιακής φορεσιάς Κέρκυρας ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-227",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        },
+        {
+          "titulo": "Μαντήλι λαιμού ανδρικής παραδοσιακής φορεσιάς Κέρκυρας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-2995",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "De algodón blanco, cerrada adelante con cuatro botones; los puños son agregados y se cierran con dos botones cada uno.",
+      "fuentes": [
+        {
+          "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Κέρκυρας ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-223",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "yileko",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκο",
+        "translit": "yiléko"
+      },
+      "descripcion": "De lana negra, sin mangas y cruzado, con una hilera de diez botones que parecen perlas. Tiene un galón amarillo fino en el cuello, la abertura del pecho y la cintura, y bolsillos ribeteados en amarillo.",
+      "fuentes": [
+        {
+          "titulo": "Γιλέκο παραδοσιακής φορεσιάς Κέρκυρας ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-224",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "vraka",
+      "termino": {
+        "es": "Bombacha",
+        "el": "βράκα",
+        "translit": "vráka"
+      },
+      "descripcion": "De algodón negro, con pliegues entre las piernas y dos rayas verticales amarillo dorado que siguen por la parte de atrás. Arriba tiene una pieza de tela azul con un cordón para ajustarla a la cintura.",
+      "fuentes": [
+        {
+          "titulo": "Βράκα παραδοσιακής φορεσιάς Κέρκυρας ανδρική — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-221",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "skaltsunia",
+      "termino": {
+        "es": "Medias",
+        "el": "σκαλτσούνια",
+        "translit": "skaltsúnia"
+      },
+      "descripcion": "Medias altas blancas tejidas, con una raya roja en el borde.",
+      "fuentes": [
+        {
+          "titulo": "Ζευγάρι κάλτσες παραδοσιακής φορεσιάς Κέρκυρας ανδρικές — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-225",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "vodetes",
+      "termino": {
+        "es": "Ligas",
+        "el": "βοδέτες",
+        "translit": "vodétes"
+      },
+      "descripcion": "Ligas para las medias: del elástico cuelgan dos cordones negros por delante de la pierna y unas borlas negras sobre la pantorrilla.",
+      "fuentes": [
+        {
+          "titulo": "Βοδέτες παραδοσιακής φορεσιάς Κέρκυρας ανδρικές — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-229",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Ver el sombrero en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1514"
+    },
+    {
+      "etiqueta": "Ver el chaleco en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-224"
+    },
+    {
+      "etiqueta": "Ver la bombacha (βράκα) en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-221"
+    },
+    {
+      "etiqueta": "Ver las ligas (βοδέτες) en la colección del Λύκειο των Ελληνίδων de Náusa",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-229"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Πουκάμισο παραδοσιακής φορεσιάς Κέρκυρας ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-223",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    },
+    {
+      "titulo": "Γιλέκο παραδοσιακής φορεσιάς Κέρκυρας ανδρικό — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-224",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    },
+    {
+      "titulo": "Βράκα παραδοσιακής φορεσιάς Κέρκυρας ανδρική — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-221",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}
