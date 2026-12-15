@@ -1,0 +1,207 @@
+{
+  "region": "peloponeso",
+  "nombre": {
+    "es": "Traje de mujer de Corintia",
+    "el": "Γυναικεία φορεσιά της Κορινθίας",
+    "translit": "Yinekía foresiá tis Korinthías"
+  },
+  "genero": "mujer",
+  "localidad": {
+    "es": "Perachora",
+    "el": "Περαχώρα",
+    "translit": "Perajóra"
+  },
+  "resumen": "Traje de mujer de Corintia, o de Perachora, conocido por sus bordados de colores y dibujos geométricos, únicos en el Peloponeso.",
+  "descripcion": "También se lo conoce como traje de Perachora. Lo distinguen sus bordados, que la fuente describe como únicos en todo el Peloponeso y la Grecia Central. Con el tiempo se simplificó: el corpiño corto y las mangas sueltas dejaron de usarse y a la camisa se le agregaron mangas.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/peloponeso/korinthia-mujer.jpg",
+        "alt": "Traje de mujer en un maniquí, delante de una cortina dorada: un largo lienzo blanco cae desde la cabeza sobre los hombros, las mangas y el ruedo de la camisa blanca tienen anchas franjas bordadas en rojo, verde, amarillo y negro, y adelante cuelgan flecos negros largos y una pieza a rayas oscuras.",
+        "autor": "Municipio de Mandra-Eidyllia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "SearchCulture.gr",
+        "url_original": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+        "modificaciones": "Reducida a 1600 px de alto."
+      },
+      "hotspots": [
+        {
+          "prenda": "bolia",
+          "x": 36,
+          "y": 22
+        },
+        {
+          "prenda": "pukamiso",
+          "x": 27,
+          "y": 85
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "tsemberi",
+      "termino": {
+        "es": "Pañuelos de cabeza",
+        "el": "τσεμπέρι",
+        "translit": "tsembéri"
+      },
+      "descripcion": "Para todos los días: un pañuelo de algodón con flores, doblado en triángulo y con las puntas dadas vuelta alrededor de la cabeza. Encima iba la μαντήλια, amarilla con flores para las jóvenes y negra con pocas flores para las mayores.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bolia",
+      "termino": {
+        "es": "Velo de fiesta",
+        "el": "μπόλια",
+        "translit": "bólia"
+      },
+      "descripcion": "Lienzo de algodón con bordados de seda en las puntas, en rojo, marrón oscuro con algo de verde, o negro. Cubría la cabeza con la parte bordada sobre la frente: una punta rodeaba la cabeza y la otra caía sobre el hombro. Se usaba solo en las fiestas y en la boda.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "ποκάμισο",
+        "translit": "pokámiso"
+      },
+      "descripcion": "Larga, pero la llamaban «corta» porque no tenía mangas; se las agregaron más tarde. Los bordados del ruedo y de las mangas cambiaban según la ocasión; la de novia, κολονάτο, tenía adelante dos columnas de bordado.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "trajilia",
+      "termino": {
+        "es": "Pechera",
+        "el": "τραχηλιά",
+        "translit": "trajiliá"
+      },
+      "descripcion": "Tejido de algodón que cubría el pecho, con bordados de seda de muchos colores, casi siempre con dibujos geométricos.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dimino",
+      "termino": {
+        "es": "Corpiño con mangas",
+        "el": "διμινό",
+        "translit": "diminó"
+      },
+      "descripcion": "Corpiño corto que sostenía las mangas de arriba (πανωμάνικα); a esas mangas se sujetaban otras de abajo (κατωμάνικα). Con el tiempo todo esto dejó de usarse.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "sigkuni",
+      "termino": {
+        "es": "Sobretodo",
+        "el": "σιγκούνι",
+        "translit": "sigúni"
+      },
+      "descripcion": "Blanco, largo y de lana trabajada especialmente. Las mayores, en lugar del σιγκούνι, usaban la γιούρντα, casi negra.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "De lana roja o carmesí, enrollada varias veces en la cintura, con los flecos de las puntas cayendo a los costados. La sujetaba un broche, el θηλυκωτάρι.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "podia",
+      "termino": {
+        "es": "Delantal",
+        "el": "ποδιά",
+        "translit": "podiá"
+      },
+      "descripcion": "El de novia llevaba el mismo dibujo que las camisas κολονάτα.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kadena",
+      "termino": {
+        "es": "Cadenas",
+        "el": "καδένα",
+        "translit": "kadéna"
+      },
+      "descripcion": "Cadenas (también llamadas άλυσες) que adornaban el cuello y el pecho; se completaban con aros.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    {
+      "titulo": "Η φορεσιά της Κορινθίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A39",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}
