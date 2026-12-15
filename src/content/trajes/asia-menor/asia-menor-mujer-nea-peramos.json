@@ -1,0 +1,127 @@
+{
+  "region": "asia-menor",
+  "nombre": {
+    "es": "Traje de mujer de Nea Peramos",
+    "el": "Γυναικεία φορεσιά της Νέας Περάμου",
+    "translit": "Yinekía foresiá tis Néas Perámu"
+  },
+  "genero": "mujer",
+  "localidad": {
+    "es": "Nea Peramos",
+    "el": "Νέα Πέραμος",
+    "translit": "Néa Péramos"
+  },
+  "resumen": "Traje de mujer de Nea Peramos, de tradición de Asia Menor: chaleco de paño bordado, camisa blanca, bombacha de raso y pañuelo.",
+  "descripcion": "La colección del municipio de Mandra-Eidyllia lo presenta como el traje de mujer de Nea Peramos, de Asia Menor. Se compone de un chaleco de paño bordado, una camisa blanca, una bombacha (βράκα) de raso y un pañuelo para la cabeza.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/asia-menor/nea-peramos-mujer.jpg",
+        "alt": "Traje de mujer en un maniquí, delante de una cortina a rayas doradas: una chaqueta corta de paño marrón con tres botones y un cuello ancho bordado en dorado, una camisa blanca con puntilla que asoma en el cuello y los puños, y una bombacha larga de raso verde oliva que cae en pliegues hasta el suelo.",
+        "autor": "Municipio de Mandra-Eidyllia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "SearchCulture.gr",
+        "url_original": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A6",
+        "modificaciones": "Reducida a 1600 px de alto."
+      },
+      "hotspots": [
+        {
+          "prenda": "yileko",
+          "x": 42,
+          "y": 28
+        },
+        {
+          "prenda": "pukamiso",
+          "x": 29,
+          "y": 51
+        },
+        {
+          "prenda": "vraka",
+          "x": 50,
+          "y": 72
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "yileko",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκο",
+        "translit": "yiléko"
+      },
+      "descripcion": "Chaleco de paño (τσόχα) bordado.",
+      "fuentes": [
+        {
+          "titulo": "Η γυναικεία φορεσιά της Νέας Περάμου (Μικράς Ασίας) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A6",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa blanca.",
+      "fuentes": [
+        {
+          "titulo": "Η γυναικεία φορεσιά της Νέας Περάμου (Μικράς Ασίας) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A6",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "vraka",
+      "termino": {
+        "es": "Bombacha",
+        "el": "βράκα",
+        "translit": "vráka"
+      },
+      "descripcion": "Bombacha de raso (ατλάζι).",
+      "fuentes": [
+        {
+          "titulo": "Η γυναικεία φορεσιά της Νέας Περάμου (Μικράς Ασίας) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A6",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "mandila",
+      "termino": {
+        "es": "Pañuelo",
+        "el": "μαντήλα",
+        "translit": "mandíla"
+      },
+      "descripcion": "Pañuelo para la cabeza; no aparece en la foto.",
+      "fuentes": [
+        {
+          "titulo": "Η γυναικεία φορεσιά της Νέας Περάμου (Μικράς Ασίας) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A6",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    {
+      "titulo": "Η γυναικεία φορεσιά της Νέας Περάμου (Μικράς Ασίας) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A6",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}

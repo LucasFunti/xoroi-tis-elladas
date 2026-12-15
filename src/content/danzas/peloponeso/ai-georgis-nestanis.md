@@ -10,7 +10,7 @@ ocasion: [San Jorge]
 videos:
   - youtubeId: dcJrovbDmbM
     canal: xorostasi
-    titulo: Συρτός «Άη Γιώργης», Αρκαδία (Χοροστάσι 2014)
+    titulo: Συρτός «Άη Γιώργης», Αρκαδία (Χοροστάσι 2014)
 fuentes:
   - titulo: Ai Georgis — Wikipedia
     url: https://en.wikipedia.org/wiki/Ai_Georgis
