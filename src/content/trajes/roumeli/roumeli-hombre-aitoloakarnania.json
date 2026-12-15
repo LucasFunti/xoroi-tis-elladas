@@ -1,0 +1,183 @@
+{
+  "region": "roumeli",
+  "nombre": {
+    "es": "Traje de hombre de Etoloacarnania",
+    "el": "Ανδρική φορεσιά της Αιτωλοακαρνανίας",
+    "translit": "Andrikí foresiá tis Etoloakarnanías"
+  },
+  "genero": "hombre",
+  "localidad": {
+    "es": "Etoloacarnania",
+    "el": "Αιτωλοακαρνανία",
+    "translit": "Etoloakarnanía"
+  },
+  "resumen": "Traje de hombre del oeste de Roúmeli: camisa, chaleco, faja, fustanela de paño, medias de algodón, fez rojo y cartuchera de cuero.",
+  "descripcion": "La ficha de la colección del Δήμος Μάνδρας-Ειδυλλίας describe este traje con sus piezas, sin más detalle: la fustanela de paño y la cartuchera (σελάχι) son lo que más se ve en la foto.",
+  "vistas": [
+    {
+      "imagen": {
+        "src": "../../../assets/img/roumeli/aitoloakarnania-hombre.jpg",
+        "alt": "Traje de hombre en un maniquí, delante de una cortina dorada: chaleco largo blanco sin mangas con ribetes de puntilla sobre una prenda negra, una cartuchera de cuero negro con aplicaciones de color en la cintura con la culata de una pistola asomando, la fustanela blanca plisada hasta las rodillas y medias blancas.",
+        "autor": "Municipio de Mandra-Eidyllia",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "SearchCulture.gr",
+        "url_original": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+        "modificaciones": "Reducida a 1600 px de alto."
+      },
+      "hotspots": [
+        {
+          "prenda": "yileko",
+          "x": 37,
+          "y": 25
+        },
+        {
+          "prenda": "selachi",
+          "x": 42,
+          "y": 43
+        },
+        {
+          "prenda": "fustanela",
+          "x": 50,
+          "y": 58
+        },
+        {
+          "prenda": "kalson",
+          "x": 45,
+          "y": 80
+        }
+      ]
+    }
+  ],
+  "prendas": [
+    {
+      "id": "fesi",
+      "termino": {
+        "es": "Fez",
+        "el": "φέσι",
+        "translit": "fési"
+      },
+      "descripcion": "Fez rojo en la cabeza.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pukamiso",
+      "termino": {
+        "es": "Camisa",
+        "el": "πουκάμισο",
+        "translit": "pukámiso"
+      },
+      "descripcion": "Camisa, debajo del chaleco.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "yileko",
+      "termino": {
+        "es": "Chaleco",
+        "el": "γιλέκο",
+        "translit": "yiléko"
+      },
+      "descripcion": "Chaleco, sobre la camisa.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zonari",
+      "termino": {
+        "es": "Faja",
+        "el": "ζωνάρι",
+        "translit": "zonári"
+      },
+      "descripcion": "Faja tejida con dibujos muy variados.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "selachi",
+      "termino": {
+        "es": "Cartuchera",
+        "el": "σελάχι",
+        "translit": "seláji"
+      },
+      "descripcion": "Cartuchera de cuero que se lleva en la cintura; en la foto, con la culata de una pistola asomando.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "fustanela",
+      "termino": {
+        "es": "Fustanela",
+        "el": "φουστανέλα",
+        "translit": "fustanéla"
+      },
+      "descripcion": "La pollera plisada del traje de hombre, acá de paño (τσόχα) tejido.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kalson",
+      "termino": {
+        "es": "Medias",
+        "el": "καλσόν",
+        "translit": "kalsón"
+      },
+      "descripcion": "Medias largas de algodón.",
+      "fuentes": [
+        {
+          "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [],
+  "fuentes": [
+    {
+      "titulo": "Η ανδρική φορεσιά της Αιτωλοακαρνανίας — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A17",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}

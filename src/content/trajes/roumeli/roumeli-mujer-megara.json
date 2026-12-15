@@ -1,0 +1,206 @@
+{
+  "region": "roumeli",
+  "nombre": {
+    "es": "Traje de mujer de Mégara",
+    "el": "Γυναικεία φορεσιά των Μεγάρων",
+    "translit": "Yinekía foresiá ton Megáron"
+  },
+  "genero": "mujer",
+  "variante": "de novia y de fiesta, el más antiguo",
+  "localidad": {
+    "es": "Mégara",
+    "el": "Μέγαρα",
+    "translit": "Mégara"
+  },
+  "resumen": "El traje antiguo de las mujeres de Mégara, en Ática: dos camisas, una túnica larga celeste abierta adelante (καπλαμάς) y cadenas de monedas.",
+  "descripcion": "Era el traje de novia y de fiesta de Mégara, y toma el nombre de su prenda de afuera, el καπλαμάς, parecida a un caftán. Cuando dejó de usarse para las fiestas y quedó para todos los días, se lo llamó «la segunda muda». Las chicas lo llevaban en blanco y celeste; las casadas, en celeste oscuro.",
+  "vistas": [],
+  "prendas": [
+    {
+      "id": "kefalodesmos",
+      "termino": {
+        "es": "Pañuelos de cabeza",
+        "el": "σαρικάκι",
+        "translit": "sarikáki"
+      },
+      "descripcion": "Pañuelo cuadrado negro estampado con flores blancas, que sujetaba el pelo atado hacia atrás. Encima, las jóvenes ataban un pañuelo amarillo estampado con monedas de oro cosidas en las puntas; las mayores usaban otro pañuelo del mismo modo. El pelo iba en dos trenzas con cintas de colores, echadas sobre la espalda.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bustos",
+      "termino": {
+        "es": "Corpiño",
+        "el": "μπούστος",
+        "translit": "bústos"
+      },
+      "descripcion": "Lo usaban las jóvenes debajo de las camisas para ajustar el pecho.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "funtia",
+      "termino": {
+        "es": "Camisas",
+        "el": "φούντια",
+        "translit": "fúntia"
+      },
+      "descripcion": "Dos camisas, una encima de la otra, para darle vuelo al καπλαμάς. Se abrían adelante y cerraban con botoncitos hasta la cintura; la de afuera era de tela blanca de telar. Toman el nombre del dibujo que adornaba el ruedo.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "trajilia",
+      "termino": {
+        "es": "Pechera",
+        "el": "τραχηλιά",
+        "translit": "trajiliá"
+      },
+      "descripcion": "De seda blanca, cosida por las mismas mujeres, aparte de las camisas, y sostenida por el καπλαμάς. Las mayores no la usaban.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kaplamas",
+      "termino": {
+        "es": "Túnica",
+        "el": "καπλαμάς",
+        "translit": "kaplamás"
+      },
+      "descripcion": "La prenda de afuera: de una pieza, abierta adelante, con mangas largas y angostas que llegan a la muñeca y se doblan hacia arriba. La de todos los días era de algodón grueso celeste oscuro con cordones de colores; la de fiesta, de una tela celeste más liviana, con una franja de terciopelo rojo en el ruedo.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "zostra",
+      "termino": {
+        "es": "Faja",
+        "el": "ζώστρα",
+        "translit": "zóstra"
+      },
+      "descripcion": "Faja de lana, también llamada ζουνάρα, enrollada bien abajo, apoyada en las caderas.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "podia",
+      "termino": {
+        "es": "Delantal",
+        "el": "ποδιά",
+        "translit": "podiá"
+      },
+      "descripcion": "De colores, de algodón o de lana. Las novias y recién casadas usaban uno blanco a rayas para todos los días y uno blanco de seda para las fiestas.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "alises",
+      "termino": {
+        "es": "Cadenas de monedas",
+        "el": "άλυσες",
+        "translit": "álises"
+      },
+      "descripcion": "La única joya del traje: tres a cinco hileras de cadenas cargadas de monedas de oro que cubrían todo el pecho, con el καπλαμάς de fiesta.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "sigkuni",
+      "termino": {
+        "es": "Sobretodo de invierno",
+        "el": "σιγκούνι",
+        "translit": "sigúni"
+      },
+      "descripcion": "Con mucho frío se ponía sobre el καπλαμάς: blanco, sin mangas, abierto adelante y hasta la rodilla, con paño celeste en el ruedo y en los hombros.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kunduras",
+      "termino": {
+        "es": "Chinelas",
+        "el": "κουντούρες",
+        "translit": "kundúres"
+      },
+      "descripcion": "Chinelas de taco bajo con paño o terciopelo, que se usaban solo los domingos y las fiestas; los demás días las mujeres andaban descalzas.",
+      "fuentes": [
+        {
+          "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+          "idioma": "el",
+          "consultado": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "etiqueta": "Leer «Η φορεσιά των Μεγάρων (ο Καπλαμάς)» (Δήμος Μάνδρας-Ειδυλλίας)",
+      "sitio": "searchculture.gr",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Η φορεσιά των Μεγάρων (ο Καπλαμάς) — Δήμος Μάνδρας-Ειδυλλίας (SearchCulture.gr)",
+      "url": "https://www.searchculture.gr/aggregator/edm/Mandra/000068-%3A22",
+      "idioma": "el",
+      "consultado": "2026-12-15"
+    }
+  ],
+  "verificado": false
+}
