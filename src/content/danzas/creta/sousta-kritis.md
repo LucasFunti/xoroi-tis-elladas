@@ -26,10 +26,14 @@ fuentes:
     url: https://en.wikipedia.org/wiki/Sousta
     idioma: en
     consultado: 2026-11-29
+  - titulo: "Η δεύτερη ύπαρξη του χορού σε έναν τοπικό πολιτιστικό σύλλογο: η περίπτωση του Φρε — Δημήτριος Μπραουδάκης, πτυχιακή εργασία, Πανεπιστήμιο Αθηνών, 2019"
+    url: https://pergamos.lib.uoa.gr/uoa/dl/object/2885100/file.pdf
+    idioma: el
+    consultado: 2026-12-22
 verificado: false
 ---
 
-La sousta es un baile antiguo de Creta que tiene parientes en casi todas las islas del Egeo, cada una con su versión. En Creta se la considera el baile del amor: tiene mucho de galanteo entre el hombre y la mujer.
+La sousta es un baile antiguo de Creta que tiene parientes en casi todas las islas del Egeo, cada una con su versión. La cretense es de la zona de Rétino, y se la considera el baile del amor: tiene mucho de galanteo entre el hombre y la mujer.
 
 Tiene seis pasos. Hombres y mujeres empiezan juntos, tomados de las manos a la altura de los hombros, y dan una vuelta en ronda. Después se separan en dos filas, una de hombres y otra de mujeres, cuidando que quede frente a frente quien va a formar pareja. A partir de ahí cada pareja baila enfrentada, con muchas figuras.
 

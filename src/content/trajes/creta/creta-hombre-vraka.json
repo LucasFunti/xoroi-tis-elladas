@@ -8,7 +8,7 @@
   "genero": "hombre",
   "variante": "con bombacha (vraka)",
   "resumen": "El traje de la bombacha ancha, con chaleco, faja a la cintura, cuchillo y botas.",
-  "descripcion": "Es el traje masculino tradicional de Creta. Lo define la vraka, una bombacha muy amplia, que se lleva con chaleco, faja ancha, un cuchillo a la cintura, pañuelo en la cabeza y botas. Después de la Primera Guerra Mundial la vraka fue reemplazada por un pantalón de tipo militar (κιλότα), que se mete dentro de las botas.",
+  "descripcion": "Es el traje masculino tradicional de Creta, común a toda la isla. Lo define la vraka, una bombacha muy amplia, que se lleva con chaleco, faja ancha, un cuchillo a la cintura, pañuelo en la cabeza y botas. La vraka de diario era negra, de lino; la de gala es de paño azul y plisada. Después de la Primera Guerra Mundial la vraka fue reemplazada por un pantalón de tipo militar (κιλότα), que se mete dentro de las botas.",
   "vistas": [
     {
       "imagen": {
@@ -183,7 +183,7 @@
         "el": "βράκα",
         "translit": "vráka"
       },
-      "descripcion": "Pantalón muy amplio y abolsado que se ajusta a la cintura con un cordón y se angosta en la pantorrilla. Su amplitud deja libertad para los saltos del baile. El ejemplar del Lykeion de Náusa es de lana negra.",
+      "descripcion": "Pantalón muy amplio y abolsado que se ajusta a la cintura con un cordón y se angosta en la pantorrilla. Su amplitud deja libertad para los saltos del baile. La de diario era negra, de lino; la de gala es de paño azul, con muchos pliegues. El ejemplar del Lykeion de Náusa es de lana negra.",
       "fuentes": [
         {
           "titulo": "Βράκα παραδοσιακής φορεσιάς Κρήτης ανδρική — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
@@ -196,6 +196,12 @@
           "url": "https://en.wikipedia.org/wiki/Pentozali",
           "idioma": "en",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Κρητική Φορεσιά — Incredible Crete",
+          "url": "https://www.incrediblecrete.gr/cretan-costumes",
+          "idioma": "el",
+          "consultado": "2026-12-22"
         }
       ]
     },
@@ -268,6 +274,12 @@
       "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-462",
       "idioma": "el",
       "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Κρητική Φορεσιά — Incredible Crete",
+      "url": "https://www.incrediblecrete.gr/cretan-costumes",
+      "idioma": "el",
+      "consultado": "2026-12-22"
     }
   ],
   "verificado": false
