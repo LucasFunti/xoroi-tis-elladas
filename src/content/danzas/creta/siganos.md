@@ -30,10 +30,14 @@ fuentes:
     url: https://bailesgriegos.wordpress.com/2017/01/06/siganos/
     idioma: es
     consultado: 2026-11-29
+  - titulo: "Η δεύτερη ύπαρξη του χορού σε έναν τοπικό πολιτιστικό σύλλογο: η περίπτωση του Φρε — Δημήτριος Μπραουδάκης, πτυχιακή εργασία, Πανεπιστήμιο Αθηνών, 2019"
+    url: https://pergamos.lib.uoa.gr/uoa/dl/object/2885100/file.pdf
+    idioma: el
+    consultado: 2026-12-22
 verificado: false
 ---
 
-El siganós es la parte tranquila de la fiesta cretense. Hombres y mujeres se toman en círculo alrededor del músico y avanzan con pasos lentos, a veces siguiendo la ronda y a veces hacia el centro.
+El siganós es la parte tranquila de la fiesta cretense. Antes era una danza de mujeres; hoy es mixta. Hombres y mujeres se toman en círculo alrededor del músico y avanzan con pasos lentos, a veces siguiendo la ronda y a veces hacia el centro.
 
 Su ritmo pausado deja cantar mientras se baila. Lo habitual son las <span lang="el">μαντινάδες</span>, coplas rimadas que muchas veces se improvisan; Ioanis Kondilakis, en «Patujas», cuenta que cada medio verso lo repetía toda la ronda. Las frases melódicas que lo acompañan son las <span lang="el">κοντυλιές</span>.
 
