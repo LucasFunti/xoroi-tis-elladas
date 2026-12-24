@@ -20,6 +20,10 @@ fuentes:
     url: https://www.pontosnews.gr/497231/pontos/paradosi/pontiakoi-choroi-katigoriopoiiseis-geografiki-katanomi/
     idioma: el
     consultado: 2026-11-29
+  - titulo: "Κοτσαγγέλ’ — Πανδέκτης του Ελληνικού Χορού (Θέατρο Δόρα Στράτου)"
+    url: https://www.dance-pandect.gr/pds_cosmos/pop/pop_lhmma_gr.php?oid=E-67C39&ActionP=Play&mode=Med&Obj=T&eid=E-67C39&aa=1
+    idioma: el
+    consultado: 2026-12-24
 verificado: false
 ---
 
@@ -27,4 +31,4 @@ Se bailaba al final de la fiesta de boda: con esta danza los invitados se desped
 
 Es la única danza póntica que no tiene forma ni dirección fijas. La fila a veces arma una ronda y a veces avanza en espiral, con muchas vueltas. Por eso se la clasifica como danza de «laberinto»: el recorrido de los bailarines es irregular y recuerda el movimiento de una serpiente.
 
-Los listados por zona la registran en Kars y en Trebisonda.
+Está registrada en Kars, Trebisonda, Kerasunda, Matsuka, Kotíora y Jaldía.
