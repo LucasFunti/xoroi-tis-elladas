@@ -37,10 +37,11 @@ fuentes:
     url: https://mail.pontosworld.com/index.php/music/dances/747-letsina-kars
     idioma: en
     consultado: 2026-12-24
+# Origen armenio: dato aportado en la revisión del 24/12/2026, sin fuente escrita.
 verificado: false
 ---
 
-Es una danza en ronda que se cuenta entre las danzas guerreras pónticas. Se bailaba en algunas zonas del Ponto oriental y en Kars, en la región del Cáucaso; los listados por zona la ubican en Kars y en Argirúpolis.
+Es una danza en ronda, de origen armenio, que se cuenta entre las danzas guerreras pónticas. Se bailaba en algunas zonas del Ponto oriental y en Kars, en la región del Cáucaso; los listados por zona la ubican en Kars y en Argirúpolis.
 
 El nombre viene del <span lang="el">λετσίν</span>, un ave rapaz, especie de halcón. La forma en que los bailarines clavan los dedos de los pies en el suelo hace pensar en las garras y el pico curvo de esa ave.
 
