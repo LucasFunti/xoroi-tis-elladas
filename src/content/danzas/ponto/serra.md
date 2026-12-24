@@ -12,6 +12,7 @@ otrosNombres:
     el: Λάζικον
     translit: Lázikon
 resumen: "La danza guerrera de los pónticos: hombres en ronda cerrada, hombro con hombro, que pasan de la calma a la tensión del combate."
+compas: ["7/16"]
 formacion: [circulo-cerrado]
 quienes: hombres
 agarre: De las muñecas, con los brazos extendidos y muy cerca unos de otros
@@ -40,6 +41,14 @@ fuentes:
     url: https://el.wikipedia.org/wiki/Ποντιακοί_χοροί
     idioma: el
     consultado: 2026-11-29
+  - titulo: "Σέρρα — Πανδέκτης του Ελληνικού Χορού (Θέατρο Δόρα Στράτου)"
+    url: https://dance-pandect.gr/pds_cosmos/pop/pop_lhmma_gr.php?oid=E-D7C85&ActionP=Play&mode=Med&Obj=T&eid=E-D7C85&aa=1
+    idioma: el
+    consultado: 2026-12-24
+  - titulo: "Εθνικό Ευρετήριο Άυλης Πολιτιστικής Κληρονομιάς της Ελλάδας"
+    url: https://ayla.culture.gr/ellada/to-ethniko-evretirio-aylis-politistikis-klironomias-tis-elladas/
+    idioma: el
+    consultado: 2026-12-24
 verificado: false
 ---
 
@@ -49,4 +58,4 @@ La bailan hombres en ronda cerrada, tomados de las muñecas con los brazos exten
 
 Tiene tres partes. Empieza serena, con pasos muy cortos hacia la derecha. Cuando cambia la música crece la tensión: los cuerpos se inclinan, los pies golpean el suelo con fuerza hacia un lado y el otro, los brazos se abren y el torso se dobla hacia adelante. Al final los bailarines retroceden con los pasos del comienzo y bailan en el lugar o se detienen. P. Muzenidis, en un artículo de 1956, leyó en esa secuencia la historia de un guerrero herido que lucha por mantenerse en pie y al fin se endereza.
 
-Se la acompaña con la lira póntica. Se completa con el <span lang="el">πιτσάκοϊν</span>, la danza de los cuchillos, que hacen solo dos bailarines.
+Se la acompaña con la lira póntica. Se completa con el <span lang="el">πιτσάκοϊν</span>, la danza de los cuchillos, que hacen solo dos bailarines. Desde 2022 figura en el Inventario Nacional de Patrimonio Cultural Inmaterial de Grecia.

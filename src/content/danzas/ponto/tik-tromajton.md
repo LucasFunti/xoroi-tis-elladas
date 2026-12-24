@@ -16,6 +16,7 @@ otrosNombres:
     el: Λάζικον
     translit: Lázikon
 resumen: "La forma rápida del tik: pasos mínimos y cortados mientras todo el cuerpo tiembla."
+compas: ["7/16"]
 videos: []
 fuentes:
   - titulo: Τρομαχτόν — Εγκυκλοπαίδεια Ποντιακού Ελληνισμού (Pontos News)
@@ -30,6 +31,14 @@ fuentes:
     url: https://www.pontosnews.gr/497130/pontos/tik-tromachton/
     idioma: el
     consultado: 2026-11-29
+  - titulo: "Τικ Τρομαχτόν — Πανδέκτης του Ελληνικού Χορού (Θέατρο Δόρα Στράτου)"
+    url: https://www.dance-pandect.gr/pds_cosmos/pop/pop_lhmma_gr.php?oid=E-50D69&ActionP=Play&mode=Med&Obj=T&eid=E-50D69&aa=1
+    idioma: el
+    consultado: 2026-12-24
+  - titulo: "Pontic Greek folk dance — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance
+    idioma: en
+    consultado: 2026-12-24
 verificado: false
 ---
 

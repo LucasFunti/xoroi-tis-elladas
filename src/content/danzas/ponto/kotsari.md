@@ -5,6 +5,7 @@ nombre:
   el: Κότσαρι
   translit: Kótsari
 resumen: "La danza póntica más conocida fuera de la comunidad: rápida, tomados de los hombros y con pasos «rengos» sobre el talón."
+compas: ["2/4"]
 formacion: [circulo-abierto]
 agarre: De los hombros
 videos:
@@ -24,6 +25,10 @@ fuentes:
     url: https://www.pontosnews.gr/497231/pontos/paradosi/pontiakoi-choroi-katigoriopoiiseis-geografiki-katanomi/
     idioma: el
     consultado: 2026-11-29
+  - titulo: "Κότσαρι — Πανδέκτης του Ελληνικού Χορού (Θέατρο Δόρα Στράτου)"
+    url: https://www.dance-pandect.gr/pds_cosmos/pop/pop_lhmma_gr.php?oid=E-8DA1D&ActionP=Play&mode=Med&Obj=T&eid=E-8DA1D&aa=1
+    idioma: el
+    consultado: 2026-12-24
 verificado: false
 ---
 

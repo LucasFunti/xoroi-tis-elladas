@@ -210,13 +210,25 @@
         "el": "φοτά",
         "translit": "fotá"
       },
-      "descripcion": "Delantal a rayas verticales de dos colores, de seda o tejido, que se lleva encima del lajór. En las ciudades lo usaban las señoras de más de cuarenta años; en la montaña, también las jóvenes.",
+      "descripcion": "Delantal a rayas verticales de dos colores o a cuadros, de seda o tejido, que se lleva encima del lajór. En las ciudades lo usaban las señoras de más de cuarenta años; en la montaña, también las jóvenes.",
       "fuentes": [
         {
           "titulo": "Γυναικεία ποντιακή ενδυμασία — Pontos News",
           "url": "https://www.pontosnews.gr/497132/pontos/paradosi/gynaikeia-pontiaki-endymasia/",
           "idioma": "el",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Ποδιά (φωτά) παραδοσιακής φορεσιάς Πόντου γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-435",
+          "idioma": "el",
+          "consultado": "2026-12-24"
+        },
+        {
+          "titulo": "Ποδιά (φωτά) παραδοσιακής φορεσιάς Πόντου γυναικεία — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
+          "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-444",
+          "idioma": "el",
+          "consultado": "2026-12-24"
         }
       ]
     },
