@@ -23,7 +23,7 @@
         "el": "κατσούλι",
         "translit": "katsúli"
       },
-      "descripcion": "El tocado que identifica al traje, con forma de casco. Según la ficha del Rumlúki, lo forman dos pañuelos blancos, el dartmás y el tsembéri, y uno negro, el mafési, atados de una manera muy elaborada, y lleva joyas como el maglikutári. El que conserva el Lykeion de Náusa, de recién casada, se arma sobre una almohadilla ovalada con borlas negras y de colores; el mafési va adelante, con una cadena de monedas cosida, y los pañuelos blancos atrás. Lo completan flores artificiales a los costados y plumas de pavo real bordadas, y se sujeta con una cinta de paño rojo bordada en dorado que pasa por debajo del mentón. Las muchachas, las novias y las mujeres mayores se distinguían sobre todo por el tocado.",
+      "descripcion": "El tocado que identifica al traje, con forma de casco. Lo usaban las casadas; las muchachas llevaban pañuelos simples. Según la ficha del Rumlúki, lo forman dos pañuelos blancos, el dartmás y el tsembéri, y uno negro, el mafési, atados de una manera muy elaborada, y lleva joyas como el maglikutári. El que conserva el Lykeion de Náusa, de recién casada, se arma sobre una almohadilla ovalada con borlas negras y de colores; el mafési va adelante, con una cadena de monedas cosida, y los pañuelos blancos atrás. Lo completan flores artificiales a los costados y plumas de pavo real bordadas, y se sujeta con una cinta de paño rojo bordada en dorado que pasa por debajo del mentón. Las muchachas, las novias y las mujeres mayores se distinguían sobre todo por el tocado.",
       "fuentes": [
         {
           "titulo": "Κεφαλόδεσμος δεμένος παραδοσιακής φορεσιάς Αλεξάνδρειας γυναικείος — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
@@ -42,6 +42,12 @@
           "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1381",
           "idioma": "el",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Women — Alexandria, Arvanitidis Theodoros (artículo de Ioannis D. Mosjópulos)",
+          "url": "https://atheo.gr/alexandria_en/the-traditional-costume-of-the-women/",
+          "idioma": "en",
+          "consultado": "2026-12-28"
         }
       ]
     },
@@ -311,6 +317,12 @@
       "url": "https://el.wikipedia.org/wiki/Μουσική_της_Μακεδονίας",
       "idioma": "el",
       "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Women — Alexandria, Arvanitidis Theodoros (artículo de Ioannis D. Mosjópulos)",
+      "url": "https://atheo.gr/alexandria_en/the-traditional-costume-of-the-women/",
+      "idioma": "en",
+      "consultado": "2026-12-28"
     }
   ],
   "verificado": false

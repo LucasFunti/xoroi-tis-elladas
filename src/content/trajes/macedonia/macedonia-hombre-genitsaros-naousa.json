@@ -69,13 +69,19 @@
         "el": "κοντέλα",
         "translit": "kondéla"
       },
-      "descripcion": "Camisa que va debajo de todo el resto del traje.",
+      "descripcion": "Camisa blanca de mangas muy anchas, que va debajo de todo el resto del traje.",
       "fuentes": [
         {
           "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
           "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
           "idioma": "el",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Genitsaroi kai Boules of Naousa — National Inventory of Intangible Cultural Heritage of Greece, 2019",
+          "url": "https://ayla.culture.gr/wp-content/uploads/2020/08/Genitsaroi_kai-Mpoules_tis_Naousas.pdf",
+          "idioma": "en",
+          "consultado": "2026-12-28"
         }
       ]
     },
@@ -132,13 +138,19 @@
         "el": "γιλέκο με τα ασημικά",
         "translit": "yiléko me ta asimiká"
       },
-      "descripcion": "Chaleco exterior cargado de adornos de plata.",
+      "descripcion": "Chaleco exterior cargado de adornos de plata, los asímia: monedas, joyas y amuletos.",
       "fuentes": [
         {
           "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
           "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
           "idioma": "el",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Genitsaroi kai Boules of Naousa — National Inventory of Intangible Cultural Heritage of Greece, 2019",
+          "url": "https://ayla.culture.gr/wp-content/uploads/2020/08/Genitsaroi_kai-Mpoules_tis_Naousas.pdf",
+          "idioma": "en",
+          "consultado": "2026-12-28"
         }
       ]
     },
@@ -172,13 +184,19 @@
         "el": "ζωνάρι",
         "translit": "zonári"
       },
-      "descripcion": "Faja que ciñe la cintura.",
+      "descripcion": "Faja que ciñe la cintura, como la que usaban los novios de Náusa.",
       "fuentes": [
         {
           "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
           "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
           "idioma": "el",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Genitsaroi kai Boules of Naousa — National Inventory of Intangible Cultural Heritage of Greece, 2019",
+          "url": "https://ayla.culture.gr/wp-content/uploads/2020/08/Genitsaroi_kai-Mpoules_tis_Naousas.pdf",
+          "idioma": "en",
+          "consultado": "2026-12-28"
         }
       ]
     },
@@ -321,13 +339,19 @@
         "el": "τσαρούχια",
         "translit": "tsarújia"
       },
-      "descripcion": "El calzado del traje, que figura entre sus piezas.",
+      "descripcion": "Calzado rústico tradicional, con un pompón de lana negra.",
       "fuentes": [
         {
           "titulo": "Παραδοσιακή φορεσιά Γενίτσαρου Νάουσας — Λύκειο των Ελληνίδων, Παράρτημα Ναούσης (SearchCulture.gr)",
           "url": "https://www.searchculture.gr/aggregator/edm/DigLykEllNaousa/000174-1063",
           "idioma": "el",
           "consultado": "2026-11-29"
+        },
+        {
+          "titulo": "Genitsaroi kai Boules of Naousa — National Inventory of Intangible Cultural Heritage of Greece, 2019",
+          "url": "https://ayla.culture.gr/wp-content/uploads/2020/08/Genitsaroi_kai-Mpoules_tis_Naousas.pdf",
+          "idioma": "en",
+          "consultado": "2026-12-28"
         }
       ]
     },
@@ -384,6 +408,12 @@
       "url": "https://el.wikipedia.org/wiki/Μουσική_της_Μακεδονίας",
       "idioma": "el",
       "consultado": "2026-11-29"
+    },
+    {
+      "titulo": "Genitsaroi kai Boules of Naousa — National Inventory of Intangible Cultural Heritage of Greece, 2019",
+      "url": "https://ayla.culture.gr/wp-content/uploads/2020/08/Genitsaroi_kai-Mpoules_tis_Naousas.pdf",
+      "idioma": "en",
+      "consultado": "2026-12-28"
     }
   ],
   "verificado": false
